@@ -11,13 +11,13 @@ same prices are shown service by service and treatment by treatment, with each o
 
 | File | What it holds | Rows |
 |---|---|---|
-| `data/menopause-treatment-prices.csv` (and `.json` with the column guide) | Self-pay prices at 75 online services | 276 |
+| `data/menopause-treatment-prices.csv` (and `.json` with the column guide) | Self-pay prices at 75 online services | 275 |
 | `data/menopause-pharmacy-costs.csv` | What US pharmacies pay per unit (CMS NADAC), week by week, 2026-01-07 to 2026-11-25 | 4,710 |
 | `data/menopause-label-status.csv` | FDA labels of menopause hormone products (DailyMed) | 271 |
 | `data/menopause-prescriptions-by-state.csv` | What Medicaid and Medicare drug plans paid for menopause medicines, by state (CMS) | 3,218 |
 | `data/menopause-insurer-drug-lists.csv` | Menopause medicines on insurers' own drug lists (Aetna, Anthem, UnitedHealthcare, Kaiser, FEP Blue, Oscar, Cigna) and TRICARE's rules | 165 |
 
-Prices last read: **2026-11-26**.
+Prices last read: **2026-11-27**.
 
 ## Lowest 30-day cost by treatment
 
@@ -31,7 +31,7 @@ services that publish one. Starting prices ("from") count as published.
 | [Low-dose paroxetine](https://menocost.com/treatments/paroxetine) | 6 | $20 | $79 |
 | [Estradiol pill](https://menocost.com/treatments/estradiol-pill) | 32 | $29 | $84 |
 | [Testosterone for women](https://menocost.com/treatments/testosterone-women) | 15 | $33 | $85 |
-| [Compounded hormones](https://menocost.com/treatments/compounded-hormones) | 83 | $36 | $103 |
+| [Compounded hormones](https://menocost.com/treatments/compounded-hormones) | 82 | $36 | $102 |
 | [Estradiol patch](https://menocost.com/treatments/estradiol-patch) | 31 | $63 | $129 |
 | [Estrogen and progesterone together](https://menocost.com/treatments/combined-hrt) | 20 | $69 | $122 |
 | [Estradiol gel or spray](https://menocost.com/treatments/estradiol-gel) | 10 | $70 | $94 |
