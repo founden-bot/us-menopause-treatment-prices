@@ -16,6 +16,7 @@ same prices are shown service by service and treatment by treatment, with each o
 | `data/menopause-label-status.csv` | FDA labels of menopause hormone products (DailyMed) | 271 |
 | `data/menopause-prescriptions-by-state.csv` | What Medicaid and Medicare drug plans paid for menopause medicines, by state (CMS) | 3,218 |
 | `data/menopause-insurer-drug-lists.csv` | Menopause medicines on insurers' own drug lists (Aetna, Anthem, UnitedHealthcare, Kaiser, FEP Blue, Oscar, Cigna) and TRICARE's rules | 165 |
+| `data/menopause-first-year-all-in.csv` | A first year of online menopause care, all in, at the services readers compare: first visit, twelve months of estradiol and two follow-up visits | 13 |
 
 Prices last read: **2026-11-29**.
 
@@ -40,6 +41,31 @@ The cheapest option for each treatment, with the service and its terms, is on
 [menocost.com](https://menocost.com/cheapest-hrt-online). What HRT costs per month, with and without insurance, is
 answered on [How much does HRT cost?](https://menocost.com/costs/how-much-does-hrt-cost) and
 [The cheapest way to get HRT without insurance](https://menocost.com/costs/cheapest-way-to-get-hrt).
+
+## What a first year of care costs, all in
+
+The monthly price is only part of what a year costs. For the services people compare most, this adds up the first
+visit (or start fee) each service states, twelve 30-day supplies of its lowest-priced FDA-approved estradiol (pill, patch
+or gel, with any membership), and two follow-up visits at the self-pay fee its pages state. Two follow-ups a year is
+an assumption of the dataset, not a service's rule. Where a service states no fee, its total is a minimum and reads
+"at least". Labs and shipping are not in the totals. The same table, with each fee's source page and the day it was
+read, is on [What a year of online menopause care costs, all in](https://menocost.com/costs/menopause-care-all-in-cost).
+
+| Service | Estradiol | 30 days | First visit | Follow-up visit | First year |
+|---|---|---|---|---|---|
+| [QuickMD](https://menocost.com/services/quickmd) | Estradiol tablets | $29 | $99 | not stated | at least $447 |
+| [CoreAge Rx](https://menocost.com/services/coreage-rx) | Estradiol oral tablet | $44 | not stated | $0 | at least $528 |
+| [Alloy](https://menocost.com/services/alloy) | Estradiol pill | $40 | $49 | $0 | $529 |
+| [Winona](https://menocost.com/services/winona) | Estrogen tablets | $54 | $0 | $0 | $648 |
+| [Telezen MD](https://menocost.com/services/telezen-md) | Estradiol pill | $62 | $0 | not stated | at least $744 |
+| [Hone Health](https://menocost.com/services/hone-health) | Transdermal estradiol patch | $83 | $65 | not stated | at least $1,061 |
+| [Kora MD](https://menocost.com/services/kora-md) | 12-Week Hormone Therapy Plan (estradiol pill) | $89 | $0 | $0 | $1,067 |
+| [Gala Health](https://menocost.com/services/gala-health) | Patch, gel or vaginal estradiol plan (patch) | $99 | $0 | $0 | $1,188 |
+| [Ivim Health](https://menocost.com/services/ivim-health) | Estradiol Tablet | $104 | $0 | $0 | $1,248 |
+| [Mochi Health](https://menocost.com/services/mochi-health) | Estradiol tablets | $105 | $0 | $0 | $1,260 |
+| [Chia Health](https://menocost.com/services/chia-health) | Menopause Relief Protocol (bioidentical estradiol tablet, with progesterone for women with a uterus) | $119 | not stated | not stated | at least $1,428 |
+| [Good Girl Rx](https://menocost.com/services/good-girl-rx) | Estradiol tablet | $139 | $0 | $0 | $1,668 |
+| [GoodLife Health](https://menocost.com/services/goodlife-health) | Estradiol tablets (0.5 to 2 mg) | $333 | $0 | $0 | $4,001 |
 
 ## Columns of the price file
 
