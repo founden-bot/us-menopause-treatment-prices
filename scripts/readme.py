@@ -29,6 +29,7 @@ pharmacy = rows_of("menopause-pharmacy-costs.csv")
 labels = rows_of("menopause-label-status.csv")
 payers = rows_of("menopause-prescriptions-by-state.csv")
 insurers = rows_of("menopause-insurer-drug-lists.csv") if (DATA / "menopause-insurer-drug-lists.csv").exists() else []
+all_in = rows_of("menopause-first-year-all-in.csv") if (DATA / "menopause-first-year-all-in.csv").exists() else []
 tools_file = DATA / "mcp-tools.json"
 TOOLS = json.loads(tools_file.read_text(encoding="utf-8")) if tools_file.exists() else []
 weeks = sorted({r["week_as_of"] for r in pharmacy if r.get("week_as_of")})
@@ -57,6 +58,9 @@ lines = [
     f"| `data/menopause-label-status.csv` | FDA labels of menopause hormone products (DailyMed) | {len(labels):,} |",
     f"| `data/menopause-prescriptions-by-state.csv` | What Medicaid and Medicare drug plans paid for menopause medicines, by state (CMS) | {len(payers):,} |",
 ] + ([f"| `data/menopause-insurer-drug-lists.csv` | Menopause medicines on insurers' own drug lists (Aetna, Anthem, UnitedHealthcare, Kaiser, FEP Blue, Oscar, Cigna) and TRICARE's rules | {len(insurers):,} |"] if insurers else []) + [
+] + ([
+    f"| `data/menopause-first-year-all-in.csv` | A first year of online menopause care, all in, at the services readers compare: first visit, twelve months of estradiol and two follow-up visits | {len(all_in)} |",
+] if all_in else []) + [
     "",
     f"Prices last read: **{prices.get('date_modified', 'see the file')}**.",
     "",
@@ -87,6 +91,36 @@ lines += [
     "answered on [How much does HRT cost?](https://menocost.com/costs/how-much-does-hrt-cost) and",
     "[The cheapest way to get HRT without insurance](https://menocost.com/costs/cheapest-way-to-get-hrt).",
     "",
+]
+if all_in:
+    def money(v):
+        if v in (None, ""):
+            return "not stated"
+        return "$0" if float(v) == 0 else usd(float(v))
+    lines += [
+        "## What a first year of care costs, all in",
+        "",
+        "The monthly price is only part of what a year costs. For the services people compare most, this adds up the first",
+        "visit (or start fee) each service states, twelve 30-day supplies of its lowest-priced FDA-approved estradiol (pill, patch",
+        "or gel, with any membership), and two follow-up visits at the self-pay fee its pages state. Two follow-ups a year is",
+        "an assumption of the dataset, not a service's rule. Where a service states no fee, its total is a minimum and reads",
+        "\"at least\". Labs and shipping are not in the totals. The same table, with each fee's source page and the day it was",
+        "read, is on [What a year of online menopause care costs, all in](https://menocost.com/costs/menopause-care-all-in-cost).",
+        "",
+        "| Service | Estradiol | 30 days | First visit | Follow-up visit | First year |",
+        "|---|---|---|---|---|---|",
+    ]
+    for r in sorted(all_in, key=lambda r: int(r["rank"])):
+        name = f"[{r['service']}]({r['page']})" if r.get("page") else r["service"]
+        total = money(r["first_year_total_usd"])
+        if r.get("total_is_minimum") == "yes":
+            total = f"at least {total}"
+        lines.append(
+            f"| {name} | {r['estradiol_product'].replace('|', '/')} | {money(r['estradiol_cost_per_30_days_with_membership_usd'])} "
+            f"| {money(r['first_visit_usd'])} | {money(r['follow_up_fee_usd'])} | {total} |"
+        )
+    lines += [""]
+lines += [
     "## Columns of the price file",
     "",
     "| Column | Meaning |",
