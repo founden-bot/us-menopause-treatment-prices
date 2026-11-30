@@ -4,6 +4,8 @@ Every figure in the README is counted from the files themselves, so the README n
 """
 import csv
 import json
+import re
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,6 +37,21 @@ TOOLS = json.loads(tools_file.read_text(encoding="utf-8")) if tools_file.exists(
 weeks = sorted({r["week_as_of"] for r in pharmacy if r.get("week_as_of")})
 
 
+def key_facts():
+    """The site's key facts, taken whole from its llms.txt, which opens with them: one dated fact per line with the page that
+    lists every price behind it, the same words menocost.com and its price server's listing carry. Empty if it cannot be read."""
+    try:
+        req = urllib.request.Request("https://menocost.com/llms.txt", headers={"User-Agent": "menocost-dataset-mirror (github.com)"})
+        text = urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+    except Exception:
+        return []
+    m = re.search(r"^## Key facts\n(.*?)(?=\n## )", text, re.S | re.M)
+    return m.group(1).strip().split("\n") if m else []
+
+
+FACTS = key_facts()
+
+
 def usd(v):
     return f"${v:,.0f}" if v >= 10 else f"${v:,.2f}"
 
@@ -64,6 +81,7 @@ lines = [
     "",
     f"Prices last read: **{prices.get('date_modified', 'see the file')}**.",
     "",
+] + (["## Key facts", ""] + FACTS + [""] if FACTS else []) + [
     "## Lowest 30-day cost by treatment",
     "",
     "Lowest and middle price for 30 days of each treatment, with any membership the service charges on top, across the",
@@ -86,8 +104,8 @@ for name, vals in sorted(treatments.items(), key=lambda kv: min(kv[1])):
     lines.append(f"| {label} | {len(vals)} | {usd(vals[0])} | {usd(mid)} |")
 lines += [
     "",
-    "The cheapest option for each treatment, with the service and its terms, is on",
-    "[menocost.com](https://menocost.com/cheapest-hrt-online). What HRT costs per month, with and without insurance, is",
+    "The cheapest option for each treatment, with the service and its terms, is on its own page, for example",
+    "[the cheapest estradiol patch](https://menocost.com/treatments/estradiol-patch/cheapest). What HRT costs per month, with and without insurance, is",
     "answered on [How much does HRT cost?](https://menocost.com/costs/how-much-does-hrt-cost) and",
     "[The cheapest way to get HRT without insurance](https://menocost.com/costs/cheapest-way-to-get-hrt).",
     "",
