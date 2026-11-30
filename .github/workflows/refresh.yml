@@ -17,7 +17,7 @@ jobs:
       - name: Download the dataset
         run: |
           set -euo pipefail
-          for f in menopause-treatment-prices.csv menopause-treatment-prices.json menopause-pharmacy-costs.csv menopause-label-status.csv menopause-prescriptions-by-state.csv menopause-insurer-drug-lists.csv; do
+          for f in menopause-treatment-prices.csv menopause-treatment-prices.json menopause-pharmacy-costs.csv menopause-label-status.csv menopause-prescriptions-by-state.csv menopause-insurer-drug-lists.csv menopause-first-year-all-in.csv; do
             curl -fsSL --retry 3 -A "menocost-dataset-mirror (github.com)" -o "data/$f.new" "https://menocost.com/data/$f"
             test -s "data/$f.new" && mv "data/$f.new" "data/$f"
           done
