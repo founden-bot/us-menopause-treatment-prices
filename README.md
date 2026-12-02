@@ -18,14 +18,16 @@ same prices are shown service by service and treatment by treatment, with each o
 | `data/menopause-insurer-drug-lists.csv` | Menopause medicines on insurers' own drug lists (Aetna, Anthem, UnitedHealthcare, Kaiser, FEP Blue, Oscar, Cigna) and TRICARE's rules | 165 |
 | `data/menopause-first-year-all-in.csv` | A first year of online menopause care, all in, at the services readers compare: first visit, twelve months of estradiol and two follow-up visits | 13 |
 
-Prices last read: **2026-11-30**.
+Prices last read: **2026-12-02**.
 
 ## Key facts
 
 What menopause care costs in the US, one fact per line, each with the MenoCost.com page that lists every price behind it. The services' prices were last checked on their own pages on Dec 1, 2026.
 
 - HRT a month online (Dec 1, 2026): Bought from a US online service, hormone therapy runs from $19 for 30 days (ClearedRx, progesterone) with a middle of about $99, across 229 prices from 70 services (our median of their 30-day costs, membership included where a service adds one). With a prescription, generic estradiol pills cost $6.04 for 30 count at Cost Plus Drugs, plus $5.25 shipping. Source: https://menocost.com/costs/how-much-does-hrt-cost
+- First three months of HRT: Compare published 12-week and three-month self-pay prices, first visits, labs and refills, with a filter for provider-confirmed state availability. Source: https://menocost.com/costs/menopause-care-all-in-cost#first-three-months
 - A first year of online menopause care, all in (Dec 1, 2026): At the 13 online menopause services readers compare, a first year of FDA-approved estradiol (pill, patch or gel) that counts the first visit, twelve months of medicine with any membership, and 2 follow-up visits costs from at least $447 at QuickMD to $4,001 at GoodLife Health. 8 of the 13 state both a first visit and a follow-up fee, so only their totals are the whole of what counts; the others are marked "at least". Labs are not counted, and 2 follow-ups a year is our assumption, not a service's statement. Source: https://menocost.com/costs/menopause-care-all-in-cost
+- Switching HRT providers: Compare 8 services' published new-patient fees, follow-up charges and refill schedules, and the charges that can overlap while you change providers, filtered to the services that say they serve your state (every state and DC has at least one). Source: https://menocost.com/costs/switch-hrt-providers
 - Estradiol patch online (Dec 1, 2026): the lowest 30-day price is from $63 at EOS Health, and the middle of 32 prices is $129. Source: https://menocost.com/treatments/estradiol-patch
 - Estradiol gel or spray online (Dec 1, 2026): the lowest 30-day price is $69.99 at Alloy, and the middle of 10 prices is $94. Source: https://menocost.com/treatments/estradiol-gel
 - Estradiol pill online (Dec 1, 2026): the lowest 30-day price is $29 at QuickMD, and the middle of 31 prices is $89. Source: https://menocost.com/treatments/estradiol-pill
