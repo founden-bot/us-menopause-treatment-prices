@@ -11,48 +11,48 @@ same prices are shown service by service and treatment by treatment, with each o
 
 | File | What it holds | Rows |
 |---|---|---|
-| `data/menopause-treatment-prices.csv` (and `.json` with the column guide) | Self-pay prices at 75 online services | 267 |
-| `data/menopause-pharmacy-costs.csv` | What US pharmacies pay per unit (CMS NADAC), week by week, 2026-01-07 to 2026-11-25 | 4,710 |
+| `data/menopause-treatment-prices.csv` (and `.json` with the column guide) | Self-pay prices at 75 online services | 270 |
+| `data/menopause-pharmacy-costs.csv` | What US pharmacies pay per unit (CMS NADAC), week by week, 2026-01-07 to 2026-12-02 | 4,811 |
 | `data/menopause-label-status.csv` | FDA labels of menopause hormone products (DailyMed) | 271 |
 | `data/menopause-prescriptions-by-state.csv` | What Medicaid and Medicare drug plans paid for menopause medicines, by state (CMS) | 3,624 |
 | `data/menopause-insurer-drug-lists.csv` | Menopause medicines on insurers' own drug lists (Aetna, Anthem, UnitedHealthcare, Kaiser, FEP Blue, Oscar, Cigna) and TRICARE's rules | 165 |
 | `data/menopause-first-year-all-in.csv` | A first year of online menopause care, all in, at the services readers compare: first visit, twelve months of estradiol and two follow-up visits | 13 |
 
-Prices last read: **2026-12-02**.
+Prices last read: **2026-12-03**.
 
 ## Key facts
 
-What menopause care costs in the US, one fact per line, each with the MenoCost.com page that lists every price behind it. The services' prices were last checked on their own pages on Dec 2, 2026.
+What menopause care costs in the US, one fact per line, each with the MenoCost.com page that lists every price behind it. The services' prices were last checked on their own pages on Dec 4, 2026.
 
-- HRT a month online (Dec 2, 2026): Bought from a US online service, hormone therapy runs from $19 for 30 days (ClearedRx, progesterone) with a middle of about $99, across 229 prices from 70 services (our median of their 30-day costs, membership included where a service adds one). With a prescription, generic estradiol pills cost $6.04 for 30 count at Cost Plus Drugs, plus $5.25 shipping. Source: https://menocost.com/costs/how-much-does-hrt-cost
+- HRT a month online (Dec 4, 2026): Bought from a US online service, hormone therapy runs from $16 for 30 days (Interlude, compounded hormones) with a middle of about $95, across 232 prices from 70 services (our median of their 30-day costs, membership included where a service adds one). With a prescription, generic estradiol pills cost $6.04 for 30 count at Cost Plus Drugs, plus $5.25 shipping. Source: https://menocost.com/costs/how-much-does-hrt-cost
 - First three months of HRT: Compare published 12-week and three-month self-pay prices, first visits, labs and refills, with a filter for provider-confirmed state availability. Source: https://menocost.com/costs/menopause-care-all-in-cost#first-three-months
-- A first year of online menopause care, all in (Dec 2, 2026): At the 13 online menopause services readers compare, a first year of FDA-approved estradiol (pill, patch or gel) that counts the first visit, twelve months of medicine with any membership, and 2 follow-up visits costs from at least $447 at QuickMD to $4,001 at GoodLife Health. 8 of the 13 state both a first visit and a follow-up fee, so only their totals are the whole of what counts; the others are marked "at least". Labs are not counted, and 2 follow-ups a year is our assumption, not a service's statement. Source: https://menocost.com/costs/menopause-care-all-in-cost
+- A first year of online menopause care, all in (Dec 4, 2026): At the 13 online menopause services readers compare, a first year of FDA-approved estradiol (pill, patch or gel) that counts the first visit, twelve months of medicine with any membership, and 2 follow-up visits costs from at least $447 at QuickMD to $4,001 at GoodLife Health. 8 of the 13 state both a first visit and a follow-up fee, so only their totals are the whole of what counts; the others are marked "at least". Labs are not counted, and 2 follow-ups a year is our assumption, not a service's statement. Source: https://menocost.com/costs/menopause-care-all-in-cost
 - Switching HRT providers: Compare 8 services' published new-patient fees, follow-up charges and refill schedules, and the charges that can overlap while you change providers, filtered to the services that say they serve your state (every state and DC has at least one). Source: https://menocost.com/costs/switch-hrt-providers
-- Estradiol patch online (Dec 2, 2026): the lowest 30-day price is from $63 at EOS Health, and the middle of 32 prices is $129. Source: https://menocost.com/treatments/estradiol-patch
-- Estradiol gel or spray online (Dec 2, 2026): the lowest 30-day price is $69.99 at Alloy, and the middle of 10 prices is $94. Source: https://menocost.com/treatments/estradiol-gel
-- Estradiol pill online (Dec 2, 2026): the lowest 30-day price is $29 at QuickMD, and the middle of 31 prices is $89. Source: https://menocost.com/treatments/estradiol-pill
-- Vaginal estrogen online (Dec 2, 2026): the lowest 30-day price is about $20 at Interlude, and the middle of 29 prices is $89. Source: https://menocost.com/treatments/vaginal-estrogen
-- Progesterone online (Dec 2, 2026): the lowest 30-day price is $19 at ClearedRx, and the middle of 31 prices is $75. Source: https://menocost.com/treatments/progesterone
-- Estrogen and progesterone together online (Dec 2, 2026): the lowest 30-day price is $59 at Veradene, and the middle of 22 prices is $119. Source: https://menocost.com/treatments/combined-hrt
-- Compounded hormones online (Dec 2, 2026): the lowest 30-day price is from $35.87 at Novera MD, and the middle of 74 prices is $112. Source: https://menocost.com/treatments/compounded-hormones
-- Testosterone for women online (Dec 2, 2026): the lowest 30-day price is about $33 at Midi Health, and the middle of 15 prices is $99. Source: https://menocost.com/treatments/testosterone-women
-- Veozah (fezolinetant): The medicine alone: pharmacies themselves pay about $557.51 for 30 days (Veozah 45 mg tablet, CMS NADAC). Medicaid paid for 85,780 prescriptions, $615.66 each, Q3 2025 to Q2 2026; Medicare drug plans paid $727.56 a claim for Veozah in 2024 (52,780 claims), $17.77 a unit against $19.21 in 2023 (CMS). Source: https://menocost.com/treatments/fezolinetant
+- Estradiol patch online (Dec 4, 2026): the lowest 30-day price is from $63 at EOS Health, and the middle of 32 prices is $129. Source: https://menocost.com/treatments/estradiol-patch
+- Estradiol gel or spray online (Dec 4, 2026): the lowest 30-day price is $69.99 at Alloy, and the middle of 10 prices is $86. Source: https://menocost.com/treatments/estradiol-gel
+- Estradiol pill online (Dec 4, 2026): the lowest 30-day price is $29 at QuickMD, and the middle of 31 prices is $79. Source: https://menocost.com/treatments/estradiol-pill
+- Vaginal estrogen online (Dec 4, 2026): the lowest 30-day price is about $20 at Interlude, and the middle of 31 prices is $89. Source: https://menocost.com/treatments/vaginal-estrogen
+- Progesterone online (Dec 4, 2026): the lowest 30-day price is $19 at ClearedRx, and the middle of 31 prices is $75. Source: https://menocost.com/treatments/progesterone
+- Estrogen and progesterone together online (Dec 4, 2026): the lowest 30-day price is $59 at Veradene, and the middle of 22 prices is $119. Source: https://menocost.com/treatments/combined-hrt
+- Compounded hormones online (Dec 4, 2026): the lowest 30-day price is about $16 at Interlude, and the middle of 75 prices is $109. Source: https://menocost.com/treatments/compounded-hormones
+- Testosterone for women online (Dec 4, 2026): the lowest 30-day price is about $33 at Midi Health, and the middle of 15 prices is $99. Source: https://menocost.com/treatments/testosterone-women
+- Veozah (fezolinetant): Astellas lists Veozah (fezolinetant) at $583.50 for 30 days without prescription insurance. Your pharmacy sets what you pay. We checked veozahcost.com on Dec 4, 2026. The medicine alone: pharmacies themselves pay about $557.51 for 30 days (Veozah 45 mg tablet, CMS NADAC). Medicaid paid for 85,780 prescriptions, $615.66 each, Q3 2025 to Q2 2026; Medicare drug plans paid $727.56 a claim for Veozah in 2024 (52,780 claims), $17.77 a unit against $19.21 in 2023 (CMS). Source: https://menocost.com/treatments/fezolinetant
 - Lynkuet (elinzanetant): The medicine alone: pharmacies themselves pay about $598.13 for 30 days (Lynkuet 60 mg capsule (the label's dose is two a day), CMS NADAC). Medicaid paid for 1,078 prescriptions, $615.25 each, Q3 2025 to Q2 2026 (CMS). Source: https://menocost.com/treatments/elinzanetant
-- Low-dose paroxetine online (Dec 2, 2026): the lowest 30-day price is about $20 at Vyta, and the middle of 6 prices is $79. Source: https://menocost.com/treatments/paroxetine
-- Wisp (Dec 2, 2026): publishes no medicine price; quotes after a visit; a first year paying cash, all in: at least $396, medicine extra. Source: https://menocost.com/services/wisp
-- Midi Health (Dec 2, 2026): lowest 30-day price from $35 (progesterone); a first year paying cash, all in: $970. Source: https://menocost.com/services/midi-health
-- Onyx (Dec 2, 2026): lowest 30-day price about $166 (compounded hormones); a first year paying cash, all in: at least $1,996. Source: https://menocost.com/services/onyx
-- Sesame (Dec 2, 2026): publishes no medicine price; quotes after a visit; a first year paying cash, all in: at least $588, medicine extra. Source: https://menocost.com/services/sesame
-- Alloy (Dec 2, 2026): lowest 30-day price from $39.99 (estradiol pill); a first year paying cash, all in: $529. Source: https://menocost.com/services/alloy
-- Henry Meds (Dec 2, 2026): publishes no medicine price; quotes after a visit; a first year paying cash, all in: at least $1,788, medicine extra. Source: https://menocost.com/services/henry-meds
-- Healthspan (Dec 2, 2026): lowest 30-day price $163 (compounded hormones); a first year paying cash, all in: at least $1,956. Source: https://menocost.com/services/healthspan
-- Mochi Health (Dec 2, 2026): lowest 30-day price from $102 (progesterone); a first year paying cash, all in: $1,260. Source: https://menocost.com/services/mochi-health
-- Ivim Health (Dec 2, 2026): lowest 30-day price from $104 (estradiol pill); a first year paying cash, all in: $1,248. Source: https://menocost.com/services/ivim-health
-- Winona (Dec 2, 2026): lowest 30-day price from $39 (progesterone); a first year paying cash, all in: $648. Source: https://menocost.com/services/winona
-- Hone Health (Dec 2, 2026): lowest 30-day price $65 (vaginal estrogen); a first year paying cash, all in: at least $1,061. Source: https://menocost.com/services/hone-health
-- Nurx (Dec 2, 2026): lowest 30-day price from $95 (estrogen and progesterone together); a first year paying cash, all in: at least $1,140. Source: https://menocost.com/services/nurx
+- Low-dose paroxetine online (Dec 4, 2026): the lowest 30-day price is about $20 at Vyta, and the middle of 6 prices is $79. Source: https://menocost.com/treatments/paroxetine
+- Wisp (Dec 4, 2026): publishes no medicine price; quotes after a visit; a first year paying cash, all in: at least $396, medicine extra. Source: https://menocost.com/services/wisp
+- Midi Health (Dec 4, 2026): lowest 30-day price from $35 (progesterone); a first year paying cash, all in: $970. Source: https://menocost.com/services/midi-health
+- Onyx (Dec 4, 2026): lowest 30-day price about $166 (compounded hormones); a first year paying cash, all in: at least $1,996. Source: https://menocost.com/services/onyx
+- Sesame (Dec 4, 2026): publishes no medicine price; quotes after a visit; a first year paying cash, all in: at least $588, medicine extra. Source: https://menocost.com/services/sesame
+- Alloy (Dec 4, 2026): lowest 30-day price from $39.99 (estradiol pill); a first year paying cash, all in: $529. Source: https://menocost.com/services/alloy
+- Henry Meds (Dec 4, 2026): publishes no medicine price; quotes after a visit; a first year paying cash, all in: at least $1,788, medicine extra. Source: https://menocost.com/services/henry-meds
+- Healthspan (Dec 4, 2026): lowest 30-day price $163 (compounded hormones); a first year paying cash, all in: at least $1,956. Source: https://menocost.com/services/healthspan
+- Mochi Health (Dec 4, 2026): lowest 30-day price from $102 (progesterone); a first year paying cash, all in: $1,260. Source: https://menocost.com/services/mochi-health
+- Ivim Health (Dec 4, 2026): lowest 30-day price from $104 (estradiol pill); a first year paying cash, all in: $1,248. Source: https://menocost.com/services/ivim-health
+- Winona (Dec 4, 2026): lowest 30-day price from $39 (progesterone); a first year paying cash, all in: $648. Source: https://menocost.com/services/winona
+- Hone Health (Dec 4, 2026): lowest 30-day price $65 (vaginal estrogen); a first year paying cash, all in: at least $1,061. Source: https://menocost.com/services/hone-health
+- Nurx (Dec 4, 2026): lowest 30-day price from $95 (estrogen and progesterone together); a first year paying cash, all in: at least $1,140. Source: https://menocost.com/services/nurx
 - Insurance: 22 of the 154 US online menopause services we follow say on their own pages that they bill insurance, 92 say they are cash only, and 40 do not say. Source: https://menocost.com/costs/online-hrt-that-takes-insurance
-- FSA and HSA money (Dec 2, 2026): 64 US online menopause services say on their own pages that an HSA or FSA can pay. FSA money left at the end of a plan year is lost unless the plan has a grace period (up to 2 1/2 months) or a carryover (up to $680 for plan years beginning in 2026), in the IRS's words; starting FDA-approved estradiol costs from $54 at Winona (30 days of estrogen tablets at $54, the first visit free or included). Source: https://menocost.com/costs/fsa-year-end
+- FSA and HSA money (Dec 4, 2026): 65 US online menopause services say on their own pages that an HSA or FSA can pay. FSA money left at the end of a plan year is lost unless the plan has a grace period (up to 2 1/2 months) or a carryover (up to $680 for plan years beginning in 2026), in the IRS's words; starting FDA-approved estradiol costs from $54 at Winona (30 days of estrogen tablets at $54, the first visit free or included). Source: https://menocost.com/costs/fsa-year-end
 
 ## Lowest 30-day cost by treatment
 
@@ -61,15 +61,15 @@ services that publish one. Starting prices ("from") count as published.
 
 | Treatment | Services with a price | Lowest | Middle |
 |---|---|---|---|
+| [Compounded hormones](https://menocost.com/treatments/compounded-hormones) | 75 | $16 | $109 |
 | [Progesterone](https://menocost.com/treatments/progesterone) | 31 | $19 | $75 |
-| [Vaginal estrogen](https://menocost.com/treatments/vaginal-estrogen) | 29 | $20 | $89 |
+| [Vaginal estrogen](https://menocost.com/treatments/vaginal-estrogen) | 31 | $20 | $89 |
 | [Low-dose paroxetine](https://menocost.com/treatments/paroxetine) | 6 | $20 | $79 |
-| [Estradiol pill](https://menocost.com/treatments/estradiol-pill) | 31 | $29 | $89 |
+| [Estradiol pill](https://menocost.com/treatments/estradiol-pill) | 31 | $29 | $79 |
 | [Testosterone for women](https://menocost.com/treatments/testosterone-women) | 15 | $33 | $99 |
-| [Compounded hormones](https://menocost.com/treatments/compounded-hormones) | 74 | $36 | $112 |
 | [Estrogen and progesterone together](https://menocost.com/treatments/combined-hrt) | 22 | $59 | $119 |
 | [Estradiol patch](https://menocost.com/treatments/estradiol-patch) | 32 | $63 | $129 |
-| [Estradiol gel or spray](https://menocost.com/treatments/estradiol-gel) | 10 | $70 | $94 |
+| [Estradiol gel or spray](https://menocost.com/treatments/estradiol-gel) | 10 | $70 | $86 |
 
 The cheapest option for each treatment, with the service and its terms, is on its own page, for example
 [the cheapest estradiol patch](https://menocost.com/treatments/estradiol-patch/cheapest). What HRT costs per month, with and without insurance, is
@@ -168,9 +168,9 @@ Creative Commons Attribution 4.0 International (CC BY 4.0): free to share and ad
 
 > MenoCost.com, US online menopause treatment prices, https://menocost.com/data
 
-Archived versions with a DOI are on [Zenodo (December 2026 snapshot: doi:10.5281/zenodo.24829495)](https://doi.org/10.5281/zenodo.24829495) (concept DOI [10.5281/zenodo.24293626](https://doi.org/10.5281/zenodo.24293626)); the same data is on
-[Hugging Face Dataset Hub](https://huggingface.co/datasets/menocost/us-menopause-treatment-prices) and the live [Hugging Face Space](https://huggingface.co/spaces/menocost/us-menopause-treatment-prices). A report on these prices,
+Archived versions with a DOI are on [Zenodo](https://doi.org/10.5281/zenodo.24293626); the same data is on
+[Hugging Face](https://huggingface.co/datasets/menocost/us-menopause-treatment-prices). A report on these prices,
 *What US online menopause services charge for hormone therapy* (November 2026), is
-[doi:10.5281/zenodo.24558133](https://doi.org/10.5281/zenodo.24558133). AI assistants can query the same live prices directly over the open MCP server at `https://menocost.com/api/mcp` (Official MCP Registry `com.menocost/menopause-prices`; [Glama connector](https://glama.ai/mcp/connectors/com.menocost/menopause-prices)).
+[doi:10.5281/zenodo.24558133](https://doi.org/10.5281/zenodo.24558133).
 
 Prices change: before acting on one, open the service's page in `source_url`. Nothing here is medical advice.
