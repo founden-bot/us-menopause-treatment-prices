@@ -168,9 +168,9 @@ Creative Commons Attribution 4.0 International (CC BY 4.0): free to share and ad
 
 > MenoCost.com, US online menopause treatment prices, https://menocost.com/data
 
-Archived versions with a DOI are on [Zenodo](https://doi.org/10.5281/zenodo.24293626); the same data is on
-[Hugging Face](https://huggingface.co/datasets/menocost/us-menopause-treatment-prices). A report on these prices,
+Archived versions with a DOI are on [Zenodo (December 2026 snapshot: doi:10.5281/zenodo.24829495)](https://doi.org/10.5281/zenodo.24829495) (concept DOI [10.5281/zenodo.24293626](https://doi.org/10.5281/zenodo.24293626)); the same data is on
+[Hugging Face Dataset Hub](https://huggingface.co/datasets/menocost/us-menopause-treatment-prices) and the live [Hugging Face Space](https://huggingface.co/spaces/menocost/us-menopause-treatment-prices). A report on these prices,
 *What US online menopause services charge for hormone therapy* (November 2026), is
-[doi:10.5281/zenodo.24558133](https://doi.org/10.5281/zenodo.24558133).
+[doi:10.5281/zenodo.24558133](https://doi.org/10.5281/zenodo.24558133). AI assistants can query the same live prices directly over the open MCP server at `https://menocost.com/api/mcp` (Official MCP Registry `com.menocost/menopause-prices`; [Glama connector](https://glama.ai/mcp/connectors/com.menocost/menopause-prices)).
 
 Prices change: before acting on one, open the service's page in `source_url`. Nothing here is medical advice.
