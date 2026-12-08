@@ -7,7 +7,7 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "attribution": "MenoCost.com, US online menopause treatment prices, https://menocost.com/data",
- "date_modified": "2026-12-07",
+ "date_modified": "2026-12-08",
  "columns": [
   {
    "name": "price_id",
@@ -106,10 +106,6 @@
    "description": "The service's own page the price was read on."
   },
   {
-   "name": "referral_program",
-   "description": "yes when this site may earn a referral fee from the service. It lifts the service in the site's default order (disclosed beside every list); every lowest-price list ignores it."
-  },
-  {
    "name": "page",
    "description": "This site's page for the service, with every price in context."
   }
@@ -137,10 +133,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://agelessrx.com/womens-hormone-care/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/agelessrx"
   },
   {
@@ -165,10 +160,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://balancedhormonehealth.com/bhrt/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/balanced-hormone-health"
   },
   {
@@ -193,10 +187,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://balancedhormonehealth.com/bhrt/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/balanced-hormone-health"
   },
   {
@@ -221,10 +214,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bestdaysrx.com/estradiol-cream/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/bestdaysrx"
   },
   {
@@ -249,10 +241,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bestdaysrx.com/estriol-estradiol-cream/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/bestdaysrx"
   },
   {
@@ -280,7 +271,6 @@
    "still_on_page_on": "2026-12-03",
    "review_status": "current",
    "source_url": "https://joinbloomrx.com/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/bloomwell-rx"
   },
   {
@@ -305,10 +295,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinboca.com/hormone-therapy/hrt?form=oral",
-   "referral_program": "no",
    "page": "https://menocost.com/services/boca-health"
   },
   {
@@ -333,10 +322,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinboca.com/hormone-therapy/hrt?form=cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/boca-health"
   },
   {
@@ -361,10 +349,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinboca.com/hormone-therapy/hrt?form=injectable",
-   "referral_program": "no",
    "page": "https://menocost.com/services/boca-health"
   },
   {
@@ -389,10 +376,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinboca.com/hormone-therapy/hrt?form=patch",
-   "referral_program": "no",
    "page": "https://menocost.com/services/boca-health"
   },
   {
@@ -417,10 +403,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://clearedrx.com/treatments/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/clearedrx"
   },
   {
@@ -445,10 +430,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://daisyfamilyhealth.com/hormones",
-   "referral_program": "no",
    "page": "https://menocost.com/services/daisy-family-health-care"
   },
   {
@@ -473,10 +457,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-21",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://directmeds.com/solutions/hormone-health",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/direct-meds"
   },
   {
@@ -501,10 +484,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://eoshealth.care/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/eos-health"
   },
   {
@@ -529,10 +511,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://eoshealth.care/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/eos-health"
   },
   {
@@ -557,10 +538,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://femexcel.com",
-   "referral_program": "no",
    "page": "https://menocost.com/services/fem-excel"
   },
   {
@@ -585,10 +565,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://forvahealth.com/treatments/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/forva-health"
   },
   {
@@ -613,10 +592,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-12-04",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinfound.com/hrt-for-women",
-   "referral_program": "no",
    "page": "https://menocost.com/services/found"
   },
   {
@@ -641,10 +619,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://gayawellness.com/programs/hormonal-agency/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/gaya-wellness"
   },
   {
@@ -669,10 +646,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodgirlrx.com/products/bi-est-progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/good-girl-rx"
   },
   {
@@ -697,10 +673,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://healthicare.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/healthicare"
   },
   {
@@ -725,10 +700,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://gethealthspan.com/treatments/bi-est-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/healthspan"
   },
   {
@@ -753,10 +727,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.holosmedspa.com/bhrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/holos-bhrt"
   },
   {
@@ -781,10 +754,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.holosmedspa.com/bhrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/holos-bhrt"
   },
   {
@@ -809,10 +781,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -837,10 +808,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -865,10 +835,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -893,10 +862,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://hormonetreatmentcenters.com",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hormone-treatment-centers"
   },
   {
@@ -920,11 +888,10 @@
    "bills_insurance": "no",
    "hsa_fsa": "yes",
    "all_50_states": null,
-   "checked_on": "2026-11-29",
+   "checked_on": "2026-12-08",
    "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://www.innerbalance.com/treatment/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/inner-balance"
   },
   {
@@ -949,10 +916,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://getinterlude.com/shop/dhea-vaginal-cream/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/interlude"
   },
   {
@@ -980,7 +946,6 @@
    "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://www.ithrivemd.com/hormone-therapy/female-bioidentical-hormone-replacement-therapy/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ithrivemd"
   },
   {
@@ -1005,10 +970,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ivimhealth.com/estradiol-hypospray/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ivim-health"
   },
   {
@@ -1033,10 +997,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://ivologist.com/hormone-therapy/hormone-replacement",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ivologist"
   },
   {
@@ -1061,10 +1024,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/estrogen",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -1089,10 +1051,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/estrogen",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -1117,10 +1078,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -1145,10 +1105,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinjosie.com/category/hrt/estradiol-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/join-josie"
   },
   {
@@ -1173,10 +1132,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinjosie.com/category/hrt/progesterone-estradiol-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/join-josie"
   },
   {
@@ -1201,10 +1159,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://lifemd.com/learn/how-much-does-hrt-cost-without-insurance",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/lifemd"
   },
   {
@@ -1229,10 +1186,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://mademed.com/product/estradiol-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/mademed"
   },
   {
@@ -1257,10 +1213,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://mademed.com/product/progesterone-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/mademed"
   },
   {
@@ -1285,10 +1240,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://medleanrx.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/medleanrx"
   },
   {
@@ -1313,10 +1267,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://medleanrx.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/medleanrx"
   },
   {
@@ -1341,10 +1294,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://medleanrx.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/medleanrx"
   },
   {
@@ -1369,10 +1321,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://medleanrx.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/medleanrx"
   },
   {
@@ -1397,10 +1348,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://medleanrx.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/medleanrx"
   },
   {
@@ -1425,10 +1375,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.joinmidi.com/store/dhea-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/midi-health"
   },
   {
@@ -1453,10 +1402,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.joinmidi.com/store/estradiol-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/midi-health"
   },
   {
@@ -1481,10 +1429,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.musely.com/estrogencream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/musely"
   },
   {
@@ -1509,10 +1456,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://naviomd.com/product/biest",
-   "referral_program": "no",
    "page": "https://menocost.com/services/navio-md"
   },
   {
@@ -1537,10 +1483,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://neuvemd.com/programs/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/neuve-md"
   },
   {
@@ -1565,10 +1510,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://neuvemd.com/programs/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/neuve-md"
   },
   {
@@ -1593,10 +1537,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://neuvemd.com/programs/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/neuve-md"
   },
   {
@@ -1621,10 +1564,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.noom.com/blog/weight-management/noom-cost-2/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/noom"
   },
   {
@@ -1649,10 +1591,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://noveramd.com/estradiol",
-   "referral_program": "no",
    "page": "https://menocost.com/services/noveramd"
   },
   {
@@ -1677,10 +1618,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://noveramd.com/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/noveramd"
   },
   {
@@ -1705,10 +1645,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://nrgclinic.com/how-much-does-womens-hrt-cost-at-nrg-clinic/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/nrg-clinic"
   },
   {
@@ -1733,10 +1672,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://nrgclinic.com/how-much-does-womens-hrt-cost-at-nrg-clinic/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/nrg-clinic"
   },
   {
@@ -1764,7 +1702,6 @@
    "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://quiz.oaklovesyou.com/buyforher",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/oak"
   },
   {
@@ -1789,10 +1726,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://onyxweightloss.com/womens-hormones",
-   "referral_program": "no",
    "page": "https://menocost.com/services/onyx"
   },
   {
@@ -1817,10 +1753,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.pallashealth.co/hormone-therapy/texas",
-   "referral_program": "no",
    "page": "https://menocost.com/services/pallas-health"
   },
   {
@@ -1845,10 +1780,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://pepscribe.com/treatments/biest",
-   "referral_program": "no",
    "page": "https://menocost.com/services/pepscribe"
   },
   {
@@ -1872,11 +1806,10 @@
    "bills_insurance": "no",
    "hsa_fsa": "yes",
    "all_50_states": "yes",
-   "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://rowtelehealth.com/hers.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/row-telehealth"
   },
   {
@@ -1900,11 +1833,10 @@
    "bills_insurance": "no",
    "hsa_fsa": "yes",
    "all_50_states": "yes",
-   "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://rowtelehealth.com/hers.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/row-telehealth"
   },
   {
@@ -1928,11 +1860,10 @@
    "bills_insurance": "no",
    "hsa_fsa": "yes",
    "all_50_states": "yes",
-   "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://rowtelehealth.com/hers.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/row-telehealth"
   },
   {
@@ -1942,7 +1873,7 @@
    "treatment": "Compounded hormones",
    "product": "Progesterone cream (30 g)",
    "compounded": "yes",
-   "advertised_price": "from $149 /mo (30 g; 60 g $219/mo, 90 g $269/mo)",
+   "advertised_price": "Cream for the skin · 30 g from $149 /mo ... 60 g $219/mo ... 90 g $269/mo",
    "price_usd_30_days": 149,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -1956,11 +1887,10 @@
    "bills_insurance": "no",
    "hsa_fsa": "yes",
    "all_50_states": "yes",
-   "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://rowtelehealth.com/hers.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/row-telehealth"
   },
   {
@@ -1984,11 +1914,10 @@
    "bills_insurance": "no",
    "hsa_fsa": "yes",
    "all_50_states": "yes",
-   "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://rowtelehealth.com/hers.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/row-telehealth"
   },
   {
@@ -2013,10 +1942,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://sliver.health/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/sliver"
   },
   {
@@ -2041,10 +1969,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-12-06",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://somirahealth.com/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/somira-health"
   },
   {
@@ -2069,10 +1996,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://theedithealth.com/pdp-biest-v2.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-edit"
   },
   {
@@ -2082,7 +2008,7 @@
    "treatment": "Compounded hormones",
    "product": "Estradiol cream (transdermal)",
    "compounded": null,
-   "advertised_price": "Estradiol cream $83 / month $249 every 3 months",
+   "advertised_price": "Estradiol cream $83 / month billed $249 every 3 months",
    "price_usd_30_days": 83,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -2092,15 +2018,14 @@
    "membership_added_usd": null,
    "cost_per_30_days_with_membership_usd": 83,
    "start_fee_usd": 49,
-   "includes": "Medication, clinician-led care and standard shipping, billed every 3 months",
+   "includes": "Prescribed medication, clinician messaging during active care, dose adjustments, care-plan follow-up and standard shipping, billed every 3 months",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "no",
-   "checked_on": "2026-11-30",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://veradene.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/veradene"
   },
   {
@@ -2110,7 +2035,7 @@
    "treatment": "Compounded hormones",
    "product": "Estradiol cream with micronized progesterone",
    "compounded": null,
-   "advertised_price": "Estradiol cream with micronized progesterone $93 / month $279 every 3 months",
+   "advertised_price": "Estradiol cream with micronized progesterone $93 / month billed $279 every 3 months",
    "price_usd_30_days": 93,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -2120,15 +2045,14 @@
    "membership_added_usd": null,
    "cost_per_30_days_with_membership_usd": 93,
    "start_fee_usd": 49,
-   "includes": "Medication, clinician-led care and standard shipping, billed every 3 months",
+   "includes": "Prescribed medication, clinician messaging during active care, dose adjustments, care-plan follow-up and standard shipping, billed every 3 months",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "no",
-   "checked_on": "2026-11-30",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://veradene.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/veradene"
   },
   {
@@ -2156,7 +2080,6 @@
    "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://startverge.com/womens-hormones-product/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/verge"
   },
   {
@@ -2181,10 +2104,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bywinona.com/product/estrogen-body-cream",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/winona"
   },
   {
@@ -2209,10 +2131,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bywinona.com/product/estrogen-body-cream-with-progesterone",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/winona"
   },
   {
@@ -2237,10 +2158,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bywinona.com/product/progesterone-body-cream",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/winona"
   },
   {
@@ -2265,10 +2185,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://youthnsoul.com/plan/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/youth-and-soul"
   },
   {
@@ -2293,10 +2212,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://youthnsoul.com/plan/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/youth-and-soul"
   },
   {
@@ -2321,10 +2239,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.myalloy.com/solutions/divigel-estradiol-gel",
-   "referral_program": "no",
    "page": "https://menocost.com/services/alloy"
   },
   {
@@ -2349,10 +2266,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.myalloy.com/solutions/evamist",
-   "referral_program": "no",
    "page": "https://menocost.com/services/alloy"
   },
   {
@@ -2377,10 +2293,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://clearedrx.com/treatments/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/clearedrx"
   },
   {
@@ -2405,10 +2320,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://eoshealth.care/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/eos-health"
   },
   {
@@ -2433,10 +2347,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://galaglp1.com/hormone-health/hrt-cost-without-insurance",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/gala-health"
   },
   {
@@ -2461,10 +2374,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://getskinnyonline.com/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/get-skinny-online"
   },
   {
@@ -2489,10 +2401,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodgirlrx.com/products/estradiol-gel",
-   "referral_program": "no",
    "page": "https://menocost.com/services/good-girl-rx"
   },
   {
@@ -2517,10 +2428,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -2545,10 +2455,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.intimaterose.com/pages/menopause-treatment-online",
-   "referral_program": "no",
    "page": "https://menocost.com/services/intimate-rose"
   },
   {
@@ -2573,10 +2482,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telezenmd.com/hormone-therapy/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/telezen-md"
   },
   {
@@ -2601,10 +2509,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -2629,10 +2536,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -2657,10 +2563,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -2685,10 +2590,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-12-07",
-   "still_on_page_on": null,
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://tides-health.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tides-health"
   },
   {
@@ -2713,10 +2617,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://agelessrx.com/womens-hormone-care/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/agelessrx"
   },
   {
@@ -2741,10 +2644,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.myalloy.com/solutions/estradiol-patch",
-   "referral_program": "no",
    "page": "https://menocost.com/services/alloy"
   },
   {
@@ -2769,10 +2671,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bestdaysrx.com/estradiol-patches/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/bestdaysrx"
   },
   {
@@ -2800,7 +2701,6 @@
    "still_on_page_on": "2026-12-03",
    "review_status": "current",
    "source_url": "https://joinbloomrx.com/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/bloomwell-rx"
   },
   {
@@ -2825,10 +2725,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://clearedrx.com/treatments/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/clearedrx"
   },
   {
@@ -2853,10 +2752,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://clearedrx.com/treatments/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/clearedrx"
   },
   {
@@ -2881,10 +2779,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.coreagerx.com/product/estrogen",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/coreage-rx"
   },
   {
@@ -2909,10 +2806,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://effecty.com/hormones/estradiol-patch",
-   "referral_program": "no",
    "page": "https://menocost.com/services/effecty"
   },
   {
@@ -2937,10 +2833,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://eoshealth.care/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/eos-health"
   },
   {
@@ -2965,10 +2860,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://galaglp1.com/hormone-health/hrt-cost-without-insurance",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/gala-health"
   },
   {
@@ -2993,10 +2887,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://getskinnyonline.com/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/get-skinny-online"
   },
   {
@@ -3021,10 +2914,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodgirlrx.com/products/estradiol-patch",
-   "referral_program": "no",
    "page": "https://menocost.com/services/good-girl-rx"
   },
   {
@@ -3049,10 +2941,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-27",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodlifehealth.ai/learning-center/bioidentical-hormone-therapy-at-pharmacy-cost",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/goodlife-health"
   },
   {
@@ -3077,10 +2968,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -3105,10 +2995,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.intimaterose.com/pages/menopause-treatment-online",
-   "referral_program": "no",
    "page": "https://menocost.com/services/intimate-rose"
   },
   {
@@ -3133,10 +3022,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ivimhealth.com/estradiol-patch/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ivim-health"
   },
   {
@@ -3161,10 +3049,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/estrogen",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -3189,10 +3076,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinjosie.com/category/hrt/estradiol-patch",
-   "referral_program": "no",
    "page": "https://menocost.com/services/join-josie"
   },
   {
@@ -3217,10 +3103,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-02",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://koramd.com/products/hormone-therapy",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/kora-md"
   },
   {
@@ -3245,10 +3130,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-29",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinmochi.com/medications/estradiol-patch",
-   "referral_program": "no",
    "page": "https://menocost.com/services/mochi-health"
   },
   {
@@ -3273,10 +3157,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://neuvemd.com/programs/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/neuve-md"
   },
   {
@@ -3301,10 +3184,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.noom.com/blog/weight-management/noom-cost-2/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/noom"
   },
   {
@@ -3329,10 +3211,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.pallashealth.co/hormone-therapy/texas",
-   "referral_program": "no",
    "page": "https://menocost.com/services/pallas-health"
   },
   {
@@ -3357,10 +3238,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://quick.md/prescription/estradiol-patches/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/quickmd"
   },
   {
@@ -3385,10 +3265,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-12-06",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://somirahealth.com/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/somira-health"
   },
   {
@@ -3413,10 +3292,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telepeptide.org/programs/estradiol-patch",
-   "referral_program": "no",
    "page": "https://menocost.com/services/telepep"
   },
   {
@@ -3441,10 +3319,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telezenmd.com/hormone-therapy/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/telezen-md"
   },
   {
@@ -3469,10 +3346,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -3497,10 +3373,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-12-07",
-   "still_on_page_on": null,
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://tides-health.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tides-health"
   },
   {
@@ -3525,10 +3400,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.tydewellness.com/hormone-replacement-therapy/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tyde-wellness"
   },
   {
@@ -3538,7 +3412,7 @@
    "treatment": "Estradiol patch",
    "product": "Estradiol patch",
    "compounded": null,
-   "advertised_price": "Estradiol patch $89 / month $267 every 3 months",
+   "advertised_price": "Estradiol patch $89 / month billed $267 every 3 months",
    "price_usd_30_days": 89,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -3548,15 +3422,14 @@
    "membership_added_usd": null,
    "cost_per_30_days_with_membership_usd": 89,
    "start_fee_usd": 49,
-   "includes": "Medication, clinician-led care and standard shipping, billed every 3 months",
+   "includes": "Prescribed medication, clinician messaging during active care, dose adjustments, care-plan follow-up and standard shipping, billed every 3 months",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "no",
-   "checked_on": "2026-11-30",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://veradene.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/veradene"
   },
   {
@@ -3581,10 +3454,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://vevamd.com/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/vevamd"
   },
   {
@@ -3609,10 +3481,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.weightwatchers.com/us/blog/health/your-top-qs-about-menopause-hormone-therapy-kits-answered",
-   "referral_program": "no",
    "page": "https://menocost.com/services/weightwatchers"
   },
   {
@@ -3637,10 +3508,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bywinona.com/product/estrogen-patch",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/winona"
   },
   {
@@ -3665,10 +3535,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://zevay.com/product/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/zevay"
   },
   {
@@ -3693,10 +3562,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://agelessrx.com/womens-hormone-care/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/agelessrx"
   },
   {
@@ -3721,10 +3589,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.myalloy.com/solutions/estradiol-pill",
-   "referral_program": "no",
    "page": "https://menocost.com/services/alloy"
   },
   {
@@ -3752,7 +3619,6 @@
    "still_on_page_on": "2026-12-03",
    "review_status": "current",
    "source_url": "https://joinbloomrx.com/estradiol-capsules/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/bloomwell-rx"
   },
   {
@@ -3780,7 +3646,6 @@
    "still_on_page_on": "2026-12-03",
    "review_status": "current",
    "source_url": "https://joinbloomrx.com/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/bloomwell-rx"
   },
   {
@@ -3805,10 +3670,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://chia.health/protocol/hrt-women",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/chia-health"
   },
   {
@@ -3833,10 +3697,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://clearedrx.com/treatments/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/clearedrx"
   },
   {
@@ -3861,10 +3724,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.coreagerx.com/product/estrogen",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/coreage-rx"
   },
   {
@@ -3889,10 +3751,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://effecty.com/hormones/estradiol-tablet",
-   "referral_program": "no",
    "page": "https://menocost.com/services/effecty"
   },
   {
@@ -3917,10 +3778,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://eoshealth.care/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/eos-health"
   },
   {
@@ -3945,10 +3805,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://forvahealth.com/treatments/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/forva-health"
   },
   {
@@ -3973,10 +3832,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-05",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://galaglp1.com/hormone-health/estradiol",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/gala-health"
   },
   {
@@ -4001,10 +3859,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-22",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodgirlrx.com/products/estradiol-tablet",
-   "referral_program": "no",
    "page": "https://menocost.com/services/good-girl-rx"
   },
   {
@@ -4029,10 +3886,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-27",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodlifehealth.ai/learning-center/bioidentical-hormone-therapy-at-pharmacy-cost",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/goodlife-health"
   },
   {
@@ -4057,10 +3913,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.intimaterose.com/pages/menopause-treatment-online",
-   "referral_program": "no",
    "page": "https://menocost.com/services/intimate-rose"
   },
   {
@@ -4085,10 +3940,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-19",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ionicmd.com/menopause/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ionicmd"
   },
   {
@@ -4113,10 +3967,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ivimhealth.com/estradiol/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ivim-health"
   },
   {
@@ -4141,10 +3994,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-02",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://koramd.com/products/hormone-therapy",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/kora-md"
   },
   {
@@ -4169,10 +4021,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://mademed.com/product/estradiol-tablet",
-   "referral_program": "no",
    "page": "https://menocost.com/services/mademed"
   },
   {
@@ -4200,7 +4051,6 @@
    "still_on_page_on": "2026-12-07",
    "review_status": "current",
    "source_url": "https://joinmochi.com/medications/estradiol",
-   "referral_program": "no",
    "page": "https://menocost.com/services/mochi-health"
   },
   {
@@ -4225,10 +4075,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://nrgclinic.com/how-much-does-womens-hrt-cost-at-nrg-clinic/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/nrg-clinic"
   },
   {
@@ -4253,10 +4102,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://pepscribe.com/treatments/estradiol",
-   "referral_program": "no",
    "page": "https://menocost.com/services/pepscribe"
   },
   {
@@ -4281,10 +4129,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://quick.md/prescription/estradiol-tablets/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/quickmd"
   },
   {
@@ -4308,11 +4155,10 @@
    "bills_insurance": "no",
    "hsa_fsa": "yes",
    "all_50_states": "yes",
-   "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://rowtelehealth.com/hers.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/row-telehealth"
   },
   {
@@ -4337,10 +4183,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telepeptide.org/programs/estradiol-oral",
-   "referral_program": "no",
    "page": "https://menocost.com/services/telepep"
   },
   {
@@ -4365,10 +4210,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telezenmd.com/hormone-therapy/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/telezen-md"
   },
   {
@@ -4393,10 +4237,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -4421,10 +4264,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-12-07",
-   "still_on_page_on": null,
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://tides-health.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tides-health"
   },
   {
@@ -4449,10 +4291,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.tydewellness.com/hormone-replacement-therapy/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tyde-wellness"
   },
   {
@@ -4462,7 +4303,7 @@
    "treatment": "Estradiol pill",
    "product": "Oral estradiol",
    "compounded": null,
-   "advertised_price": "Oral estradiol $39 / month $117 every 3 months",
+   "advertised_price": "Oral estradiol $39 / month billed $117 every 3 months",
    "price_usd_30_days": 39,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -4472,15 +4313,14 @@
    "membership_added_usd": null,
    "cost_per_30_days_with_membership_usd": 39,
    "start_fee_usd": 49,
-   "includes": "Medication, clinician-led care and standard shipping, billed every 3 months",
+   "includes": "Prescribed medication, clinician messaging during active care, dose adjustments, care-plan follow-up and standard shipping, billed every 3 months",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "no",
-   "checked_on": "2026-11-30",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://veradene.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/veradene"
   },
   {
@@ -4508,7 +4348,6 @@
    "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://startverge.com/womens-hormones-product/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/verge"
   },
   {
@@ -4533,10 +4372,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://vevamd.com/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/vevamd"
   },
   {
@@ -4561,10 +4399,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://virgo-meds.com/pages/menopause-hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/virgo-meds"
   },
   {
@@ -4589,10 +4426,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bywinona.com/product/estrogen-tablet",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/winona"
   },
   {
@@ -4617,10 +4453,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://zevay.com/product/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/zevay"
   },
   {
@@ -4645,10 +4480,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-12-04",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinfound.com/hrt-for-women",
-   "referral_program": "no",
    "page": "https://menocost.com/services/found"
   },
   {
@@ -4673,10 +4507,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://fountain.net/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/fountain-hrt"
   },
   {
@@ -4701,10 +4534,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://galaglp1.com/hormone-health/hrt-cost-without-insurance",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/gala-health"
   },
   {
@@ -4729,10 +4561,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://getskinnyonline.com/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/get-skinny-online"
   },
   {
@@ -4757,10 +4588,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.intimaterose.com/pages/menopause-treatment-online",
-   "referral_program": "no",
    "page": "https://menocost.com/services/intimate-rose"
   },
   {
@@ -4785,10 +4615,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-19",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ionicmd.com/menopause/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ionicmd"
   },
   {
@@ -4813,10 +4642,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-19",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ionicmd.com/menopause/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ionicmd"
   },
   {
@@ -4841,10 +4669,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ivimhealth.com/estradiol-progesterone/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ivim-health"
   },
   {
@@ -4869,10 +4696,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://lifemd.com/learn/how-much-does-hrt-cost-without-insurance",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/lifemd"
   },
   {
@@ -4897,10 +4723,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.nurx.com/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/nurx"
   },
   {
@@ -4925,10 +4750,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telezenmd.com/hormone-therapy/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/telezen-md"
   },
   {
@@ -4953,10 +4777,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telezenmd.com/hormone-therapy/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/telezen-md"
   },
   {
@@ -4981,10 +4804,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telezenmd.com/hormone-therapy/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/telezen-md"
   },
   {
@@ -5009,10 +4831,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -5037,10 +4858,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -5065,10 +4885,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-12-07",
-   "still_on_page_on": null,
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://tides-health.com/menopause-hormone-therapy",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tides-health"
   },
   {
@@ -5078,7 +4897,7 @@
    "treatment": "Estrogen and progesterone together",
    "product": "Estradiol patch with micronized progesterone",
    "compounded": null,
-   "advertised_price": "Estradiol patch with micronized progesterone $109 / month $327 every 3 months",
+   "advertised_price": "Estradiol patch with micronized progesterone $109 / month billed $327 every 3 months",
    "price_usd_30_days": 109,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -5088,15 +4907,14 @@
    "membership_added_usd": null,
    "cost_per_30_days_with_membership_usd": 109,
    "start_fee_usd": 49,
-   "includes": "Medication, clinician-led care and standard shipping, billed every 3 months",
+   "includes": "Prescribed medication, clinician messaging during active care, dose adjustments, care-plan follow-up and standard shipping, billed every 3 months",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "no",
-   "checked_on": "2026-11-30",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://veradene.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/veradene"
   },
   {
@@ -5106,7 +4924,7 @@
    "treatment": "Estrogen and progesterone together",
    "product": "Oral estradiol with micronized progesterone",
    "compounded": null,
-   "advertised_price": "Oral estradiol with micronized progesterone $59 / month $177 every 3 months",
+   "advertised_price": "Oral estradiol with micronized progesterone $59 / month billed $177 every 3 months",
    "price_usd_30_days": 59,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -5116,15 +4934,14 @@
    "membership_added_usd": null,
    "cost_per_30_days_with_membership_usd": 59,
    "start_fee_usd": 49,
-   "includes": "Medication, clinician-led care and standard shipping, billed every 3 months",
+   "includes": "Prescribed medication, clinician messaging during active care, dose adjustments, care-plan follow-up and standard shipping, billed every 3 months",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "no",
-   "checked_on": "2026-11-30",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://veradene.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/veradene"
   },
   {
@@ -5149,10 +4966,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://vevamd.com/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/vevamd"
   },
   {
@@ -5177,10 +4993,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://virgo-meds.com/pages/menopause-hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/virgo-meds"
   },
   {
@@ -5205,10 +5020,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://virgo-meds.com/pages/menopause-hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/virgo-meds"
   },
   {
@@ -5233,10 +5047,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.weightwatchers.com/us/blog/health/your-top-qs-about-menopause-hormone-therapy-kits-answered",
-   "referral_program": "no",
    "page": "https://menocost.com/services/weightwatchers"
   },
   {
@@ -5261,10 +5074,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://youthnsoul.com/plan/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/youth-and-soul"
   },
   {
@@ -5289,10 +5101,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://youthnsoul.com/plan/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/youth-and-soul"
   },
   {
@@ -5317,10 +5128,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://zevay.com/product/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/zevay"
   },
   {
@@ -5345,10 +5155,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.intimaterose.com/pages/menopause-treatment-online",
-   "referral_program": "no",
    "page": "https://menocost.com/services/intimate-rose"
   },
   {
@@ -5373,10 +5182,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-19",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ionicmd.com/menopause/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ionicmd"
   },
   {
@@ -5401,10 +5209,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-02",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://koramd.com/products/hormone-therapy",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/kora-md"
   },
   {
@@ -5429,10 +5236,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-12-07",
-   "still_on_page_on": null,
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://tides-health.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tides-health"
   },
   {
@@ -5457,10 +5263,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://virgo-meds.com/pages/menopause-hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/virgo-meds"
   },
   {
@@ -5485,10 +5290,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://vyta.co/hot-flash-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/vyta"
   },
   {
@@ -5513,10 +5317,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://zevay.com/product/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/zevay"
   },
   {
@@ -5541,10 +5344,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://agelessrx.com/womens-hormone-care/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/agelessrx"
   },
   {
@@ -5569,10 +5371,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://balancedhormonehealth.com/bhrt/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/balanced-hormone-health"
   },
   {
@@ -5597,10 +5398,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://clearedrx.com/treatments/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/clearedrx"
   },
   {
@@ -5625,10 +5425,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.coreagerx.com/product/progesterone-oral",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/coreage-rx"
   },
   {
@@ -5653,10 +5452,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://daisyfamilyhealth.com/hormones",
-   "referral_program": "no",
    "page": "https://menocost.com/services/daisy-family-health-care"
   },
   {
@@ -5681,10 +5479,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://eoshealth.care/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/eos-health"
   },
   {
@@ -5709,10 +5506,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://femexcel.com",
-   "referral_program": "no",
    "page": "https://menocost.com/services/fem-excel"
   },
   {
@@ -5737,10 +5533,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://forvahealth.com/treatments/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/forva-health"
   },
   {
@@ -5765,10 +5560,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-12-04",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinfound.com/womens-hormones/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/found"
   },
   {
@@ -5793,10 +5587,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-27",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodlifehealth.ai/learning-center/bioidentical-hormone-therapy-at-pharmacy-cost",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/goodlife-health"
   },
   {
@@ -5821,10 +5614,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -5849,10 +5641,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-19",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honeybeehealth.com/drugs/details/prometrium/bionpharma",
-   "referral_program": "no",
    "page": "https://menocost.com/services/honeybee-health"
   },
   {
@@ -5877,10 +5668,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://hormonetreatmentcenters.com/faq",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hormone-treatment-centers"
   },
   {
@@ -5905,10 +5695,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.intimaterose.com/pages/menopause-treatment-online",
-   "referral_program": "no",
    "page": "https://menocost.com/services/intimate-rose"
   },
   {
@@ -5933,10 +5722,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.ivimhealth.com/progesterone/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/ivim-health"
   },
   {
@@ -5961,10 +5749,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-12-04",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -5989,10 +5776,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -6017,10 +5803,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://mademed.com/product/progesterone-capsule",
-   "referral_program": "no",
    "page": "https://menocost.com/services/mademed"
   },
   {
@@ -6045,10 +5830,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.joinmidi.com/store/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/midi-health"
   },
   {
@@ -6076,7 +5860,6 @@
    "still_on_page_on": "2026-12-03",
    "review_status": "current",
    "source_url": "https://joinmochi.com/medications/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/mochi-health"
   },
   {
@@ -6101,10 +5884,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://naviomd.com/product/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/navio-md"
   },
   {
@@ -6129,10 +5911,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://neuvemd.com/programs/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/neuve-md"
   },
   {
@@ -6157,10 +5938,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://nrgclinic.com/how-much-does-womens-hrt-cost-at-nrg-clinic/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/nrg-clinic"
   },
   {
@@ -6185,10 +5965,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.pallashealth.co/hormone-therapy/texas",
-   "referral_program": "no",
    "page": "https://menocost.com/services/pallas-health"
   },
   {
@@ -6213,10 +5992,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://pepscribe.com/treatments/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/pepscribe"
   },
   {
@@ -6241,10 +6019,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://quick.md/prescription/progesterone-capsules/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/quickmd"
   },
   {
@@ -6254,7 +6031,7 @@
    "treatment": "Progesterone",
    "product": "Progesterone capsule (30 capsules)",
    "compounded": "yes",
-   "advertised_price": "from $119 /mo; 150 mg capsules $149/mo",
+   "advertised_price": "Capsule or troche · 30 capsules from $119 /mo ... 150 mg capsules $149/mo",
    "price_usd_30_days": 119,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -6268,11 +6045,10 @@
    "bills_insurance": "no",
    "hsa_fsa": "yes",
    "all_50_states": "yes",
-   "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://rowtelehealth.com/hers.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/row-telehealth"
   },
   {
@@ -6297,10 +6073,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-12-06",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://somirahealth.com/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/somira-health"
   },
   {
@@ -6325,10 +6100,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telepeptide.org/programs/progesterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/telepep"
   },
   {
@@ -6353,10 +6127,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telezenmd.com/hormone-therapy/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/telezen-md"
   },
   {
@@ -6381,10 +6154,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://theedithealth.com/pdp-progesterone-v2.html",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-edit"
   },
   {
@@ -6409,10 +6181,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -6437,10 +6208,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-12-07",
-   "still_on_page_on": null,
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://tides-health.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tides-health"
   },
   {
@@ -6465,10 +6235,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.tydewellness.com/hormone-replacement-therapy/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tyde-wellness"
   },
   {
@@ -6493,10 +6262,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bywinona.com/product/progesterone-capsule",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/winona"
   },
   {
@@ -6521,10 +6289,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-17",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://balancedhormonehealth.com/bhrt/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/balanced-hormone-health"
   },
   {
@@ -6549,10 +6316,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-17",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://femexcel.com",
-   "referral_program": "no",
    "page": "https://menocost.com/services/fem-excel"
   },
   {
@@ -6577,10 +6343,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-17",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://forvahealth.com/treatments/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/forva-health"
   },
   {
@@ -6605,10 +6370,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-27",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodlifehealth.ai/learning-center/bioidentical-hormone-therapy-at-pharmacy-cost",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/goodlife-health"
   },
   {
@@ -6633,10 +6397,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-12-04",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://gethealthspan.com/treatments/testosterone-cream-for-women",
-   "referral_program": "no",
    "page": "https://menocost.com/services/healthspan"
   },
   {
@@ -6661,10 +6424,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-17",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -6689,10 +6451,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-17",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -6717,10 +6478,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -6745,10 +6505,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -6773,10 +6532,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-17",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.joinmidi.com/testosterone",
-   "referral_program": "no",
    "page": "https://menocost.com/services/midi-health"
   },
   {
@@ -6801,10 +6559,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-17",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://multigenwellness.com/womens-hormone-therapy/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/multigen-wellness"
   },
   {
@@ -6829,10 +6586,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://nrgclinic.com/how-much-does-womens-hrt-cost-at-nrg-clinic/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/nrg-clinic"
   },
   {
@@ -6857,10 +6613,9 @@
    "hsa_fsa": null,
    "all_50_states": "no",
    "checked_on": "2026-11-17",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://quick.md/prescription/testosterone-cream/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/quickmd"
   },
   {
@@ -6870,7 +6625,7 @@
    "treatment": "Testosterone for women",
    "product": "Testosterone cream, added to an eligible HRT plan",
    "compounded": null,
-   "advertised_price": "Testosterone cream Added to an eligible HRT plan Where available; quarterly monitoring blood test included +$99 / month +$297 every 3 months",
+   "advertised_price": "Testosterone cream +$99 / month +$297 every 3 months on the plan charge",
    "price_usd_30_days": 99,
    "price_is_calculated": "no",
    "supply_price_usd": null,
@@ -6880,15 +6635,14 @@
    "membership_added_usd": null,
    "cost_per_30_days_with_membership_usd": 99,
    "start_fee_usd": 49,
-   "includes": "On top of an HRT plan, where available; quarterly monitoring blood test included, initial testing priced separately",
+   "includes": "On top of an eligible HRT plan, where available; the plan with testosterone includes a monitoring blood test every 3 months, baseline blood testing priced separately",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "no",
-   "checked_on": "2026-11-30",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://veradene.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/veradene"
   },
   {
@@ -6913,10 +6667,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://vevamd.com/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/vevamd"
   },
   {
@@ -6941,10 +6694,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.myalloy.com/solutions/estradiol-vaginal-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/alloy"
   },
   {
@@ -6969,10 +6721,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://clearedrx.com/treatments/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/clearedrx"
   },
   {
@@ -6997,10 +6748,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://clearedrx.com/treatments/estradiol-vaginal-cream/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/clearedrx"
   },
   {
@@ -7025,10 +6775,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.coreagerx.com/product/estrogen",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/coreage-rx"
   },
   {
@@ -7053,10 +6802,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://effecty.com/hormones/estradiol-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/effecty"
   },
   {
@@ -7081,10 +6829,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://eoshealth.care/womens-health",
-   "referral_program": "no",
    "page": "https://menocost.com/services/eos-health"
   },
   {
@@ -7109,10 +6856,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-12-04",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinfound.com/hrt-for-women",
-   "referral_program": "no",
    "page": "https://menocost.com/services/found"
   },
   {
@@ -7137,10 +6883,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://galaglp1.com/hormone-health/hrt-cost-without-insurance",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/gala-health"
   },
   {
@@ -7165,10 +6910,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodgirlrx.com/products/vaginal-estradiol-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/good-girl-rx"
   },
   {
@@ -7193,10 +6937,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-27",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://goodlifehealth.ai/learning-center/bioidentical-hormone-therapy-at-pharmacy-cost",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/goodlife-health"
   },
   {
@@ -7221,10 +6964,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://helloalpha.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hello-alpha"
   },
   {
@@ -7249,10 +6991,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -7277,10 +7018,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honehealth.com/womens/menopause-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/hone-health"
   },
   {
@@ -7305,10 +7045,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-19",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://honeybeehealth.com/drugs/details/estrace/perrigopharmaceuticals",
-   "referral_program": "no",
    "page": "https://menocost.com/services/honeybee-health"
   },
   {
@@ -7333,10 +7072,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-20",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://getinterlude.com/shop/estradiol-cream-generic/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/interlude"
   },
   {
@@ -7361,10 +7099,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://getinterlude.com/shop/estradiol-suppositories-generic/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/interlude"
   },
   {
@@ -7389,10 +7126,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://getinterlude.com/shop/estradiol-cream/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/interlude"
   },
   {
@@ -7417,10 +7153,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.intimaterose.com/pages/menopause-treatment-online",
-   "referral_program": "no",
    "page": "https://menocost.com/services/intimate-rose"
   },
   {
@@ -7445,10 +7180,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-03",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.intimaterose.com/pages/menopause-treatment-online",
-   "referral_program": "no",
    "page": "https://menocost.com/services/intimate-rose"
   },
   {
@@ -7473,10 +7207,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-12-04",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/vaginal-estrogen",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -7501,10 +7234,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-23",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joiandblokes.com/shop/women/hormone-health/vaginal-estrogen",
-   "referral_program": "no",
    "page": "https://menocost.com/services/joi-blokes"
   },
   {
@@ -7529,10 +7261,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://joinjosie.com/category/hrt/estradiol-vaginal-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/join-josie"
   },
   {
@@ -7557,10 +7288,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-12-02",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://koramd.com/products/hormone-therapy",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/kora-md"
   },
   {
@@ -7585,10 +7315,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://lifemd.com/learn/how-much-does-hrt-cost-without-insurance",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/lifemd"
   },
   {
@@ -7598,25 +7327,24 @@
    "treatment": "Vaginal estrogen",
    "product": "Vaginal Estradiol (Menopause Dryness)",
    "compounded": null,
-   "advertised_price": "Vaginal Estradiol (Menopause Dryness): From $131/mo Billed $119.81 every 28 days. Includes a $50 clinical review fee.",
-   "price_usd_30_days": 131,
+   "advertised_price": "Vaginal Estradiol (Menopause Dryness) : Starting at $67/mo $183.03 billed every 3 months before each shipment. Cancel anytime. Month to month: $119.81 every 28 days. Includes a $50 clinical review fee.",
+   "price_usd_30_days": 119.81,
    "price_is_calculated": "no",
    "supply_price_usd": null,
    "supply_days": null,
    "plan_months": null,
    "starting_from": "yes",
    "membership_added_usd": null,
-   "cost_per_30_days_with_membership_usd": 131,
+   "cost_per_30_days_with_membership_usd": 119.81,
    "start_fee_usd": null,
-   "includes": "Billed $119.81 every 28 days; includes a $50 clinical review fee, no membership fee; full refund except the clinical review fee if treatment is not the right fit",
+   "includes": "Month to month $119.81 every 28 days, or $183.03 billed every 3 months; includes a $50 clinical review fee, no membership fee; full refund except the clinical review fee if treatment is not the right fit",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "yes",
-   "checked_on": "2026-12-04",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://mymedivive.com/hrt",
-   "referral_program": "no",
    "page": "https://menocost.com/services/medivive"
   },
   {
@@ -7641,10 +7369,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.joinmidi.com/store/compounded-vaginal-estradiol-cream",
-   "referral_program": "no",
    "page": "https://menocost.com/services/midi-health"
   },
   {
@@ -7669,10 +7396,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.pallashealth.co/hormone-therapy/texas",
-   "referral_program": "no",
    "page": "https://menocost.com/services/pallas-health"
   },
   {
@@ -7697,10 +7423,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://pepscribe.com/treatments/estradiol",
-   "referral_program": "no",
    "page": "https://menocost.com/services/pepscribe"
   },
   {
@@ -7725,10 +7450,9 @@
    "hsa_fsa": null,
    "all_50_states": null,
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://surfbound.co/menopause-care",
-   "referral_program": "no",
    "page": "https://menocost.com/services/surfbound-health"
   },
   {
@@ -7753,10 +7477,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://telezenmd.com/hormone-therapy/",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/telezen-md"
   },
   {
@@ -7781,10 +7504,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -7809,10 +7531,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -7837,10 +7558,9 @@
    "hsa_fsa": "yes",
    "all_50_states": null,
    "checked_on": "2026-11-18",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://thehrtclub.com/menopause",
-   "referral_program": "no",
    "page": "https://menocost.com/services/the-hrt-club"
   },
   {
@@ -7865,10 +7585,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-12-07",
-   "still_on_page_on": null,
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://tides-health.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tides-health"
   },
   {
@@ -7893,10 +7612,9 @@
    "hsa_fsa": null,
    "all_50_states": "yes",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://www.tydewellness.com/hormone-replacement-therapy/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/tyde-wellness"
   },
   {
@@ -7906,25 +7624,24 @@
    "treatment": "Vaginal estrogen",
    "product": "Vaginal estradiol cream 0.01%",
    "compounded": null,
-   "advertised_price": "Vaginal estradiol cream $89 / month $267 every 3 months",
-   "price_usd_30_days": 89,
+   "advertised_price": "Vaginal estradiol cream $49 / month billed $147 every 3 months",
+   "price_usd_30_days": 49,
    "price_is_calculated": "no",
    "supply_price_usd": null,
    "supply_days": null,
    "plan_months": 3,
    "starting_from": "no",
    "membership_added_usd": null,
-   "cost_per_30_days_with_membership_usd": 89,
+   "cost_per_30_days_with_membership_usd": 49,
    "start_fee_usd": 49,
-   "includes": "Medication, clinician-led care and standard shipping, billed every 3 months",
+   "includes": "Prescribed medication, clinician messaging during active care, dose adjustments, care-plan follow-up and standard shipping, billed every 3 months",
    "bills_insurance": "no",
    "hsa_fsa": null,
    "all_50_states": "no",
-   "checked_on": "2026-11-30",
-   "still_on_page_on": "2026-12-07",
+   "checked_on": "2026-12-08",
+   "still_on_page_on": null,
    "review_status": "current",
    "source_url": "https://veradene.com/pricing",
-   "referral_program": "no",
    "page": "https://menocost.com/services/veradene"
   },
   {
@@ -7949,10 +7666,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://vyta.co/vaginal-dryness-treatment/",
-   "referral_program": "no",
    "page": "https://menocost.com/services/vyta"
   },
   {
@@ -7977,10 +7693,9 @@
    "hsa_fsa": "yes",
    "all_50_states": "no",
    "checked_on": "2026-11-16",
-   "still_on_page_on": "2026-12-07",
+   "still_on_page_on": "2026-12-08",
    "review_status": "current",
    "source_url": "https://bywinona.com/product/vaginal-estrogen-cream",
-   "referral_program": "yes",
    "page": "https://menocost.com/services/winona"
   }
  ]
