@@ -30,5 +30,25 @@
  {
   "name": "list_menopause_treatments",
   "description": "Every menopause treatment this site keeps a price list for, with its lowest 30-day cost, how many prices it has and its page."
+ },
+ {
+  "name": "match_hrt_cost_2027",
+  "description": "Deterministic 2027 menopause HRT cost matcher for one treatment (estradiol-patch, estradiol-gel, progesterone, fezolinetant, vaginal-estrogen), coverage (commercial, medicare, uninsured), and two-letter US state code (e.g. CA, TX, NY). Returns Cost Plus Drugs cash pharmacy floor, live FDA estradiol shortage/stock status, CMS CY 2027 Medicare Part D limits ($700 max deductible, $2,400 out-of-pocket cap), and matching online clinics serving that state."
+ },
+ {
+  "name": "calculate_hrt_cash_vs_insurance_2027",
+  "description": "Calculates 12-month US cash telehealth or direct lab panel cost versus 2027 commercial insurance deductible/copay or Medicare Part D ($700 max deductible, $2,400 annual OOP cap), plus Dec 31 FSA spend-down and marginal tax-bracket pre-tax savings by state."
+ },
+ {
+  "name": "find_state_hrt_telehealth_2027",
+  "description": "Returns state-verified US online menopause HRT clinic counts, lowest 30-day cash telehealth prices, strict NY/NJ/RI direct-access clinical lab gating status, CMS Medicaid/Medicare figures, and the pre-filled 2027 calculator URL for any US state (including top 12 hubs: CA, TX, FL, NY, IL, PA, OH, GA, NC, WA, AZ, NJ)."
+ },
+ {
+  "name": "match_hrt_formulation_fsa_2027",
+  "description": "Matches primary menopause symptoms, preferred delivery form (patch, gel, pill, cream, or non-hormonal), US state, federal tax bracket, and expiring Dec-31 FSA balance to true monthly, 12-month all-in, and after-tax cash clinic totals (with strict NY/NJ/RI lab gating and authorized checkout codes only)."
+ },
+ {
+  "name": "screen_menopause_symptoms_hrt_2027",
+  "description": "Takes up to 3 menopause symptoms, age bracket, US state, and payment preference (cash, high-deductible insurance, or Medicare Part D) and returns matched Rx tracks, whether baseline blood work is recommended or optional (with strict NY/NJ/RI direct-lab gating), state-eligible cash clinics, and pre-filled screener URL."
  }
 ]
