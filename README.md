@@ -1,5 +1,7 @@
 # US online menopause treatment prices
 
+> **NEW — 2027 US HRT & Menopause Telehealth Price Index (`2027-price-index/`)**: Includes 281 verified telehealth clinic prices across 77 US services, 46 Mark Cuban Cost Plus Drugs cash floors, CMS CY 2027 Medicare Part D statutory parameters ($700 max deductible, $2,400 out-of-pocket cap), and 23 direct-to-consumer menopause blood panels & test kits. Archival DOI: [`10.5281/zenodo.24989617`](https://doi.org/10.5281/zenodo.24989617) · Interactive Matcher: **[menocost.com/matcher](https://menocost.com/matcher)** · 25 Plan-Year 2027 Guides: **[menocost.com/costs/2027](https://menocost.com/costs/2027)** · Remote MCP Server (9 tools): `https://menocost.com/api/mcp` ([llms-full.txt](https://menocost.com/llms-full.txt))
+
 What US online menopause services charge for menopause hormone therapy and non-hormonal hot flash prescriptions,
 and what US pharmacies pay for the same medicines. Every service price is read on the service's own page, in its own
 words, with the day it was read and the page it was read on.
