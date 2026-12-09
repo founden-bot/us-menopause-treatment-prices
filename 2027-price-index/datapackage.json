@@ -1,0 +1,61 @@
+{
+  "profile": "tabular-data-package",
+  "name": "2027-us-hrt-menopause-telehealth-price-index",
+  "title": "2027 US HRT & Menopause Telehealth Price Index",
+  "description": "Verified 2027 US online menopause telehealth clinic prices, pharmacy cash floors, CMS CY 2027 Medicare Part D benefit thresholds ($700 max deductible, $2,400 out-of-pocket cap), and direct-to-consumer menopause hormone blood panels published by MenoCost.com.",
+  "version": "2027.1.0",
+  "homepage": "https://menocost.com/matcher",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MenoCost.com Interactive 2027 HRT Cost & Clinic Matcher",
+      "path": "https://menocost.com/matcher"
+    },
+    {
+      "title": "MenoCost.com 2027 Menopause Cost Guides",
+      "path": "https://menocost.com/costs/2027"
+    },
+    {
+      "title": "MenoCost.com Remote MCP Server (9 Read-Only Tools)",
+      "path": "https://menocost.com/api/mcp"
+    }
+  ],
+  "resources": [
+    {
+      "name": "2027-us-hrt-telehealth-prices",
+      "path": "2027-us-hrt-telehealth-prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "2027-us-hrt-pharmacy-cash-floors",
+      "path": "2027-us-hrt-pharmacy-cash-floors.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "2027-medicare-part-d-benefit",
+      "path": "2027-medicare-part-d-benefit.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "2027-menopause-blood-panels",
+      "path": "2027-menopause-blood-panels.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "2027-us-hrt-price-index",
+      "path": "2027-us-hrt-price-index.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
