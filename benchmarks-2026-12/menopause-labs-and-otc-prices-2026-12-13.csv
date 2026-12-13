@@ -1,0 +1,78 @@
+category,seller,product,kind,usd,hsa_fsa
+hormone_test,Dollar Tree,VeryQuick At Home Menopause Test Strip,drugstore strip,1.25,check plan
+hormone_test,Walmart,"Diagnox Menopause Stage Indicator Test Kit, at-home FSH, 2 tests",drugstore strip,7.94,check plan
+hormone_test,Walmart,"Pregmate Menopause Test Strips, 10 count",drugstore strip,14.97,check plan
+hormone_test,Walmart,"Easy@Home FSH Test Kit for Women, 5 tests",drugstore strip,14.99,check plan
+hormone_test,Ulta Lab Tests,Follicle-Stimulating Hormone (FSH) Blood Test,lab draw ordered online,26.95,check plan
+hormone_test,myLAB Box,Rapid Perimenopause & Menopause (FSH) Test,drugstore strip,30,yes
+hormone_test,Walk-In Lab,Estradiol (E2) Blood Test,lab draw ordered online,49,yes
+hormone_test,Walk-In Lab,Follicle-stimulating Hormone (FSH) Blood Test,lab draw ordered online,49,yes
+hormone_test,Ulta Lab Tests,"Estradiol, Ultrasensitive Blood Test, LC/MS/MS",lab draw ordered online,49.95,check plan
+hormone_test,Labcorp OnDemand,Follicle-Stimulating Hormone (FSH) Test,lab draw ordered online,59,yes
+hormone_test,Everlywell,FSH test,lab draw ordered online,60,yes
+hormone_test,Everlywell,Estradiol test,lab draw ordered online,60,yes
+hormone_test,Everlywell,FSH + LH test,lab draw ordered online,63,yes
+hormone_test,Quest,Post Menopause Assessment Test Panel,lab draw ordered online,72,yes
+hormone_test,Ulta Lab Tests,Menopause Discovery Pro,lab draw ordered online,74.95,check plan
+hormone_test,Private MD Labs,Estradiol Ultrasensitive (LC/MS/MS) Blood Test,lab draw ordered online,75,yes
+hormone_test,Labcorp OnDemand,Estradiol (E2) Test,lab draw ordered online,79,yes
+hormone_test,Ulta Lab Tests,Menopause Blood Test Panel 1,lab draw ordered online,87.45,check plan
+hormone_test,Private MD Labs,"Women's Hormone Light Test (Estradiol, FSH, LH, Testosterone, CBC, CMP)",lab draw ordered online,102,yes
+hormone_test,AZOVA,Perimenopause Test,mail-in kit,119,yes
+hormone_test,Advanced Trichology,Zone 1 Blood Test (DHT Hair Loss) for Women,lab draw ordered online,120,check plan
+hormone_test,Walk-In Lab,Menopause Blood Test Panel 1,lab draw ordered online,120,yes
+hormone_test,Oova,"Perimenopause Hormone Kit (15 LH and PdG strips, 15 E3G strips)",hormone tracker,129,yes
+hormone_test,myLAB Box,At Home Perimenopause Test,mail-in kit,129,yes
+hormone_test,myLAB Box,At Home Postmenopause Test,mail-in kit,129,yes
+hormone_test,Labcorp OnDemand,Menopause Test,lab draw ordered online,139,yes
+hormone_test,LetsGetChecked,Female Hormone Test,mail-in kit,139,yes
+hormone_test,Quest,Menopause & Perimenopause Assessment Test Panel,lab draw ordered online,155,yes
+hormone_test,Ulta Lab Tests,Women's Hormone Test Panel - Basic,lab draw ordered online,204.95,check plan
+hormone_test,Advanced Trichology,Zone 2 Blood Panel (Nutritional and Hormonal Hair Loss),lab draw ordered online,215,check plan
+hormone_test,Everlywell,Perimenopause Check,lab draw ordered online,229,yes
+hormone_test,Everlywell,Women's Health Test (formerly its Perimenopause Test),mail-in kit,249,yes
+hormone_test,Private MD Labs,"Women's Hormone Medium Test (Estradiol, FSH, LH, Progesterone, Testosterone, TSH, CBC, CMP)",lab draw ordered online,258,yes
+hormone_test,Ulta Lab Tests,Women's Hormone Balance & Perimenopause - Essential Lab Panel,lab draw ordered online,348,check plan
+otc_product,Estroven,Estroven Menopause Relief Sleep Cool,hot flash supplement,12.59,check plan
+otc_product,Good Clean Love,Restore Moisturizing Vaginal Gel,vaginal moisturizer,14.44,check plan
+otc_product,Replens,Replens Long Lasting Vaginal Moisturizer,vaginal moisturizer,16.98,check plan
+otc_product,Estroven,Estroven Complete Multi-Symptom Menopause Relief,hot flash supplement,17.99,check plan
+otc_product,Embr Labs,Embr Wave 2,cooling device,20,yes
+otc_product,Hairmax,"Women's 2% Minoxidil Topical Solution, USP",hair thinning,20,yes
+otc_product,EverLeakProof,Active Defence Leakproof Underwear (Black),pelvic health and bladder leaks,31.95,check plan
+otc_product,Ladywell,Perimeno,hot flash supplement,32,check plan
+otc_product,Mia Vita,Mia Vita Intimate Skin Moisturizer (gel),vaginal moisturizer,34.3,check plan
+otc_product,O Positiv,MENO Menopause Gummy Vitamin,hot flash supplement,34.99,check plan
+otc_product,Mia Vita,Mia Vita Hot Flash Relief,hot flash supplement,35,check plan
+otc_product,Advanced Trichology,FoliGROWTH Ultimate Hair Formula,hair thinning,35.16,check plan
+otc_product,Equelle,Equelle Menopause Multi-Symptom Relief,hot flash supplement,39.9,check plan
+otc_product,Advanced Trichology,DHT Blocker Maximum Strength,hair thinning,39.96,check plan
+otc_product,Midi Health,Nightly Steady Sleep+,hot flash supplement,39.99,check plan
+otc_product,Hyalo Gyn,Hyalo Gyn Vaginal Hydrating Gel (30 day supply),vaginal moisturizer,40,check plan
+otc_product,Hyalo Gyn,Hyalo Gyn Suppositories (30 day supply),vaginal moisturizer,40,check plan
+otc_product,Bonafide,Relizen,hot flash supplement,42,check plan
+otc_product,Stripes,Vag of Honor hydrating gel,vaginal moisturizer,42.5,check plan
+otc_product,Stripes,The Inside Addition,hot flash supplement,42.5,check plan
+otc_product,Therapy-G,Hair Vitamin (90 Tablets),hair thinning,44,check plan
+otc_product,Kindra,Daily V Lotion,vaginal moisturizer,44.1,yes
+otc_product,Bonafide,Thermella,hot flash supplement,45,check plan
+otc_product,Bonafide,Revaree,vaginal moisturizer,47,check plan
+otc_product,Blissy,100% Mulberry Silk Sleep Mask (White),sleepwear and bedding,49.95,check plan
+otc_product,Fresh Wisdom,MenoMojo Menopause Support,hot flash supplement,49.97,check plan
+otc_product,Bonafide,Revaree Plus,vaginal moisturizer,52,check plan
+otc_product,Perelel,Perimenopause Support Pack,hot flash supplement,58.95,check plan
+otc_product,EverLeakProof,Bliss Fit Leakproof Underwear (3-Pack),pelvic health and bladder leaks,59.95,check plan
+otc_product,Therapy-G,4 Step System Starter Kit (45 Day),hair thinning,69,check plan
+otc_product,Lusomé,Eva Sleepshirt,sleepwear and bedding,70.4,check plan
+otc_product,EverLeakProof,Total Protection Leakproof Underwear (3-Pack),pelvic health and bladder leaks,74.95,check plan
+otc_product,Lusomé,Gabriela Nightie,sleepwear and bedding,78.4,check plan
+otc_product,EverLeakProof,Black Pearl Leakproof Underwear (5-Pack),pelvic health and bladder leaks,79.95,check plan
+otc_product,Blissy,"100% Mulberry Silk Pillowcase (Standard, White)",sleepwear and bedding,109.95,check plan
+otc_product,Blissy,"100% Mulberry Silk Pillowcase (Queen, White)",sleepwear and bedding,109.95,check plan
+otc_product,Blissy,"100% Mulberry Silk Pillowcase (King, White)",sleepwear and bedding,109.95,check plan
+otc_product,Therapy-G,4 Step System Kit (90 Day),hair thinning,138,check plan
+otc_product,Advanced Trichology,Women 50+ Hair Growth Bundle,hair thinning,152.11,check plan
+otc_product,Lusomé,Donna Pajama Set,sleepwear and bedding,156.8,check plan
+otc_product,Hairmax,Ultima 9 Classic LaserComb,hair thinning,249,yes
+otc_product,Lusomé,Temperature-Regulating Sheets,sleepwear and bedding,262.4,yes
+otc_product,Hairmax,LaserBand 82 ComfortFlex,hair thinning,849,yes
