@@ -1,0 +1,39 @@
+service,menocost_page,counted_on,basis,first_visit_usd,first_30_days_usd,to_start_usd,first_visit_stated
+Interlude,https://menocost.com/services/interlude,"Estradiol vaginal cream (generic), one tube",lowest,,19.5,19.5,no
+Found,https://menocost.com/services/found,Vaginal estrogen cream,lowest,,39.67,39.67,no
+CoreAge Rx,https://menocost.com/services/coreage-rx,Estradiol oral tablet,estradiol,,44,44,no
+Musely,https://menocost.com/services/musely,The Estrogen Cream Rx (estradiol + estriol),lowest,,47,47,no
+The Edit,https://menocost.com/services/the-edit,"Micronized progesterone 100 mg, 30 capsules",lowest,0,49,49,yes
+Winona,https://menocost.com/services/winona,Estrogen tablets,estradiol,0,54,54,yes
+Nurx,https://menocost.com/services/nurx,Solstice all-in-one HRT (estrogen and daily progesterone),lowest,,59,59,no
+Telezen MD,https://menocost.com/services/telezen-md,Estradiol pill,estradiol,0,62,62,yes
+Balanced Hormone Health,https://menocost.com/services/balanced-hormone-health,Testosterone cypionate injections (by the vial),lowest,0,67,67,yes
+Gala Health,https://menocost.com/services/gala-health,Estradiol pill plan (FDA-approved oral estradiol),estradiol,0,69,69,yes
+Surna Health,https://menocost.com/services/surna-health,Estradiol tablet (FDA-approved generic),estradiol,0,69,69,yes
+AgelessRx,https://menocost.com/services/agelessrx,Estradiol pill,lowest,,74,74,no
+Intimate Rose,https://menocost.com/services/intimate-rose,Estradiol Gel,estradiol,0,79,79,yes
+Tides Health,https://menocost.com/services/tides-health,Estradiol pill (daily),estradiol,0,79,79,yes
+Virgo-Meds,https://menocost.com/services/virgo-meds,Estradiol tablet,estradiol,0,79,79,yes
+Kora MD,https://menocost.com/services/kora-md,12-Week Hormone Therapy Plan (estradiol pill),estradiol,0,88.93,88.93,yes
+Alloy,https://menocost.com/services/alloy,Estradiol pill,estradiol,49,39.99,88.99,yes
+PepScribe,https://menocost.com/services/pepscribe,"Estradiol, oral form (compounded, bioidentical)",lowest,0,89,89,yes
+MadeMed,https://menocost.com/services/mademed,Estradiol tablet 1 mg (compounded),lowest,30,62,92,yes
+Sliver,https://menocost.com/services/sliver,Hormone cream: Biest (estriol and estradiol) + Progesterone,lowest,0,99,99,yes
+VevaMD,https://menocost.com/services/vevamd,"Estrogen only, estradiol pill or cream (when your physician does not add progesterone)",estradiol,,99,99,no
+Effecty,https://menocost.com/services/effecty,Estradiol Tablet + Progesterone,estradiol,,109,109,no
+Chia Health,https://menocost.com/services/chia-health,"Menopause Relief Protocol (bioidentical estradiol tablet, with progesterone for women with a uterus)",estradiol,,119,119,no
+Row Telehealth,https://menocost.com/services/row-telehealth,Estradiol capsule (30 capsules),lowest,0,119,119,yes
+LifeMD,https://menocost.com/services/lifemd,Estradiol vaginal tablet add-on,lowest,39,82,121,yes
+Joi + Blokes,https://menocost.com/services/joi-blokes,"Estrogen patch, weekly",estradiol,0,129,129,yes
+Good Girl Rx,https://menocost.com/services/good-girl-rx,Estradiol tablet,estradiol,0,139,139,yes
+Hone Health,https://menocost.com/services/hone-health,Transdermal estradiol patch,estradiol,65,83,148,yes
+Noom,https://menocost.com/services/noom,"Noom HRT Rx, estradiol patch",estradiol,,149,149,no
+Ivologist,https://menocost.com/services/ivologist,Hormone Harmony BHRT cream,lowest,,150,150,no
+Healthspan,https://menocost.com/services/healthspan,Bi-Est 50/50 Cream,lowest,,163,163,no
+Pallas Health,https://menocost.com/services/pallas-health,Estradiol patch,estradiol,,192.86,192.86,no
+DirectMeds,https://menocost.com/services/direct-meds,"HRT Treatment Starter Kit (compounded estradiol cream, progesterone capsules, vaginal estradiol and DHEA, as the clinician prescribes)",lowest,0,197,197,yes
+Inner Balance,https://menocost.com/services/inner-balance,Oestra cream (compounded bioidentical estradiol with micronized progesterone),lowest,,199,199,no
+Fem Excel,https://menocost.com/services/fem-excel,Progesterone (compounded),lowest,99,149,248,yes
+Midi Health,https://menocost.com/services/midi-health,"Progesterone, oral micronized capsules",lowest,250,35,285,yes
+Hormone Treatment Centers,https://menocost.com/services/hormone-treatment-centers,"Women's hormone program, one hormone (typically progesterone)",lowest,350,109,459,yes
+Gaya Wellness,https://menocost.com/services/gaya-wellness,"Agency Total plan: up to three compounded hormones (estradiol, progesterone, testosterone)",lowest,299,349,648,yes
