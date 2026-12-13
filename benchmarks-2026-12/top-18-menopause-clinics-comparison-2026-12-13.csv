@@ -1,0 +1,19 @@
+service,slug,priced_offers,lowest_30d_usd,highest_30d_usd,estradiol_patch_30d_usd,estradiol_pill_30d_usd,vaginal_estrogen_30d_usd,membership_usd,first_visit_usd,bills_insurance,hsa_fsa,menocost_url
+Midi Health,midi-health,5,33.33,90.00,,,89.00,,250,yes,yes,https://menocost.com/services/midi-health
+Alloy,alloy,5,39.99,100.00,100.00,39.99,39.99,,49,no,yes,https://menocost.com/services/alloy
+Winona,winona,7,39.00,149.00,149.00,54.00,89.00,,0,no,yes,https://menocost.com/services/winona
+Evernow,evernow,0,,,,,,49,150,yes,yes,https://menocost.com/services/evernow
+Hers,hers,0,,,,,,,0,not stated,not stated,https://menocost.com/services/hers
+Hone Health,hone-health,10,53.00,105.00,83.00,,65.00,25,65,no,yes,https://menocost.com/services/hone-health
+Gala Health,gala-health,5,69.00,149.00,99.00,69.00,99.00,,0,no,yes,https://menocost.com/services/gala-health
+Interlude,interlude,4,16.33,54.50,,,19.50,,,no,yes,https://menocost.com/services/interlude
+Kora MD,kora-md,4,88.93,88.93,88.93,88.93,88.93,,0,not stated,yes,https://menocost.com/services/kora-md
+Telezen MD,telezen-md,8,62.00,156.00,132.00,62.00,79.00,0,0,no,yes,https://menocost.com/services/telezen-md
+Chia Health,chia-health,1,119.00,119.00,,119.00,,,,not stated,yes,https://menocost.com/services/chia-health
+CoreAge Rx,coreage-rx,4,44.00,134.00,134.00,44.00,55.00,0,,no,yes,https://menocost.com/services/coreage-rx
+QuickMD,quickmd,4,29.00,89.00,89.00,29.00,,,99,no,not stated,https://menocost.com/services/quickmd
+Found,found,4,39.67,119.00,,,39.67,0,,yes,yes,https://menocost.com/services/found
+Gennev,gennev,0,,,,,,,250,yes,not stated,https://menocost.com/services/gennev
+Wisp,wisp,0,,,,,,33,,no,yes,https://menocost.com/services/wisp
+Musely,musely,1,47.00,47.00,,,,,,not stated,yes,https://menocost.com/services/musely
+LifeMD,lifemd,3,82.00,149.00,,,82.00,79,79,yes,yes,https://menocost.com/services/lifemd
