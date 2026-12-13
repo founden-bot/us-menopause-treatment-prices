@@ -1,0 +1,16 @@
+rank,service,estradiol_product,first_visit_usd,estradiol_cost_per_30_days_with_membership_usd,follow_up_fee_usd,first_year_total_usd,total_is_minimum,bills_insurance,page
+1,QuickMD,Estradiol tablets,99,29,,447,yes,no,https://menocost.com/services/quickmd
+2,CoreAge Rx,Estradiol oral tablet,,44,0,528,yes,no,https://menocost.com/services/coreage-rx
+3,Alloy,Estradiol pill,49,39.99,0,528.88,no,no,https://menocost.com/services/alloy
+4,Winona,Estrogen tablets,0,54,0,648,no,no,https://menocost.com/services/winona
+5,Telezen MD,Estradiol pill,0,62,,744,yes,no,https://menocost.com/services/telezen-md
+6,Gala Health,Estradiol pill plan (FDA-approved oral estradiol),0,69,0,828,no,no,https://menocost.com/services/gala-health
+7,Hone Health,Transdermal estradiol patch,65,83,,1061,yes,no,https://menocost.com/services/hone-health
+8,Kora MD,12-Week Hormone Therapy Plan (estradiol pill),0,88.93,0,1067.16,no,,https://menocost.com/services/kora-md
+9,Ivim Health,Estradiol Tablet,0,104,0,1248,no,no,https://menocost.com/services/ivim-health
+10,Mochi Health,Estradiol tablets,0,105,0,1260,no,yes,https://menocost.com/services/mochi-health
+11,Effecty,Estradiol Tablet + Progesterone,,109,0,1308,yes,no,https://menocost.com/services/effecty
+12,Chia Health,"Menopause Relief Protocol (bioidentical estradiol tablet, with progesterone for women with a uterus)",,119,,1428,yes,,https://menocost.com/services/chia-health
+13,Good Girl Rx,Estradiol tablet,0,139,0,1668,no,no,https://menocost.com/services/good-girl-rx
+14,Pallas Health,Estradiol patch,,192.86,,2314.32,yes,no,https://menocost.com/services/pallas-health
+15,GoodLife Health,Estradiol tablets (0.5 to 2 mg),0,333.4,0,4000.8,no,no,https://menocost.com/services/goodlife-health
