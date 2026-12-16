@@ -7,6 +7,21 @@ words, with the day it was read and the page it was read on.
 This repository is a daily copy of the open dataset published at **[menocost.com/data](https://menocost.com/data)**, where the
 same prices are shown service by service and treatment by treatment, with each one's check date.
 
+## Live 2026-2027 US Menopause HRT Cost & Dec 31 FSA/HSA Guides
+
+| Question / Topic | Verified Dec 2026 Benchmark | Source Page on MenoCost.com |
+|---|---|---|
+| How much does HRT cost per month? | FDA-approved estradiol from $29/mo (QuickMD), median $91/mo across 78 US clinics; generic pills $6.04 at Cost Plus Drugs | https://menocost.com/costs/how-much-does-hrt-cost |
+| Can I use FSA or HSA for HRT before Dec 31? | Yes: 69 US clinics accept HSA/FSA cards; starting FDA-approved estradiol from $54 (Winona); IRS 2026 carryover cap $680 | https://menocost.com/costs/fsa-year-end |
+| Which online menopause clinics take HSA/FSA? | Full 69-clinic table with lowest 30-day prices, insurance status, and IRS Publication 502/969 rules | https://menocost.com/costs/hsa-fsa |
+| What does HRT cost online without insurance? | 48 cash-only US clinics (estradiol from $29/mo, progesterone from $39/mo) plus self-pay fees | https://menocost.com/costs/hrt-without-insurance |
+| What does a first year of online menopause care cost, all in? | $447 to $1,515 across 15 compared clinics (initial visit + 12 months estradiol + membership + 2 follow-ups) | https://menocost.com/costs/menopause-care-all-in-cost |
+| What is the cheapest way to get HRT without insurance? | Online visit + cash pharmacy ($6.04 estradiol pills) vs all-inclusive online clinics | https://menocost.com/costs/cheapest-way-to-get-hrt |
+| Does insurance cover HRT in 2027? | Generic estradiol on 328/328 Medicare Part D plans, 8 commercial formularies, 26 insurance-billing clinics | https://menocost.com/costs/does-insurance-cover-hrt |
+| Which online HRT clinic is best in 2027? | 73 priced clinics compared on verifiable price, Trustpilot/BBB record, insurance, and no-membership fees | https://menocost.com/costs/best-online-hrt |
+| Midi vs Alloy vs Evernow vs Winona | Unified side-by-side 30-day, first-year, insurance, and HSA/FSA table | https://menocost.com/costs/midi-vs-alloy-vs-evernow-vs-winona |
+| Individual clinic price pages | Verified pricing & terms for Winona, Midi Health, Alloy, and Evernow | https://menocost.com/services/winona · https://menocost.com/services/midi-health · https://menocost.com/services/alloy · https://menocost.com/services/evernow |
+
 ## What is in it
 
 | File | What it holds | Rows |
