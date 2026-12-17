@@ -146,6 +146,12 @@ read, is on [What a year of online menopause care costs, all in](https://menocos
 - `price_usd_30_days` is the page's own monthly price, or a supply price divided to 30 days when
   `price_is_calculated` is `yes`.
 
+## Interactive cost matcher and side-by-side clinic comparisons
+
+- [2027 Menopause HRT Cost Matcher](https://menocost.com/matcher): match cash vs. insurance options across estradiol pills, patches, gels, vaginal estrogen, combined HRT, and direct-access hormone lab panels by state.
+- [Midi vs Alloy vs Evernow vs Winona (16 Clinics Compared)](https://menocost.com/costs/midi-vs-alloy-vs-evernow-vs-winona) and [all 268 side-by-side clinic comparisons](https://menocost.com/services/compare), including [CoreAge Rx vs Midi](https://menocost.com/services/compare/coreage-rx-vs-midi-health), [Forva Health vs Midi](https://menocost.com/services/compare/forva-health-vs-midi-health), [Midi vs Pallas Health](https://menocost.com/services/compare/midi-health-vs-pallas-health), [Found vs Midi](https://menocost.com/services/compare/found-vs-midi-health), [Midi vs Sesame](https://menocost.com/services/compare/midi-health-vs-sesame), and [Midi vs Reboost](https://menocost.com/services/compare/midi-health-vs-reboost).
+- [Online Perimenopause Treatment Cost (2027)](https://menocost.com/costs/perimenopause-treatment-online), [Cash Pharmacy HRT Costs](https://menocost.com/pharmacy-costs), and [Year-End FSA & HSA Menopause HRT Guide](https://menocost.com/costs/fsa-year-end).
+
 ## Ask an AI assistant: the price server (MCP)
 
 The same records answer AI assistants through a public, read-only [Model Context Protocol](https://modelcontextprotocol.io)
