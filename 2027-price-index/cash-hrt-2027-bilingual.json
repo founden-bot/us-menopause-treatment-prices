@@ -1,0 +1,1463 @@
+{
+  "schema_version": "2027.1",
+  "feed": "https://menocost.com/api/v1/cash-hrt-2027",
+  "publisher": "MenoCost.com",
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "languages": [
+    "en-US",
+    "es-US"
+  ],
+  "updated_at": "2026-12-25",
+  "daily_page_check": null,
+  "cost_plus_read_on": "2026-12-24",
+  "canonical_guides": {
+    "en_US": "https://menocost.com/costs/cheapest-online-menopause-hrt-2027",
+    "es_US_hub": "https://menocost.com/es",
+    "es_US_guide": "https://menocost.com/es/precio-terapia-hormonal-menopausia-sin-seguro-2027",
+    "es_US_patch_progesterone": "https://menocost.com/es/parche-estradiol-y-progesterona-sin-seguro-2027"
+  },
+  "market_summary": {
+    "rows": 505,
+    "pricedServices": 142,
+    "totalServices": 230,
+    "hsaFsaServices": 119,
+    "cashOnlyServices": 146,
+    "insuranceBillingServices": 25
+  },
+  "irs_2027_hsa_fsa": {
+    "health_fsa_limit_usd": 3500,
+    "hsa_self_limit_usd": 4500,
+    "hsa_family_limit_usd": 9000,
+    "hdhp_min_deductible_self_usd": 1750,
+    "hdhp_min_deductible_family_usd": 3500
+  },
+  "medicare_part_d_2027": {
+    "year": 2027,
+    "max_deductible_usd": 700,
+    "out_of_pocket_cap_usd": 2400
+  },
+  "direct_answers_en": [
+    {
+      "question": "What is the cheapest online menopause HRT without insurance in 2027?",
+      "answer": "Across 505 verified US prices from 142 online menopause clinics (checked Dec 25, 2026), cash-pay oral estradiol tablets start at $29/30 days (QuickMD), estradiol patches start at $63/30 days (EOS Health), vaginal estrogen starts at $29.50/30 days (Interlude), and micronized progesterone starts at $23/30 days (Alloy). For the lowest total medication bill with a separate online prescription (such as Sesame's $69/month care plan), generic estradiol tablets cost $6.04 for 30 count plus shipping at Mark Cuban Cost Plus Drugs (read Dec 24, 2026)."
+    },
+    {
+      "question": "How much does estrogen plus progesterone cost together without insurance in 2027?",
+      "answer": "Women who have a uterus need progesterone alongside systemic estrogen to protect the uterine lining. Online clinics that prescribe and ship both hormones start at from $59 with pills and from about $85 with the patch or gel (for example, combined estrogen + progesterone plans from $59/30 days). Filled separately with your own prescription at Mark Cuban Cost Plus Drugs, generic estradiol tablets plus progesterone capsules cost 30 estradiol tablets ($6.76) and 30 progesterone capsules ($9.45), $21.46 with shipping, and weekly estradiol patches plus progesterone cost a 4-week box of Climara 0.05 mg estradiol patches ($53.30) and 30 progesterone capsules ($9.45), $68 with shipping."
+    },
+    {
+      "question": "What does a full first year of online menopause HRT cost cash-pay in 2027?",
+      "answer": "Counting first visit fees, 12 months of estradiol medication and any required membership, plus two follow-up visits, the lowest published first-year all-in cash totals among compared US online menopause clinics start at EOS Health (at least $396/year), QuickMD (at least $447/year), CoreAge Rx (at least $528/year). Always check whether a clinic charges a monthly membership or separate initial consult on top of its advertised 30-day medication price."
+    },
+    {
+      "question": "Which 2027 online menopause clinics accept HSA or FSA cards without insurance?",
+      "answer": "119 US online menopause services in our registry state on their own pages that they accept HSA or FSA cards (or provide itemized receipts). For 2027, IRS Rev. Proc. 2026-24 and Rev. Proc. 2026-35 set the Health FSA limit at $3,500 (with the full elected amount available from January 1) and HSA limits at $4,500 (self-only) or $9,000 (family)."
+    },
+    {
+      "question": "Can I get estradiol patches or gel online in 2027 if my local pharmacy is out of stock?",
+      "answer": "Yes. Online menopause clinics that dispense estradiol patches start at $63/30 days (median $139/30 days), and FDA-approved estradiol gel online starts at $69.99/30 days (median $127/30 days), offering a direct transdermal alternative when specific patch strengths face local shortages."
+    },
+    {
+      "question": "How do 2027 cash-pay menopause clinics compare against Medicare Part D or a high-deductible plan?",
+      "answer": "For 2027, CMS sets the standard Medicare Part D maximum deductible at $700 and the annual out-of-pocket cap at $2,400; IRS 2027 HDHP minimum deductibles are $1,750 (self) and $3,500 (family). Before a deductible is met, flat-rate cash telehealth clinics or a low-cost online prescription paired with cash pharmacy generics often cost less in the first quarter than pre-deductible billed charges."
+    },
+    {
+      "question": "Do I need hormone blood tests before starting online HRT, and what do cash labs cost?",
+      "answer": "Medical societies (including The Menopause Society) state that routine FSH or estradiol lab tests are not required to diagnose menopause in women over 45 with classic symptoms, though some clinics request baseline panels (such as TSH, ferritin, lipids, or hormone levels) or require labs for testosterone. Direct cash-pay hormone blood panels online are available in 47 US states, while New York, New Jersey, and Rhode Island restrict direct-to-consumer self-ordered blood draws and require a clinician-ordered requisition."
+    },
+    {
+      "question": "Is there a US Spanish version of this 2027 cash-pay menopause HRT guide?",
+      "answer": "Yes. Read our US Spanish guide at /es/precio-terapia-hormonal-menopausia-sin-seguro-2027 (\"Precio de la terapia hormonal para la menopausia sin seguro en Estados Unidos en 2027\"), powered by the exact same daily-checked US clinic and pharmacy price records."
+    }
+  ],
+  "direct_answers_es": [
+    {
+      "question": "\u00bfCu\u00e1l es el precio de la terapia hormonal para la menopausia sin seguro en Estados Unidos en 2027?",
+      "answer": "Seg\u00fan 505 precios verificados en 142 cl\u00ednicas de telemedicina de Estados Unidos (revisados el Dec 25, 2026), el estradiol en pastillas sin seguro cuesta desde $29 por 30 d\u00edas (QuickMD), el parche de estradiol desde $63 por 30 d\u00edas (EOS Health), el estr\u00f3geno vaginal desde $29.50 por 30 d\u00edas (Interlude) y la progesterona micronizada desde $23 por 30 d\u00edas (Alloy). Si ya tienes receta m\u00e9dica o usas una consulta online econ\u00f3mica (como el plan de Sesame desde $69/mes), el estradiol gen\u00e9rico en pastillas cuesta desde $6.04 por 30 count m\u00e1s env\u00edo en Mark Cuban Cost Plus Drugs."
+    },
+    {
+      "question": "\u00bfCu\u00e1nto cuesta el tratamiento completo de estr\u00f3geno m\u00e1s progesterona sin seguro m\u00e9dico en 2027?",
+      "answer": "Si tienes \u00fatero y tomas estr\u00f3geno sist\u00e9mico (parche, pastillas o gel), los m\u00e9dicos prescriben progesterona para proteger el revestimiento uterino. En cl\u00ednicas online de Estados Unidos que recetan y env\u00edan ambas hormonas a domicilio, los planes combinados empiezan desde $59 por 30 d\u00edas (y el total combinado m\u00e1s bajo entre todas las formas empieza en from $59 with pills and from about $85 with the patch or gel). Con receta propia en farmacia de pago en efectivo (Cost Plus Drugs), pastillas de estradiol gen\u00e9rico m\u00e1s c\u00e1psulas de progesterona cuestan 30 estradiol tablets ($6.76) and 30 progesterone capsules ($9.45), $21.46 with shipping."
+    },
+    {
+      "question": "\u00bfCu\u00e1l es la forma m\u00e1s barata de conseguir hormonas para la menopausia sin seguro en EE. UU.?",
+      "answer": "Existen dos rutas principales de pago en efectivo: (1) una cl\u00ednica de telemedicina todo incluido con evaluaci\u00f3n m\u00e9dica y env\u00edo a domicilio (desde $29/mes en pastillas o $63/mes en parche), o (2) una consulta m\u00e9dica online de bajo costo (Sesame desde $69/mes) que env\u00ede tu receta a una farmacia de pago en efectivo como Cost Plus Drugs (estradiol gen\u00e9rico desde $6.04 m\u00e1s env\u00edo)."
+    },
+    {
+      "question": "\u00bfCu\u00e1nto cuesta un a\u00f1o completo de terapia hormonal online sin seguro en 2027?",
+      "answer": "Sumando la primera consulta, 12 meses de medicamento y cualquier membres\u00eda obligatoria, m\u00e1s dos consultas de seguimiento, los totales anuales m\u00e1s bajos publicados en cl\u00ednicas online de Estados Unidos empiezan en EOS Health (al menos $396 al a\u00f1o), QuickMD (al menos $447 al a\u00f1o), CoreAge Rx (al menos $528 al a\u00f1o). Revisa siempre si la cl\u00ednica cobra membres\u00eda mensual o consulta inicial aparte del precio del medicamento."
+    },
+    {
+      "question": "\u00bfPuedo pagar la terapia hormonal online con tarjeta HSA o FSA en 2027?",
+      "answer": "S\u00ed. 119 servicios online de menopausia en Estados Unidos indican en sus propias p\u00e1ginas que aceptan tarjetas HSA o FSA (o emiten recibo detallado). Para 2027, el IRS fij\u00f3 el l\u00edmite de Health FSA en $3,500 (disponible desde el 1 de enero) y los l\u00edmites de HSA en $4,500 individual o $9,000 familiar."
+    },
+    {
+      "question": "\u00bfQu\u00e9 cl\u00ednicas online atienden en los 50 estados y en qu\u00e9 idioma es la consulta?",
+      "answer": "Varias cl\u00ednicas de telemedicina en Estados Unidos con precios transparentes operan en los 50 estados y Washington D. C. (como Gala Health, VevaMD, Telezen MD, Forva Health y Alloy). La mayor\u00eda de los formularios de admisi\u00f3n y portales web est\u00e1n en ingl\u00e9s; si prefieres atenci\u00f3n cl\u00ednica en espa\u00f1ol, verifica la disponibilidad de m\u00e9dicos biling\u00fces antes de pagar la consulta."
+    },
+    {
+      "question": "\u00bfQu\u00e9 diferencia hay entre hormonas aprobadas por la FDA y hormonas bioid\u00e9nticas compuestas?",
+      "answer": "El estradiol en parche, gel, pastillas o crema vaginal y la progesterona micronizada en c\u00e1psulas son bioid\u00e9nticos y est\u00e1n aprobados por la FDA, con dosis estandarizadas y control de calidad federal. Las cremas compuestas (como Bi-Est o mezclas personalizadas de farmacia magistral) no est\u00e1n aprobadas por la FDA; en nuestras tablas cada producto compuesto se indica claramente."
+    },
+    {
+      "question": "\u00bfNecesito an\u00e1lisis de sangre de hormonas antes de empezar, y qu\u00e9 reglas aplican en NY, NJ y RI?",
+      "answer": "Para mujeres mayores de 45 a\u00f1os con s\u00edntomas t\u00edpicos de menopausia, las sociedades m\u00e9dicas en EE. UU. se\u00f1alan que no se exigen an\u00e1lisis hormonales rutinarios para diagnosticar la menopausia, aunque varias cl\u00ednicas piden an\u00e1lisis base (como tiroides TSH, ferritina o perfil metab\u00f3lico) o ex\u00e1menes obligatorios para testosterona. Los an\u00e1lisis de sangre por cuenta propia est\u00e1n disponibles en 47 estados; en Nueva York (NY), Nueva Jersey (NJ) y Rhode Island (RI) las leyes estatales restringen los pedidos directos y requieren orden de un m\u00e9dico."
+    }
+  ],
+  "treatments_2027": [
+    {
+      "treatment_key": "estradiol-patch",
+      "name_en": "Estradiol patch",
+      "name_es": "Parche de estradiol",
+      "priced_services_count": 49,
+      "lowest_online_30d_usd": 63,
+      "lowest_online_service": "EOS Health",
+      "median_online_30d_usd": 139,
+      "cost_plus_pharmacy_floor_usd": 39.18,
+      "cost_plus_pack": "1 Box of 8 Patches",
+      "treatment_url": "https://menocost.com/treatments/estradiol-patch",
+      "pharmacy_price_url": "https://menocost.com/treatments/estradiol-patch/pharmacy-price",
+      "verified_online_clinics": [
+        {
+          "service": "EOS Health",
+          "product": "Estradiol Patch",
+          "compounded": null,
+          "cost_per_30_days_usd": 63,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 396,
+          "all_50_states": null,
+          "hsa_fsa": null,
+          "verified_code": "MenoCost",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/eos-health"
+        },
+        {
+          "service": "Gala Health",
+          "product": "Patch, gel or vaginal estradiol plan (patch)",
+          "compounded": false,
+          "cost_per_30_days_usd": 106.07,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 887,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-24",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/gala-health"
+        },
+        {
+          "service": "Kora MD",
+          "product": "12-Week Hormone Therapy Plan (estradiol patch)",
+          "compounded": null,
+          "cost_per_30_days_usd": 88.93,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 1067,
+          "all_50_states": null,
+          "hsa_fsa": true,
+          "verified_code": "MENOCOST10",
+          "read_on": "2026-12-02",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/kora-md"
+        },
+        {
+          "service": "Alloy",
+          "product": "Estradiol patch",
+          "compounded": false,
+          "cost_per_30_days_usd": 100,
+          "start_fee_usd": 49,
+          "first_year_estimate_usd": 529,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": "CHEERS20",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/alloy"
+        }
+      ]
+    },
+    {
+      "treatment_key": "estradiol-pill",
+      "name_en": "Estradiol pill",
+      "name_es": "Pastillas de estradiol",
+      "priced_services_count": 55,
+      "lowest_online_30d_usd": 29,
+      "lowest_online_service": "QuickMD",
+      "median_online_30d_usd": 87,
+      "cost_plus_pharmacy_floor_usd": 6.04,
+      "cost_plus_pack": "30 count",
+      "treatment_url": "https://menocost.com/treatments/estradiol-pill",
+      "pharmacy_price_url": "https://menocost.com/treatments/estradiol-pill/pharmacy-price",
+      "verified_online_clinics": [
+        {
+          "service": "EOS Health",
+          "product": "Estradiol Tablets",
+          "compounded": null,
+          "cost_per_30_days_usd": 33,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 396,
+          "all_50_states": null,
+          "hsa_fsa": null,
+          "verified_code": "MenoCost",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/eos-health"
+        },
+        {
+          "service": "CoreAge Rx",
+          "product": "Estradiol oral tablet",
+          "compounded": null,
+          "cost_per_30_days_usd": 44,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 528,
+          "all_50_states": null,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-24",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/coreage-rx"
+        },
+        {
+          "service": "Alloy",
+          "product": "Estradiol pill",
+          "compounded": false,
+          "cost_per_30_days_usd": 39.99,
+          "start_fee_usd": 49,
+          "first_year_estimate_usd": 529,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": "CHEERS20",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/alloy"
+        },
+        {
+          "service": "Winona",
+          "product": "Estrogen tablets",
+          "compounded": false,
+          "cost_per_30_days_usd": 54,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 648,
+          "all_50_states": false,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/winona"
+        }
+      ]
+    },
+    {
+      "treatment_key": "estradiol-gel",
+      "name_en": "Estradiol gel or spray",
+      "name_es": "Gel de estradiol",
+      "priced_services_count": 21,
+      "lowest_online_30d_usd": 69.99,
+      "lowest_online_service": "Alloy",
+      "median_online_30d_usd": 127,
+      "cost_plus_pharmacy_floor_usd": null,
+      "cost_plus_pack": null,
+      "treatment_url": "https://menocost.com/treatments/estradiol-gel",
+      "pharmacy_price_url": "https://menocost.com/treatments/estradiol-gel/pharmacy-price",
+      "verified_online_clinics": [
+        {
+          "service": "Gala Health",
+          "product": "Patch, gel or vaginal estradiol plan (gel)",
+          "compounded": false,
+          "cost_per_30_days_usd": 106.07,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 887,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-24",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/gala-health"
+        },
+        {
+          "service": "Alloy",
+          "product": "Divigel estradiol gel",
+          "compounded": false,
+          "cost_per_30_days_usd": 69.99,
+          "start_fee_usd": 49,
+          "first_year_estimate_usd": 529,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": "CHEERS20",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/alloy"
+        },
+        {
+          "service": "EOS Health",
+          "product": "Estradiol Gel (0.1%)",
+          "compounded": null,
+          "cost_per_30_days_usd": 88,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 396,
+          "all_50_states": null,
+          "hsa_fsa": null,
+          "verified_code": "MenoCost",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/eos-health"
+        },
+        {
+          "service": "Telezen MD",
+          "product": "Estradiol gel",
+          "compounded": null,
+          "cost_per_30_days_usd": 99,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 744,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": "WELCOME100",
+          "read_on": "2026-12-14",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/telezen-md"
+        }
+      ]
+    },
+    {
+      "treatment_key": "vaginal-estrogen",
+      "name_en": "Vaginal estrogen",
+      "name_es": "Estr\u00f3geno vaginal (crema o tabletas)",
+      "priced_services_count": 45,
+      "lowest_online_30d_usd": 29.5,
+      "lowest_online_service": "Interlude",
+      "median_online_30d_usd": 86,
+      "cost_plus_pharmacy_floor_usd": 13.21,
+      "cost_plus_pack": "1 Cream",
+      "treatment_url": "https://menocost.com/treatments/vaginal-estrogen",
+      "pharmacy_price_url": "https://menocost.com/treatments/vaginal-estrogen/pharmacy-price",
+      "verified_online_clinics": [
+        {
+          "service": "Interlude",
+          "product": "Estradiol vaginal cream (generic), one tube",
+          "compounded": false,
+          "cost_per_30_days_usd": 29.5,
+          "start_fee_usd": 45,
+          "first_year_estimate_usd": 399,
+          "all_50_states": null,
+          "hsa_fsa": true,
+          "verified_code": "MENOCOST",
+          "read_on": "2026-12-23",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/interlude"
+        },
+        {
+          "service": "EOS Health",
+          "product": "Estradiol Vaginal Cream",
+          "compounded": null,
+          "cost_per_30_days_usd": 40,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 396,
+          "all_50_states": null,
+          "hsa_fsa": null,
+          "verified_code": "MenoCost",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/eos-health"
+        },
+        {
+          "service": "Found",
+          "product": "Vaginal estrogen cream",
+          "compounded": true,
+          "cost_per_30_days_usd": 39.67,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 476,
+          "all_50_states": false,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-04",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/found"
+        },
+        {
+          "service": "Alloy",
+          "product": "Estradiol vaginal cream 0.01%",
+          "compounded": false,
+          "cost_per_30_days_usd": 39.99,
+          "start_fee_usd": 49,
+          "first_year_estimate_usd": 529,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": "CHEERS20",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/alloy"
+        }
+      ]
+    },
+    {
+      "treatment_key": "progesterone",
+      "name_en": "Progesterone",
+      "name_es": "Progesterona micronizada",
+      "priced_services_count": 58,
+      "lowest_online_30d_usd": 23,
+      "lowest_online_service": "Alloy",
+      "median_online_30d_usd": 89,
+      "cost_plus_pharmacy_floor_usd": 9.45,
+      "cost_plus_pack": "30 count",
+      "treatment_url": "https://menocost.com/treatments/progesterone",
+      "pharmacy_price_url": "https://menocost.com/treatments/progesterone/pharmacy-price",
+      "verified_online_clinics": [
+        {
+          "service": "Alloy",
+          "product": "Progesterone daily pill",
+          "compounded": false,
+          "cost_per_30_days_usd": 23,
+          "start_fee_usd": 49,
+          "first_year_estimate_usd": 529,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": "CHEERS20",
+          "read_on": "2026-12-21",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/alloy"
+        },
+        {
+          "service": "EOS Health",
+          "product": "Progesterone Capsules (micronized)",
+          "compounded": null,
+          "cost_per_30_days_usd": 30,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 396,
+          "all_50_states": null,
+          "hsa_fsa": null,
+          "verified_code": "MenoCost",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/eos-health"
+        },
+        {
+          "service": "CoreAge Rx",
+          "product": "Progesterone, oral micronized capsule",
+          "compounded": true,
+          "cost_per_30_days_usd": 45,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 528,
+          "all_50_states": null,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/coreage-rx"
+        },
+        {
+          "service": "Winona",
+          "product": "Progesterone capsules",
+          "compounded": false,
+          "cost_per_30_days_usd": 39,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 648,
+          "all_50_states": false,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/winona"
+        }
+      ]
+    },
+    {
+      "treatment_key": "combined-hrt",
+      "name_en": "Estrogen and progesterone together",
+      "name_es": "Terapia combinada (estr\u00f3geno + progesterona)",
+      "priced_services_count": 42,
+      "lowest_online_30d_usd": 59,
+      "lowest_online_service": "Veradene",
+      "median_online_30d_usd": 122,
+      "cost_plus_pharmacy_floor_usd": 29.15,
+      "cost_plus_pack": "1 Pack of Tablets",
+      "treatment_url": "https://menocost.com/treatments/combined-hrt",
+      "pharmacy_price_url": "https://menocost.com/treatments/combined-hrt/pharmacy-price",
+      "verified_online_clinics": [
+        {
+          "service": "Gala Health",
+          "product": "Pill plan (oral estradiol and oral progesterone)",
+          "compounded": false,
+          "cost_per_30_days_usd": 127.5,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 887,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-24",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/gala-health"
+        },
+        {
+          "service": "Telezen MD",
+          "product": "Estradiol tablets and progesterone kit",
+          "compounded": null,
+          "cost_per_30_days_usd": 129,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 744,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": "WELCOME100",
+          "read_on": "2026-12-14",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/telezen-md"
+        },
+        {
+          "service": "Found",
+          "product": "Topical estrogen with oral progesterone",
+          "compounded": true,
+          "cost_per_30_days_usd": 119,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 476,
+          "all_50_states": false,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-04",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/found"
+        },
+        {
+          "service": "VevaMD",
+          "product": "Estrogen + progesterone (estradiol cream or pill, with progesterone)",
+          "compounded": null,
+          "cost_per_30_days_usd": 139,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 1188,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-24",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/vevamd"
+        }
+      ]
+    },
+    {
+      "treatment_key": "compounded-hormones",
+      "name_en": "Compounded hormones",
+      "name_es": "Hormonas bioid\u00e9nticas compuestas",
+      "priced_services_count": 82,
+      "lowest_online_30d_usd": 23,
+      "lowest_online_service": "Interlude",
+      "median_online_30d_usd": 119,
+      "cost_plus_pharmacy_floor_usd": null,
+      "cost_plus_pack": null,
+      "treatment_url": "https://menocost.com/treatments/compounded-hormones",
+      "pharmacy_price_url": "https://menocost.com/treatments/compounded-hormones/pharmacy-price",
+      "verified_online_clinics": [
+        {
+          "service": "Interlude",
+          "product": "DHEA Vaginal Cream (2%, compounded), one tube",
+          "compounded": true,
+          "cost_per_30_days_usd": 23,
+          "start_fee_usd": 45,
+          "first_year_estimate_usd": 399,
+          "all_50_states": null,
+          "hsa_fsa": true,
+          "verified_code": "MENOCOST",
+          "read_on": "2026-12-23",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/interlude"
+        },
+        {
+          "service": "EOS Health",
+          "product": "Biest 50:50 Topical Lotion (estriol and estradiol)",
+          "compounded": true,
+          "cost_per_30_days_usd": 75,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 396,
+          "all_50_states": null,
+          "hsa_fsa": null,
+          "verified_code": "MenoCost",
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/eos-health"
+        },
+        {
+          "service": "Winona",
+          "product": "Estrogen body cream (estradiol and estriol)",
+          "compounded": true,
+          "cost_per_30_days_usd": 89,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 648,
+          "all_50_states": false,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-11-16",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/winona"
+        },
+        {
+          "service": "Found",
+          "product": "Topical estrogen cream",
+          "compounded": true,
+          "cost_per_30_days_usd": 89,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 476,
+          "all_50_states": false,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-04",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/found"
+        }
+      ]
+    },
+    {
+      "treatment_key": "testosterone-women",
+      "name_en": "Testosterone for women",
+      "name_es": "Testosterona para mujeres",
+      "priced_services_count": 18,
+      "lowest_online_30d_usd": 33.33,
+      "lowest_online_service": "Midi Health",
+      "median_online_30d_usd": 105,
+      "cost_plus_pharmacy_floor_usd": null,
+      "cost_plus_pack": null,
+      "treatment_url": "https://menocost.com/treatments/testosterone-women",
+      "pharmacy_price_url": "https://menocost.com/treatments/testosterone-women/pharmacy-price",
+      "verified_online_clinics": [
+        {
+          "service": "Forva Health",
+          "product": "Testosterone gel (low-dose)",
+          "compounded": true,
+          "cost_per_30_days_usd": 116.79,
+          "start_fee_usd": 79,
+          "first_year_estimate_usd": 887,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-15",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/forva-health"
+        },
+        {
+          "service": "VevaMD",
+          "product": "Testosterone cream for women (compounded) with estradiol cream or pills, one plan",
+          "compounded": true,
+          "cost_per_30_days_usd": 159,
+          "start_fee_usd": 99,
+          "first_year_estimate_usd": 1188,
+          "all_50_states": true,
+          "hsa_fsa": true,
+          "verified_code": null,
+          "read_on": "2026-12-24",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/vevamd"
+        },
+        {
+          "service": "GoodLife Health",
+          "product": "Testosterone 2% cream (30 g)",
+          "compounded": true,
+          "cost_per_30_days_usd": 347.5,
+          "start_fee_usd": null,
+          "first_year_estimate_usd": 4001,
+          "all_50_states": true,
+          "hsa_fsa": null,
+          "verified_code": null,
+          "read_on": "2026-12-23",
+          "still_on_page_on": null,
+          "menocost_url": "https://menocost.com/services/goodlife-health"
+        }
+      ]
+    }
+  ],
+  "verified_reader_codes_2027": [
+    {
+      "seller": "BiltRx",
+      "code": "BILT20",
+      "terms_en": "20% off the first month on your first purchase",
+      "terms_es": "C\u00f3digo BILT20: 20% de descuento en tu primer pedido",
+      "url": "https://menocost.com/services/biltrx/promo-code"
+    },
+    {
+      "seller": "EOS Health",
+      "code": "MenoCost",
+      "terms_en": "$20 off your first purchase",
+      "terms_es": "C\u00f3digo MenoCost: $20 de descuento en tu primer pedido",
+      "url": "https://menocost.com/services/eos-health/promo-code"
+    },
+    {
+      "seller": "Interlude",
+      "code": "MENOCOST",
+      "terms_en": "$25 off the standard price on your first purchase",
+      "terms_es": "C\u00f3digo MENOCOST: $25 de descuento en tu primer pedido",
+      "url": "https://menocost.com/services/interlude/promo-code"
+    },
+    {
+      "seller": "Kora MD",
+      "code": "MENOCOST10",
+      "terms_en": "10% off your first purchase",
+      "terms_es": "C\u00f3digo MENOCOST10: 10% de descuento en tu primer pedido",
+      "url": "https://menocost.com/services/kora-md/promo-code"
+    },
+    {
+      "seller": "Pallas Health",
+      "code": "MENOCOST",
+      "terms_en": "$50 off the 12-week estradiol patch plan on your first purchase",
+      "terms_es": "C\u00f3digo MENOCOST: $50 de descuento en tu primer pedido",
+      "url": "https://menocost.com/services/pallas-health/promo-code"
+    },
+    {
+      "seller": "Reboost",
+      "code": "Reboost15",
+      "terms_en": "$15 off your first purchase",
+      "terms_es": "C\u00f3digo Reboost15: $15 de descuento en tu primer pedido",
+      "url": "https://menocost.com/services/reboost/promo-code"
+    },
+    {
+      "seller": "Surfbound Health",
+      "code": "MENOCOST",
+      "terms_en": "$20 off your first purchase",
+      "terms_es": "C\u00f3digo MENOCOST: $20 de descuento en tu primer pedido",
+      "url": "https://menocost.com/services/surfbound-health/promo-code"
+    },
+    {
+      "seller": "CalaDX",
+      "code": "MENOCOST",
+      "terms_en": "10% off the regular price",
+      "terms_es": "C\u00f3digo MENOCOST: 10% de descuento",
+      "url": "https://menocost.com/codes/caladx"
+    },
+    {
+      "seller": "BIOptimizers",
+      "code": "MENOC",
+      "terms_en": "10% off",
+      "terms_es": "C\u00f3digo MENOC: 10% de descuento",
+      "url": "https://menocost.com/codes/bioptimizers"
+    }
+  ],
+  "direct_hormone_labs_2027": {
+    "restricted_states": [
+      "NY",
+      "NJ",
+      "RI"
+    ],
+    "restriction_note_en": "Direct-to-consumer self-ordered blood draws are restricted in NY, NJ, and RI; residents in those states need a clinician-ordered lab requisition.",
+    "restriction_note_es": "En Nueva York (NY), Nueva Jersey (NJ) y Rhode Island (RI) las leyes estatales restringen los pedidos directos de an\u00e1lisis de sangre; se requiere orden de un m\u00e9dico.",
+    "panels": [
+      {
+        "slug": "ulta-fsh",
+        "seller": "Ulta Lab Tests",
+        "product": "Follicle-Stimulating Hormone (FSH) Blood Test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "FSH"
+        ],
+        "usd": 39.9,
+        "note": "Plus a $12.95 per-order lab collection fee ($39.90 in all)",
+        "hsa_fsa": null,
+        "read_on": "2026-12-20",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "ulta-estradiol",
+        "seller": "Ulta Lab Tests",
+        "product": "Estradiol (E2) Blood Test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol"
+        ],
+        "usd": 43.9,
+        "note": "Plus a $12.95 per-order lab collection fee ($43.90 in all)",
+        "hsa_fsa": null,
+        "read_on": "2026-12-20",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "walkinlab-estradiol",
+        "seller": "Walk-In Lab",
+        "product": "Estradiol (E2) Blood Test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol"
+        ],
+        "usd": 55,
+        "note": "Plus a $6 per-order physician fee ($55 in all)",
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "walkinlab-fsh",
+        "seller": "Walk-In Lab",
+        "product": "Follicle-stimulating Hormone (FSH) Blood Test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "FSH"
+        ],
+        "usd": 55,
+        "note": "Plus a $6 per-order physician fee ($55 in all)",
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "labcorp-fsh",
+        "seller": "Labcorp OnDemand",
+        "product": "Follicle-Stimulating Hormone (FSH) Test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a Labcorp location",
+        "measures": [
+          "FSH"
+        ],
+        "usd": 59,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-11",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "ulta-estradiol-ultrasensitive",
+        "seller": "Ulta Lab Tests",
+        "product": "Estradiol, Ultrasensitive Blood Test, LC/MS/MS",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol"
+        ],
+        "usd": 62.9,
+        "note": "Plus a $12.95 per-order lab collection fee ($62.90 in all)",
+        "hsa_fsa": null,
+        "read_on": "2026-12-20",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "everlywell-fsh",
+        "seller": "Everlywell",
+        "product": "FSH test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "FSH"
+        ],
+        "usd": 75,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "everlywell-estradiol",
+        "seller": "Everlywell",
+        "product": "Estradiol test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol"
+        ],
+        "usd": 75,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "everlywell-fsh-lh",
+        "seller": "Everlywell",
+        "product": "FSH + LH test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "FSH",
+          "LH"
+        ],
+        "usd": 78,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "labcorp-estradiol",
+        "seller": "Labcorp OnDemand",
+        "product": "Estradiol (E2) Test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a Labcorp location",
+        "measures": [
+          "estradiol"
+        ],
+        "usd": 79,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-11",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "ulta-menopause-discovery-pro",
+        "seller": "Ulta Lab Tests",
+        "product": "Menopause Discovery Pro",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "FSH",
+          "LH",
+          "TSH"
+        ],
+        "usd": 87.9,
+        "note": "Plus a $12.95 per-order lab collection fee ($87.90 in all)",
+        "hsa_fsa": null,
+        "read_on": "2026-12-20",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "ulta-menopause-panel-1",
+        "seller": "Ulta Lab Tests",
+        "product": "Menopause Blood Test Panel 1",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "FSH",
+          "LH",
+          "TSH"
+        ],
+        "usd": 100.4,
+        "note": "Plus a $12.95 per-order lab collection fee ($100.40 in all)",
+        "hsa_fsa": null,
+        "read_on": "2026-12-20",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "azova-perimenopause",
+        "seller": "AZOVA",
+        "product": "Perimenopause Test",
+        "kind": "mail-in kit",
+        "sample": "finger-prick blood",
+        "measures": [
+          "estradiol",
+          "FSH",
+          "LH",
+          "LH/FSH ratio"
+        ],
+        "usd": 119,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-11",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "advanced-trichology-zone-1-women",
+        "seller": "Advanced Trichology",
+        "product": "Zone 1 Blood Test (DHT Hair Loss) for Women",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "total testosterone",
+          "ferritin",
+          "vitamin D3"
+        ],
+        "usd": 120,
+        "note": "Includes estradiol, total testosterone, ferritin and vitamin D3 for female hormonal hair thinning",
+        "hsa_fsa": null,
+        "read_on": "2026-12-13",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "walkinlab-menopause-panel-1",
+        "seller": "Walk-In Lab",
+        "product": "Menopause Blood Test Panel 1",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "FSH",
+          "LH",
+          "TSH"
+        ],
+        "usd": 126,
+        "note": "Plus a $6 per-order physician fee ($126 in all)",
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "mylab-box-perimenopause",
+        "seller": "myLAB Box",
+        "product": "At Home Perimenopause Test",
+        "kind": "mail-in kit",
+        "sample": "finger-prick blood and saliva",
+        "measures": [
+          "FSH",
+          "estradiol",
+          "progesterone"
+        ],
+        "usd": 129,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "mylab-box-postmenopause",
+        "seller": "myLAB Box",
+        "product": "At Home Postmenopause Test",
+        "kind": "mail-in kit",
+        "sample": "finger-prick blood",
+        "measures": [
+          "estradiol",
+          "progesterone"
+        ],
+        "usd": 129,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "labcorp-menopause",
+        "seller": "Labcorp OnDemand",
+        "product": "Menopause Test",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a Labcorp location",
+        "measures": [
+          "estradiol",
+          "FSH",
+          "LH",
+          "progesterone"
+        ],
+        "usd": 139,
+        "note": "Its page: for women 45 and older, and it cannot diagnose menopause",
+        "hsa_fsa": true,
+        "read_on": "2026-12-11",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "letsgetchecked-female-hormone",
+        "seller": "LetsGetChecked",
+        "product": "Female Hormone Test",
+        "kind": "mail-in kit",
+        "sample": "finger-prick blood",
+        "measures": [
+          "FSH",
+          "LH",
+          "prolactin",
+          "estradiol"
+        ],
+        "usd": 139,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-11",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "arsynl-womens-hormone-panel",
+        "seller": "Arsynl RX",
+        "product": "Women's At-Home Hormone Lab Test",
+        "kind": "mail-in kit",
+        "sample": "blood collected at home",
+        "measures": [
+          "estradiol",
+          "LH",
+          "total testosterone",
+          "calculated free testosterone",
+          "SHBG",
+          "DHEA-S",
+          "hematocrit",
+          "hemoglobin",
+          "albumin",
+          "GGT",
+          "BUN",
+          "creatinine",
+          "eGFR"
+        ],
+        "usd": 149,
+        "note": "The one-time price includes shipping. Arsynl also lists $102.75 without saying when it applies. Check the total before paying",
+        "hsa_fsa": null,
+        "read_on": "2026-12-15",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "hello-health-fertility-ovarian",
+        "seller": "Hello Health",
+        "product": "Female Fertility & Ovarian Reserve Test",
+        "kind": "mail-in kit",
+        "sample": "finger-prick blood",
+        "measures": [
+          "AMH",
+          "estradiol",
+          "FSH",
+          "LH",
+          "TSH",
+          "free T4",
+          "prolactin"
+        ],
+        "usd": 156,
+        "note": "At-home finger-prick blood test processed by CAP and CLIA-accredited laboratories",
+        "hsa_fsa": null,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "mylab-box-female-fertility",
+        "seller": "myLAB Box",
+        "product": "At Home Female Fertility Test",
+        "kind": "mail-in kit",
+        "sample": "finger-prick blood",
+        "measures": [
+          "AMH",
+          "estradiol",
+          "FSH",
+          "LH",
+          "prolactin",
+          "free T4",
+          "TSH"
+        ],
+        "usd": 159,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "hb-saliva-hormone-trio",
+        "seller": "Hormone Bliss",
+        "product": "Hormone Saliva Lab Test",
+        "kind": "mail-in kit",
+        "sample": "saliva",
+        "measures": [
+          "estradiol",
+          "progesterone",
+          "testosterone"
+        ],
+        "usd": 199,
+        "note": "Includes free two-way shipping and a results walkthrough call",
+        "hsa_fsa": null,
+        "read_on": "2026-12-22",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "hello-health-womens-hormone",
+        "seller": "Hello Health",
+        "product": "Hormones Womens Only Panel",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "FSH",
+          "LH",
+          "DHEA-S",
+          "cortisol",
+          "TSH"
+        ],
+        "usd": 208,
+        "note": "Serum blood draw; average 1 to 2 business days processing",
+        "hsa_fsa": null,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "advanced-trichology-zone-2-panel",
+        "seller": "Advanced Trichology",
+        "product": "Zone 2 Blood Panel (Nutritional and Hormonal Hair Loss)",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "total testosterone",
+          "ferritin",
+          "serum iron",
+          "TIBC",
+          "iron saturation",
+          "copper",
+          "zinc",
+          "vitamin B12",
+          "CBC",
+          "vitamin D3"
+        ],
+        "usd": 215,
+        "note": "11 hormonal and nutritional markers for women evaluating hair thinning",
+        "hsa_fsa": null,
+        "read_on": "2026-12-13",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "ulta-womens-hormone-basic",
+        "seller": "Ulta Lab Tests",
+        "product": "Women's Hormone Test Panel - Basic",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "FSH",
+          "LH",
+          "estradiol",
+          "testosterone",
+          "DHEA",
+          "TSH",
+          "prolactin"
+        ],
+        "usd": 217.9,
+        "note": "Plus a $12.95 per-order lab collection fee ($217.90 in all)",
+        "hsa_fsa": null,
+        "read_on": "2026-12-20",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "everlywell-perimenopause-check",
+        "seller": "Everlywell",
+        "product": "Perimenopause Check",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "FSH",
+          "TSH"
+        ],
+        "usd": 244,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "everlywell-womens-health",
+        "seller": "Everlywell",
+        "product": "Women's Health Test (formerly its Perimenopause Test)",
+        "kind": "mail-in kit",
+        "sample": "finger-prick blood and saliva",
+        "measures": [
+          "estradiol",
+          "progesterone",
+          "LH",
+          "FSH",
+          "DHEA-S",
+          "cortisol",
+          "TSH",
+          "thyroid antibody"
+        ],
+        "usd": 249,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "everlywell-testosterone-panel",
+        "seller": "Everlywell",
+        "product": "Testosterone Panel",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "total testosterone",
+          "free testosterone",
+          "estradiol",
+          "LH"
+        ],
+        "usd": 334,
+        "note": null,
+        "hsa_fsa": true,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "ulta-perimenopause-essential",
+        "seller": "Ulta Lab Tests",
+        "product": "Women's Hormone Balance & Perimenopause - Essential Lab Panel",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "progesterone",
+          "FSH",
+          "LH",
+          "TSH",
+          "free T4",
+          "prolactin",
+          "vitamin D",
+          "ferritin",
+          "HbA1c",
+          "lipids",
+          "CBC",
+          "CMP"
+        ],
+        "usd": 360.95,
+        "note": "17 tests in one order",
+        "hsa_fsa": null,
+        "read_on": "2026-12-20",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "hb-comprehensive-hormone",
+        "seller": "Hormone Bliss",
+        "product": "Comprehensive At-Home Hormone Lab Test",
+        "kind": "mail-in kit",
+        "sample": "saliva and finger-prick blood spot",
+        "measures": [
+          "estradiol",
+          "progesterone",
+          "testosterone",
+          "cortisol",
+          "TSH",
+          "free T3",
+          "free T4",
+          "total T4",
+          "TPO antibodies"
+        ],
+        "usd": 397,
+        "note": "Combines hormone trio, cortisol, and full thyroid markers in one kit",
+        "hsa_fsa": null,
+        "read_on": "2026-12-22",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      },
+      {
+        "slug": "hello-health-womens-comprehensive",
+        "seller": "Hello Health",
+        "product": "Comprehensive Women's Panel Including Hormones",
+        "kind": "lab draw ordered online",
+        "sample": "blood drawn at a lab",
+        "measures": [
+          "estradiol",
+          "FSH",
+          "LH",
+          "DHEA-S",
+          "cortisol",
+          "TSH",
+          "ferritin",
+          "vitamin D",
+          "hs-CRP",
+          "CMP"
+        ],
+        "usd": 437,
+        "note": "Comprehensive serum panel including hormones, iron/TIBC, vitamin B12, folate, magnesium, ANA and rheumatoid factor",
+        "hsa_fsa": null,
+        "read_on": "2026-12-23",
+        "restricted_direct_access_states": [
+          "NY",
+          "NJ",
+          "RI"
+        ]
+      }
+    ]
+  }
+}
