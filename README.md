@@ -20,6 +20,15 @@ same prices are shown service by service and treatment by treatment, with each o
 
 Prices last read: **2026-12-25**.
 
+## 2027 Cash-Pay Menopause HRT Without Insurance (English + US Spanish)
+
+- **Cheapest online menopause HRT 2027 without insurance (EN-US):** [menocost.com/costs/cheapest-online-menopause-hrt-2027](https://menocost.com/costs/cheapest-online-menopause-hrt-2027) ([static benchmark](https://founden-bot.github.io/us-menopause-treatment-prices/cheapest-online-menopause-hrt-2027-without-insurance.html))
+  - Across 505 verified US prices from 142 online menopause clinics (checked Dec 25, 2026), cash-pay oral estradiol tablets start at $29/30 days (QuickMD), estradiol patches start at $63/30 days (EOS Health), vaginal estrogen starts at $29.50/30 days (Interlude), and micronized progesterone starts at $23/30 days (Alloy). For the lowest total medication bill with a separate online prescription (such as Sesame's $69/month care plan), generic estradiol tablets cost $6.04 for 30 count plus shipping at Mark Cuban Cost Plus Drugs (read Dec 24, 2026).
+- **Precio de la terapia hormonal para la menopausia sin seguro 2027 (ES-US):** [menocost.com/es/precio-terapia-hormonal-menopausia-sin-seguro-2027](https://menocost.com/es/precio-terapia-hormonal-menopausia-sin-seguro-2027) ([resumen en español](https://founden-bot.github.io/us-menopause-treatment-prices/precio-terapia-hormonal-menopausia-sin-seguro-2027.html))
+  - Según 505 precios verificados en 142 clínicas de telemedicina de Estados Unidos (revisados el Dec 25, 2026), el estradiol en pastillas sin seguro cuesta desde $29 por 30 días (QuickMD), el parche de estradiol desde $63 por 30 días (EOS Health), el estrógeno vaginal desde $29.50 por 30 días (Interlude) y la progesterona micronizada desde $23 por 30 días (Alloy). Si ya tienes receta médica o usas una consulta online económica (como el plan de Sesame desde $69/mes), el estradiol genérico en pastillas cuesta desde $6.04 por 30 count más envío en Mark Cuban Cost Plus Drugs.
+- **Parche de estradiol y progesterona sin seguro 2027 (ES-US):** [menocost.com/es/parche-estradiol-y-progesterona-sin-seguro-2027](https://menocost.com/es/parche-estradiol-y-progesterona-sin-seguro-2027)
+- **Live Bilingual Feed (JSON / Markdown / NDJSON, CC BY 4.0, no API key):** [menocost.com/api/v1/cash-hrt-2027](https://menocost.com/api/v1/cash-hrt-2027) | Snapshot in this repo: [`2027-price-index/cash-hrt-2027-bilingual.json`](2027-price-index/cash-hrt-2027-bilingual.json)
+
 ## Key facts
 
 What menopause care costs in the US, one fact per line, each with the MenoCost.com page that lists every price behind it. The services' prices were last checked on their own pages on Dec 25, 2026.
