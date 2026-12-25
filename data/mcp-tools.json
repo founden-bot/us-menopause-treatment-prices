@@ -9,7 +9,7 @@
  },
  {
   "name": "find_menopause_pharmacy_cash_prices",
-  "description": "What a menopause medicine costs at a cash pharmacy without insurance, with a prescription: Mark Cuban Cost Plus Drugs' own published prices for the brand and its generic (estradiol tablets, patches, gel, vaginal cream, inserts and ring, progesterone, Prempro, Activella, Premarin, paroxetine 7.5 mg), a pharmacy membership's flat monthly price where its own page names the medicine (Amazon Pharmacy RxPass for estradiol tablets), and for brands Cost Plus does not sell, what US pharmacies pay (CMS NADAC) and the maker's savings program. Accepts a treatment or a brand: \"estradiol patch\", \"progesterone\", \"Premarin\", \"Estring\", \"Imvexxy\". Returns each product, strength, pack, price before shipping, shipping, the day read, the source, and the page."
+  "description": "What a menopause medicine costs at a cash pharmacy without insurance, with a prescription: Mark Cuban Cost Plus Drugs' own published prices for the brand and its generic (estradiol tablets, patches, gel, vaginal cream, inserts and ring, progesterone, Prempro, Activella, Premarin, paroxetine 7.5 mg), a pharmacy membership whose own list names the medicine and who may join it (Amazon Pharmacy RxPass for estradiol tablets), and for brands Cost Plus does not sell, what US pharmacies pay (CMS NADAC) and the maker's savings program. Accepts a treatment or a brand: \"estradiol patch\", \"progesterone\", \"Premarin\", \"Estring\", \"Imvexxy\". Returns each product, strength, pack, price before shipping, shipping, the day read, the source, and the page."
  },
  {
   "name": "menopause_boxed_warning_status",
@@ -25,7 +25,7 @@
  },
  {
   "name": "menopause_public_payers",
-  "description": "What Medicaid paid per prescription (CMS State Drug Utilization Data, newest four quarters) and what Medicare drug plans paid per claim (CMS Part D Prescribers by Geography and Drug, newest year) for a menopause treatment, nationally or in one US state, with each drug's Medicare spending per unit over five years. What a payer paid, not a price a person pays. Accepts a treatment, e.g. \"estradiol patch\", and an optional two-letter state code, e.g. \"TX\"."
+  "description": "What Medicaid paid per prescription (CMS State Drug Utilization Data, newest four quarters) and what Medicare drug plans paid per claim (CMS Part D Prescribers by Geography and Drug, newest year) for a menopause treatment, nationally or in one US state, with each drug's Medicare spending per unit over five years, and how many 2027 Medicare drug plans list the medicine, company by company, with what 30 days usually cost on them. What a payer paid is not a price a person pays. Accepts a treatment, e.g. \"estradiol patch\", and an optional two-letter state code, e.g. \"TX\"."
  },
  {
   "name": "list_menopause_treatments",
@@ -37,7 +37,7 @@
  },
  {
   "name": "calculate_hrt_cash_vs_insurance_2027",
-  "description": "Calculates 12-month US cash telehealth or direct lab panel cost versus 2027 commercial insurance deductible/copay or Medicare Part D ($700 max deductible, $2,400 annual OOP cap), plus Dec 31 FSA spend-down and marginal tax-bracket pre-tax savings by state."
+  "description": "Calculates 12-month US cash telehealth or direct lab panel cost versus 2027 commercial insurance deductible/copay or Medicare Part D ($700 max deductible, $2,400 annual OOP cap), plus what an FSA balance covers and marginal tax-bracket pre-tax savings by state."
  },
  {
   "name": "find_state_hrt_telehealth_2027",
@@ -45,7 +45,7 @@
  },
  {
   "name": "match_hrt_formulation_fsa_2027",
-  "description": "Matches primary menopause symptoms, preferred delivery form (patch, gel, pill, cream, or non-hormonal), US state, federal tax bracket, and expiring Dec-31 FSA balance to true monthly, 12-month all-in, and after-tax cash clinic totals (with strict NY/NJ/RI lab gating and authorized checkout codes only)."
+  "description": "Matches primary menopause symptoms, preferred delivery form (patch, gel, pill, cream, or non-hormonal), US state, federal tax bracket, and FSA or HSA balance to true monthly, 12-month all-in, and after-tax cash clinic totals (with strict NY/NJ/RI lab gating and authorized checkout codes only)."
  },
  {
   "name": "screen_menopause_symptoms_hrt_2027",
