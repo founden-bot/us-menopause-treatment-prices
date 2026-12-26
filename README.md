@@ -20,6 +20,11 @@ same prices are shown service by service and treatment by treatment, with each o
 
 Prices last read: **2026-12-25**.
 
+## Live US Estrogen Patch & Estradiol Gel Stock Tracker (Daily Availability)
+
+- **Live US Stock Tracker by Strength:** [menocost.com/in-stock/estrogen-patch](https://menocost.com/in-stock/estrogen-patch) | [Estradiol gel stock](https://menocost.com/in-stock/estradiol-gel) | [Shortage hub](https://menocost.com/costs/estradiol-shortage) | [Free iPhone & Android tracker app](https://menocost.com/hrt-patch-tracker-app) ([static snapshot](https://founden-bot.github.io/us-menopause-treatment-prices/us-estrogen-patch-stock-tracker-2027.html))
+- **Live Stock API & MCP Tool:** [Markdown feed](https://menocost.com/api/v1/hrt-stock-tracker?format=markdown) | [JSON feed](https://menocost.com/api/v1/hrt-stock-tracker?format=json) | repo copies: `2027-price-index/us-estrogen-patch-stock-tracker.md` & `.json` (also via MCP tool `check_hrt_stock_tracker_2027`; no open license is claimed over Mark Cuban Cost Plus Drugs pharmacy stock records)
+
 ## 2027 Switch & Save on Menopause Care (6-Month Cash Calculator & Brand Briefs)
 
 - **Interactive 6-Month Cash-Savings Calculator:** [menocost.com/switch](https://menocost.com/switch) ([static benchmark](https://founden-bot.github.io/us-menopause-treatment-prices/switch-and-save-menopause-care-2027.html))
