@@ -20,6 +20,12 @@ same prices are shown service by service and treatment by treatment, with each o
 
 Prices last read: **2026-12-25**.
 
+## 2027 Switch & Save on Menopause Care (6-Month Cash Calculator & Brand Briefs)
+
+- **Interactive 6-Month Cash-Savings Calculator:** [menocost.com/switch](https://menocost.com/switch) ([static benchmark](https://founden-bot.github.io/us-menopause-treatment-prices/switch-and-save-menopause-care-2027.html))
+- **Citable Markdown & JSON Briefs (CC BY 4.0):** [Markdown brief](https://menocost.com/api/v1/switch-savings-2027?format=markdown) | [JSON feed](https://menocost.com/api/v1/switch-savings-2027?format=json) | repo copies: `2027-price-index/switch-savings-2027.md` & `2027-price-index/switch-savings-2027.json` (also via MCP tool `compare_switch_savings_2027`)
+- **10 Head-to-Head Brand Guides:** Midi Health, Evernow, Hone Health, Inner Balance (Oestra), Gennev, Nurx, Healthspan, Joi + Blokes, Mochi Health, and PlushCare.
+
 ## 2027 Cash-Pay Menopause HRT Without Insurance (English + US Spanish)
 
 - **Cheapest online menopause HRT 2027 without insurance (EN-US):** [menocost.com/costs/cheapest-online-menopause-hrt-2027](https://menocost.com/costs/cheapest-online-menopause-hrt-2027) ([static benchmark](https://founden-bot.github.io/us-menopause-treatment-prices/cheapest-online-menopause-hrt-2027-without-insurance.html))
