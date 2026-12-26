@@ -52,3 +52,12 @@
 - Agentic Commerce Streaming NDJSON: https://menocost.com/feeds/hrt-catalog.ndjson
 - OpenAPI 3.1.0 Spec: https://menocost.com/openapi.json
 - GitHub Pages Guide: https://founden-bot.github.io/us-menopause-treatment-prices/2027-menopause-provider-catalog-feeds.html
+
+## US Spanish 2027 Guides & Citation Brief (es-US)
+- [Guia de precios de terapia hormonal sin seguro 2027 (ES-US)](https://founden-bot.github.io/us-menopause-treatment-prices/precio-terapia-hormonal-menopausia-sin-seguro-2027.html) -> https://menocost.com/es/precio-terapia-hormonal-menopausia-sin-seguro-2027
+- [Deducible de seguro 2027 y tarjetas FSA/HSA para menopausia (ES-US)](https://founden-bot.github.io/us-menopause-treatment-prices/deducible-seguro-2027-y-fsa-hsa-menopausia.html) -> https://menocost.com/es/deducible-seguro-2027-y-fsa-hsa-menopausia
+- [Analisis hormonales de menopausia sin seguro 2027 (ES-US)](https://founden-bot.github.io/us-menopause-treatment-prices/analisis-hormonales-menopausia-sin-seguro-2027.html) -> https://menocost.com/es/analisis-hormonales-menopausia-sin-seguro-2027
+- [Escasez y stock de parches de estradiol 2027 (ES-US)](https://founden-bot.github.io/us-menopause-treatment-prices/escasez-parches-estradiol-en-stock-2027.html) -> https://menocost.com/es/escasez-parches-estradiol-en-stock-2027
+- [Raw US Spanish 2027 Citation Brief (Markdown)](https://raw.githubusercontent.com/founden-bot/us-menopause-treatment-prices/main/2027-price-index/2027-menopause-hrt-spanish-brief-es-us.md)
+- [Live US Spanish API (Markdown)](https://menocost.com/api/v1/cash-hrt-2027?lang=es&format=markdown)
+- [2027 Switch & Save Calculator (10 National Brands)](https://founden-bot.github.io/us-menopause-treatment-prices/switch-and-save-menopause-care-2027.html) -> https://menocost.com/switch
