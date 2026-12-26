@@ -32,7 +32,7 @@
 |---|---|---:|---:|---:|---:|---|---|---|
 | EOS Health | Estradiol patch | $63 | $0 | $378 | $292 | Check | MenoCost | [Details](https://menocost.com/services/eos-health) |
 | Gala Health | Estradiol patch | $106.07 | $0 | $636 | $34 | Yes | None | [Details](https://menocost.com/services/gala-health) |
-| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $136 | Yes | MENOCOST10 | [Details](https://menocost.com/services/kora-md) |
+| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $136 | Yes | None | [Details](https://menocost.com/services/kora-md) |
 | Alloy | Estradiol patch | $100 | $49 | $649 | $21 | Yes | CHEERS20 | [Details](https://menocost.com/services/alloy) |
 | VevaMD | Estradiol patch | $116.33 | Check page | $698 | $0 | Yes | None | [Details](https://menocost.com/services/vevamd) |
 
@@ -49,7 +49,7 @@
 |---|---|---:|---:|---:|---:|---|---|---|
 | EOS Health | Estradiol patch | $63 | $0 | $378 | $156 | Check | MenoCost | [Details](https://menocost.com/services/eos-health) |
 | Gala Health | Estradiol patch | $106.07 | $0 | $636 | $0 | Yes | None | [Details](https://menocost.com/services/gala-health) |
-| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $0 | Yes | MENOCOST10 | [Details](https://menocost.com/services/kora-md) |
+| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $0 | Yes | None | [Details](https://menocost.com/services/kora-md) |
 | Alloy | Estradiol patch | $100 | $49 | $649 | $0 | Yes | CHEERS20 | [Details](https://menocost.com/services/alloy) |
 | VevaMD | Estradiol patch | $116.33 | Check page | $698 | $0 | Yes | None | [Details](https://menocost.com/services/vevamd) |
 
@@ -66,7 +66,7 @@
 |---|---|---:|---:|---:|---:|---|---|---|
 | EOS Health | Estradiol patch | $63 | $0 | $378 | $185 | Check | MenoCost | [Details](https://menocost.com/services/eos-health) |
 | Gala Health | Estradiol patch | $106.07 | $0 | $636 | $0 | Yes | None | [Details](https://menocost.com/services/gala-health) |
-| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $29 | Yes | MENOCOST10 | [Details](https://menocost.com/services/kora-md) |
+| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $29 | Yes | None | [Details](https://menocost.com/services/kora-md) |
 | Alloy | Estradiol patch | $100 | $49 | $649 | $0 | Yes | CHEERS20 | [Details](https://menocost.com/services/alloy) |
 | VevaMD | Estradiol patch | $116.33 | Check page | $698 | $0 | Yes | None | [Details](https://menocost.com/services/vevamd) |
 
@@ -100,7 +100,7 @@
 |---|---|---:|---:|---:|---:|---|---|---|
 | EOS Health | Estradiol patch | $63 | $0 | $378 | $281 | Check | MenoCost | [Details](https://menocost.com/services/eos-health) |
 | Gala Health | Estradiol patch | $106.07 | $0 | $636 | $23 | Yes | None | [Details](https://menocost.com/services/gala-health) |
-| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $125 | Yes | MENOCOST10 | [Details](https://menocost.com/services/kora-md) |
+| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $125 | Yes | None | [Details](https://menocost.com/services/kora-md) |
 | Alloy | Estradiol patch | $100 | $49 | $649 | $10 | Yes | CHEERS20 | [Details](https://menocost.com/services/alloy) |
 | VevaMD | Estradiol patch | $116.33 | Check page | $698 | $0 | Yes | None | [Details](https://menocost.com/services/vevamd) |
 
@@ -151,7 +151,7 @@
 |---|---|---:|---:|---:|---:|---|---|---|
 | EOS Health | Estradiol patch | $63 | $0 | $378 | $495 | Check | MenoCost | [Details](https://menocost.com/services/eos-health) |
 | Gala Health | Estradiol patch | $106.07 | $0 | $636 | $237 | Yes | None | [Details](https://menocost.com/services/gala-health) |
-| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $339 | Yes | MENOCOST10 | [Details](https://menocost.com/services/kora-md) |
+| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $339 | Yes | None | [Details](https://menocost.com/services/kora-md) |
 | Alloy | Estradiol patch | $100 | $49 | $649 | $224 | Yes | CHEERS20 | [Details](https://menocost.com/services/alloy) |
 | VevaMD | Estradiol patch | $116.33 | Check page | $698 | $175 | Yes | None | [Details](https://menocost.com/services/vevamd) |
 
@@ -168,7 +168,7 @@
 |---|---|---:|---:|---:|---:|---|---|---|
 | EOS Health | Estradiol patch | $63 | $0 | $378 | $528 | Check | MenoCost | [Details](https://menocost.com/services/eos-health) |
 | Gala Health | Estradiol patch | $106.07 | $0 | $636 | $270 | Yes | None | [Details](https://menocost.com/services/gala-health) |
-| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $372 | Yes | MENOCOST10 | [Details](https://menocost.com/services/kora-md) |
+| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $372 | Yes | None | [Details](https://menocost.com/services/kora-md) |
 | Alloy | Estradiol patch | $100 | $49 | $649 | $257 | Yes | CHEERS20 | [Details](https://menocost.com/services/alloy) |
 | VevaMD | Estradiol patch | $116.33 | Check page | $698 | $208 | Yes | None | [Details](https://menocost.com/services/vevamd) |
 
@@ -185,7 +185,7 @@
 |---|---|---:|---:|---:|---:|---|---|---|
 | EOS Health | Estradiol patch | $63 | $0 | $378 | $210 | Check | MenoCost | [Details](https://menocost.com/services/eos-health) |
 | Gala Health | Estradiol patch | $106.07 | $0 | $636 | $0 | Yes | None | [Details](https://menocost.com/services/gala-health) |
-| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $54 | Yes | MENOCOST10 | [Details](https://menocost.com/services/kora-md) |
+| Kora MD | Estradiol patch | $88.93 | $0 | $534 | $54 | Yes | None | [Details](https://menocost.com/services/kora-md) |
 | Alloy | Estradiol patch | $100 | $49 | $649 | $0 | Yes | CHEERS20 | [Details](https://menocost.com/services/alloy) |
 | VevaMD | Estradiol patch | $116.33 | Check page | $698 | $0 | Yes | None | [Details](https://menocost.com/services/vevamd) |
 

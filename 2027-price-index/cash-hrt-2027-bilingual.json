@@ -158,7 +158,7 @@
           "first_year_estimate_usd": 1067,
           "all_50_states": null,
           "hsa_fsa": true,
-          "verified_code": "MENOCOST10",
+          "verified_code": null,
           "read_on": "2026-12-02",
           "still_on_page_on": null,
           "menocost_url": "https://menocost.com/services/kora-md"
@@ -686,13 +686,6 @@
       "url": "https://menocost.com/services/interlude/promo-code"
     },
     {
-      "seller": "Kora MD",
-      "code": "MENOCOST10",
-      "terms_en": "10% off your first purchase",
-      "terms_es": "C\u00f3digo MENOCOST10: 10% de descuento en tu primer pedido",
-      "url": "https://menocost.com/services/kora-md/promo-code"
-    },
-    {
       "seller": "Pallas Health",
       "code": "MENOCOST",
       "terms_en": "$50 off the 12-week estradiol patch plan on your first purchase",
@@ -701,9 +694,9 @@
     },
     {
       "seller": "Reboost",
-      "code": "Reboost15",
-      "terms_en": "$15 off your first purchase",
-      "terms_es": "C\u00f3digo Reboost15: $15 de descuento en tu primer pedido",
+      "code": "SUPER50",
+      "terms_en": "$50 off your first purchase, to March 1, 2027",
+      "terms_es": "C\u00f3digo SUPER50: $50 de descuento en tu primer pedido, hasta el 1 de marzo de 2027",
       "url": "https://menocost.com/services/reboost/promo-code"
     },
     {

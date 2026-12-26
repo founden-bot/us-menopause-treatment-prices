@@ -460,8 +460,8 @@
           "advertised_price": "$249 billed every 3 months",
           "shipping_estimate": null,
           "when_charged": null,
-          "verified_code": "MENOCOST10",
-          "verified_code_terms": "10% off your first purchase",
+          "verified_code": null,
+          "verified_code_terms": null,
           "service_page_url": "https://menocost.com/services/kora-md"
         },
         {

@@ -48,7 +48,7 @@ Para mujeres mayores de 45 años con síntomas típicos de menopausia, las socie
 
 | Treatment (EN) | Tratamiento (ES) | Lowest Online | Median Online | Cash Pharmacy Floor (Cost Plus Drugs) | Leading Online Clinics |
 | --- | --- | --- | --- | --- | --- |
-| Estradiol patch | Parche de estradiol | $63 | $139 | $39.18 (1 Box of 8 Patches) | EOS Health ($63/30d, code MenoCost); Gala Health ($106.07/30d); Kora MD ($88.93/30d, code MENOCOST10) |
+| Estradiol patch | Parche de estradiol | $63 | $139 | $39.18 (1 Box of 8 Patches) | EOS Health ($63/30d, code MenoCost); Gala Health ($106.07/30d); Kora MD ($88.93/30d) |
 | Estradiol pill | Pastillas de estradiol | $29 | $87 | $6.04 (30 count) | EOS Health ($33/30d, code MenoCost); CoreAge Rx ($44/30d); Alloy ($39.99/30d, code CHEERS20) |
 | Estradiol gel or spray | Gel de estradiol | $69.99 | $127 | n/a | Gala Health ($106.07/30d); Alloy ($69.99/30d, code CHEERS20); EOS Health ($88/30d, code MenoCost) |
 | Vaginal estrogen | Estrógeno vaginal (crema o tabletas) | $29.5 | $86 | $13.21 (1 Cream) | Interlude ($29.5/30d, code MENOCOST); EOS Health ($40/30d, code MenoCost); Found ($39.67/30d) |
@@ -62,9 +62,8 @@ Para mujeres mayores de 45 años con síntomas típicos de menopausia, las socie
 - **BiltRx** (`BILT20`): 20% off the first month on your first purchase (https://menocost.com/services/biltrx/promo-code)
 - **EOS Health** (`MenoCost`): $20 off your first purchase (https://menocost.com/services/eos-health/promo-code)
 - **Interlude** (`MENOCOST`): $25 off the standard price on your first purchase (https://menocost.com/services/interlude/promo-code)
-- **Kora MD** (`MENOCOST10`): 10% off your first purchase (https://menocost.com/services/kora-md/promo-code)
 - **Pallas Health** (`MENOCOST`): $50 off the 12-week estradiol patch plan on your first purchase (https://menocost.com/services/pallas-health/promo-code)
-- **Reboost** (`Reboost15`): $15 off your first purchase (https://menocost.com/services/reboost/promo-code)
+- **Reboost** (`SUPER50`): $50 off your first purchase, to March 1, 2027 (https://menocost.com/services/reboost/promo-code)
 - **Surfbound Health** (`MENOCOST`): $20 off your first purchase (https://menocost.com/services/surfbound-health/promo-code)
 - **CalaDX** (`MENOCOST`): 10% off the regular price (https://menocost.com/codes/caladx)
 - **BIOptimizers** (`MENOC`): 10% off (https://menocost.com/codes/bioptimizers)

@@ -47,7 +47,7 @@
 | --- | --- | --- | --- | --- | --- |
 | EOS Health | Estradiol Patch | $63/30 days | Refunded if not prescribed | `MenoCost` ($20 off your first purchase) | https://menocost.com/services/eos-health |
 | Gala Health | Patch, gel or vaginal estradiol plan (patch) | $106/30 days | See clinic page | None | https://menocost.com/services/gala-health |
-| Kora MD | 12-Week Hormone Therapy Plan (estradiol patch) | $89/30 days | See clinic page | `MENOCOST10` (10% off your first purchase) | https://menocost.com/services/kora-md |
+| Kora MD | 12-Week Hormone Therapy Plan (estradiol patch) | $89/30 days | See clinic page | None | https://menocost.com/services/kora-md |
 | Eternum | Estradiol patch | $79/30 days | Charged only if prescribed | None | https://menocost.com/services/eternum |
 | Alloy | Estradiol patch | $100/30 days | See clinic page | `CHEERS20` (20% off the medicine on your first purchase through Jan 8) | https://menocost.com/services/alloy |
 | Hone Health | Transdermal estradiol patch | $83/30 days | See clinic page | None | https://menocost.com/services/hone-health |
