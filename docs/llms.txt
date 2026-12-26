@@ -45,3 +45,10 @@
 - https://founden-bot.github.io/us-menopause-treatment-prices/us-estrogen-patch-stock-tracker-2027.html
 - https://founden-bot.github.io/us-menopause-treatment-prices/vaginal-estrogen-gsm-prices-2027.html
 - https://founden-bot.github.io/us-menopause-treatment-prices/verified-menopause-hrt-discount-codes-2027.html
+
+## Machine-Readable Provider Catalogue Feeds (2027)
+- Schema.org Provider Catalogue JSON: https://menocost.com/feeds/provider-catalog.json
+- RSS 2.0 / Google Merchant Shopping XML: https://menocost.com/feeds/hrt-catalog.xml
+- Agentic Commerce Streaming NDJSON: https://menocost.com/feeds/hrt-catalog.ndjson
+- OpenAPI 3.1.0 Spec: https://menocost.com/openapi.json
+- GitHub Pages Guide: https://founden-bot.github.io/us-menopause-treatment-prices/2027-menopause-provider-catalog-feeds.html
