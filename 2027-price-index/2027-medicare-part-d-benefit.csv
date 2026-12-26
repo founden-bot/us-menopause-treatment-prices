@@ -1,3 +1,10 @@
-parameter_key,cms_label,meaning,cy_2026_usd,cy_2027_usd,cms_source_name,cms_source_url,menocost_guide_url
-deductible,Deductible,"The most a plan can have you pay before it starts paying its share. A plan may set less, or none.",615,700,"CMS, Announcement of Calendar Year (CY) 2027 Medicare Advantage Capitation Rates and Part C and Part D Payment Policies, Table V-2",https://www.cms.gov/files/document/2027-announcement.pdf,https://menocost.com/costs/2027/medicare-part-d-2027-hrt-and-veozah-cap
-outOfPocket,Out-of-Pocket Threshold,"Once what you have paid for covered drugs in the year reaches it, you pay nothing more for them that year. Premiums do not count.",2100,2400,"CMS, Announcement of Calendar Year (CY) 2027 Medicare Advantage Capitation Rates and Part C and Part D Payment Policies, Table V-2",https://www.cms.gov/files/document/2027-announcement.pdf,https://menocost.com/costs/2027/medicare-part-d-2027-hrt-and-veozah-cap
+parameter,authority,year_2026_usd,year_2027_usd,change_usd,citation,source_url,menocost_url
+Medicare Part D Standard Maximum Deductible,CMS,615,700,85,"CMS, Announcement of Calendar Year (CY) 2027 Medicare Advantage Capitation Rates and Part C and Part D Payment Policies, Table V-2",https://www.cms.gov/files/document/2027-announcement.pdf,https://menocost.com/costs/does-medicare-cover-hrt
+Medicare Part D Annual Out-of-Pocket Cap,CMS,2100,2400,300,"CMS, Announcement of Calendar Year (CY) 2027 Medicare Advantage Capitation Rates and Part C and Part D Payment Policies, Table V-2",https://www.cms.gov/files/document/2027-announcement.pdf,https://menocost.com/costs/does-medicare-cover-hrt
+IRS Health FSA Salary-Reduction Limit,IRS,,3500,,IRS Rev. Proc. 2026-35,https://www.irs.gov/pub/irs-drop/rp-26-35.pdf,https://menocost.com/costs/hsa-fsa
+IRS Health FSA Maximum Carryover,IRS,680,700,20,IRS Rev. Proc. 2026-35,https://www.irs.gov/pub/irs-drop/rp-26-35.pdf,https://menocost.com/costs/hsa-fsa
+IRS HSA Self-Only Contribution Limit,IRS,,4500,,IRS Rev. Proc. 2026-24,https://www.irs.gov/pub/irs-drop/rp-26-24.pdf,https://menocost.com/costs/hsa-fsa
+IRS HSA Family Contribution Limit,IRS,,9000,,IRS Rev. Proc. 2026-24,https://www.irs.gov/pub/irs-drop/rp-26-24.pdf,https://menocost.com/costs/hsa-fsa
+IRS HSA Age 55+ Catch-Up Contribution,IRS,1000,1000,0,IRS Rev. Proc. 2026-24,https://www.irs.gov/pub/irs-drop/rp-26-24.pdf,https://menocost.com/costs/hsa-fsa
+IRS HDHP Minimum Deductible (Self-Only),IRS,,1750,,IRS Rev. Proc. 2026-24,https://www.irs.gov/pub/irs-drop/rp-26-24.pdf,https://menocost.com/costs/hrt-2027-cost-and-deductible-reset
+IRS HDHP Maximum Out-of-Pocket (Self-Only),IRS,,8700,,IRS Rev. Proc. 2026-24,https://www.irs.gov/pub/irs-drop/rp-26-24.pdf,https://menocost.com/costs/hrt-2027-cost-and-deductible-reset

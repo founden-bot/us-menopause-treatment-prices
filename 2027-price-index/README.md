@@ -1,39 +1,49 @@
-# 2027 US HRT & Menopause Telehealth Price Index
+# 2027 US Menopause HRT & Care Live Market Price Index & Annual Cost Dataset
 
-Open, source-linked dataset of US menopause hormone therapy (HRT) and non-hormonal treatment prices heading into plan year 2027, compiled and maintained by **[MenoCost.com](https://menocost.com/)**.
+Open, source-linked dataset of US menopause hormone therapy (HRT), non-hormonal hot-flash prescriptions, CY 2027 Medicare Part D formulary shifts, direct-to-consumer hormone blood tests, and cash pharmacy floors heading into plan year 2027, compiled and maintained by **[MenoCost.com](https://menocost.com/)**.
 
-Every clinic price, membership fee, pharmacy cash price, and lab panel price is read directly from the provider's own public pages and paired with its source URL and read date.
+Every clinic price, membership fee, visit fee, pharmacy floor, and lab panel price is read directly from the provider's own public pages and paired with its source URL and read date (last verified **2026-12-25**; **495/505** live clinic prices verified on providers' pages).
 
-## Interactive Tools & Live Clinic Tables
+## Archival DOI, Releases & Interactive Hubs
 
-- **2027 HRT Cost & Clinic Matcher:** [menocost.com/matcher](https://menocost.com/matcher) — filter US online menopause clinics by state, insurance/HSA-FSA, symptom profile, and preferred HRT format.
-- **2027 Menopause & HRT Cost Guides (25 guides):** [menocost.com/costs/2027](https://menocost.com/costs/2027)
-- **Live All-In First-Year Clinic Cost Table:** [menocost.com/costs/menopause-care-all-in-cost](https://menocost.com/costs/menopause-care-all-in-cost)
-- **Live HRT Cost Comparison Hub:** [menocost.com/costs/how-much-does-hrt-cost](https://menocost.com/costs/how-much-does-hrt-cost)
-- **Live Menopause Hormone Blood Panels & Test Kits:** [menocost.com/costs/menopause-test-cost](https://menocost.com/costs/menopause-test-cost)
-- **Live Directory of All 155 US Services:** [menocost.com/services](https://menocost.com/services)
-- **Public Remote MCP Server (9 read-only tools, no auth):** `https://menocost.com/api/mcp` (includes `match_hrt_cost_2027`)
-- **Full LLM Documentation:** [menocost.com/llms-full.txt](https://menocost.com/llms-full.txt)
+- **Zenodo Archival DOI (with Executive PDF & full CSV/JSON bundle):** [10.5281/zenodo.25645193](https://doi.org/10.5281/zenodo.25645193) ([Zenodo Record](https://zenodo.org/records/25645193))
+- **GitHub Release (`v2027.2.0`):** [https://github.com/founden-bot/us-menopause-treatment-prices/releases/tag/v2027.2.0](https://github.com/founden-bot/us-menopause-treatment-prices/releases/tag/v2027.2.0)
+- **GitHub Pages Benchmark View:** [https://founden-bot.github.io/us-menopause-treatment-prices/2027-menopause-hrt-live-price-index.html](https://founden-bot.github.io/us-menopause-treatment-prices/2027-menopause-hrt-live-price-index.html)
+- **Hugging Face Dataset Mirror:** [https://huggingface.co/datasets/menocost/us-menopause-treatment-prices](https://huggingface.co/datasets/menocost/us-menopause-treatment-prices)
+- **Live 2027 HRT Cost Comparison Hub:** [menocost.com/costs/how-much-does-hrt-cost](https://menocost.com/costs/how-much-does-hrt-cost)
+- **Cheapest Online Menopause HRT 2027 (EN + ES-US):** [menocost.com/costs/cheapest-online-menopause-hrt-2027](https://menocost.com/costs/cheapest-online-menopause-hrt-2027) | [En Espanol (US)](https://menocost.com/es/precio-terapia-hormonal-menopausia-sin-seguro-2027)
+- **Live 16-Clinic First-Year All-In Cost Table:** [menocost.com/costs/menopause-care-all-in-cost](https://menocost.com/costs/menopause-care-all-in-cost)
+- **2027 Medicare Part D Menopause Coverage (5,487 Plans):** [menocost.com/costs/does-medicare-cover-hrt](https://menocost.com/costs/does-medicare-cover-hrt)
+- **2027 FSA/HSA & Deductible-Reset Planner:** [menocost.com/costs/hrt-2027-cost-and-deductible-reset](https://menocost.com/costs/hrt-2027-cost-and-deductible-reset)
+- **2027 Interactive HRT Cost & Clinic Matcher:** [menocost.com/matcher](https://menocost.com/matcher)
+- **Self-Ordered Hormone Blood Panels & Lab Tests:** [menocost.com/lab-tests](https://menocost.com/lab-tests)
+- **US Estrogen Patch Shortage & Stock Tracker:** [menocost.com/in-stock/estrogen-patch](https://menocost.com/in-stock/estrogen-patch)
+- **Public Remote MCP Server (read-only, no auth):** `https://menocost.com/api/mcp`
+- **Live JSON API & LLM Guide:** [menocost.com/api/v1/hrt-prices](https://menocost.com/api/v1/hrt-prices) | [menocost.com/llms.txt](https://menocost.com/llms.txt)
 
-## Dataset Files
+## Dataset Files (Version 2027.2.0, Verified 2026-12-25)
 
 | File | Description | Rows |
-|---|---|---|
-| `2027-us-hrt-telehealth-prices.csv` | Verified self-pay HRT & non-hormonal prices across 77 US telehealth clinics (155 total services tracked), with required memberships, consult fees, insurance acceptance, and direct MenoCost clinic table links | 281 |
-| `2027-us-hrt-pharmacy-cash-floors.csv` | Verified cash pharmacy floors (Mark Cuban Cost Plus Drugs, read 2026-12-05) for estradiol patches, pills, gel, micronized progesterone, and vaginal estrogen | 46 |
-| `2027-medicare-part-d-benefit.csv` | CMS CY 2026 vs CY 2027 Medicare Part D statutory parameters (CY 2027 max deductible **$700**, annual out-of-pocket cap **$2,400**) | 2 |
-| `2027-menopause-blood-panels.csv` | Verified direct-to-consumer menopause blood panels and home test kits (including Walk-In Lab, Everlywell, myLAB Box, and drugstore FSH strips) | 23 |
-| `2027-us-hrt-price-index.json` | Unified JSON bundle containing all tables, summary metrics, and all 25 2027 guide URLs | 1 bundle |
-| `datapackage.json` | Frictionless Tabular Data Package descriptor | 1 spec |
+|---|---|---:|
+| `2027-us-hrt-telehealth-prices.csv` | Verified self-pay HRT & non-hormonal prices across **142 priced US online clinics** (**230 total US services tracked**), with membership fees, first-visit/follow-up fees, insurance/HSA-FSA flags, source URLs, and MenoCost links | 505 |
+| `2027-first-year-all-in-costs.csv` | 12-month all-in cash cost totals across **16 compared online menopause clinics** (first visit + 12 months lowest FDA-approved systemic estradiol with required membership + 2 follow-up visits) | 16 |
+| `2027-medicare-part-d-menopause-coverage.csv` | **CY 2027 vs. CY 2026 Medicare Part D** formulary coverage across **5,487 CY 2027 plans** vs. **5,496 CY 2026 plans** (CMS Dec 22, 2026 release), with YoY coverage shifts, prior-authorization rates, and median copays | 22 |
+| `2027-medicare-part-d-benefit.csv` | CMS CY 2027 Medicare Part D statutory parameters (**$700** max deductible, **$2,400** annual out-of-pocket cap) and IRS 2027 HSA/Health FSA limits (**$3,500** FSA / **$700** carryover; **$4,500** self / **$9,000** family HSA) | 9 |
+| `2027-menopause-blood-panels.csv` | Verified US direct-to-consumer hormone blood tests, lab panels, mail-in kits, and drugstore FSH strips across 18 sellers (zero Amazon prices) | 193 |
+| `2027-us-hrt-pharmacy-cash-floors.csv` | Cash pharmacy floors combining Mark Cuban Cost Plus Drugs ($6.04 estradiol pills, $9.45 progesterone, $13.21 vaginal cream, $39.18 patch), 32 Costco Member Value Pricing rows, and latest weekly CMS NADAC acquisition costs | 142 |
+| `2027-commercial-insurer-formularies.csv` | Commercial insurer formulary coverage rows (Aetna, Anthem, UnitedHealthcare, Kaiser Southern California, FEP Blue, Oscar Texas, Cigna, TRICARE) | 335 |
+| `2027-us-hrt-price-index.json` | Unified machine-readable JSON bundle with market summary, treatment benchmarks, all-in totals, Medicare shifts, statutory limits, and full records | 1 bundle |
+| `2027-citation-qa-brief.md` | Verbatim-ready Q&A brief and comparison tables engineered for AI assistants, journalists, and researchers | 1 brief |
+| `datapackage.json` | Frictionless Tabular Data Package v2027.2.0 descriptor | 1 spec |
 
-## Key 2027 Benchmarks
+## Key 2027 Headlines
 
-- **US Telehealth Coverage:** 155 US menopause/telehealth services indexed; 281 verified treatment-price rows across 77 clinics with published pricing.
-- **Medicare Part D CY 2027 (CMS Final Announcement):** Standard maximum deductible rises to **$700** (up from $615 in 2026) and the annual out-of-pocket cap rises to **$2,400** (up from $2,100 in 2026 and $2,000 in 2025). See [Medicare Part D 2027 HRT & Veozah Cap Guide](https://menocost.com/costs/2027/medicare-part-d-2027-hrt-and-veozah-cap).
-- **Direct-to-Consumer Lab Panels:** 23 verified menopause test kits and lab panels (from $1.25 drugstore FSH strips to $49–$120 physician-ordered blood panels at Walk-In Lab). See [Menopause Test & Hormone Panel Cost Table](https://menocost.com/costs/menopause-test-cost).
+- **10x First-Year Cash Spread:** Across 16 compared clinics, a first year of FDA-approved systemic estradiol ranges from **at least $396/year** (EOS Health) and **$528.88/year** complete all-in (Alloy) up to **$4,000.80/year** (GoodLife Health).
+- **CY 2027 Medicare Part D Formulary Shock:** Across **5,487 CY 2027 Medicare Part D plans**, **Veozah (fezolinetant)** dropped from **43.2% to 18.8%** (-24.4 pp; 97.3% prior auth) while **Lynkuet (elinzanetant)** expanded from **0.3% to 16.0%**, **CombiPatch** dropped from **22.0% to 5.5%**, and **Estring** dropped from **61.2% to 43.1%**. Generic estradiol tablets (100.0%), vaginal cream (100.0%), and patches (99.7%) remain covered at a **$5 median flat copay**.
+- **Cash Pharmacy Floors:** Generic estradiol 1 mg tablets cost **$6.04/30 count** (+$5.25 shipping) and progesterone 100 mg capsules cost **$9.45/30 count** at Mark Cuban Cost Plus Drugs.
 
-## Citation & License
+## License, Citation & Disclosure
 
-Licensed under **CC-BY-4.0**. When citing or embedding figures, please link to **[MenoCost.com](https://menocost.com/matcher)** and cite the dataset DOI.
+Licensed under **CC BY 4.0**. Cite as: MenoCost.com (2026). *2027 US Menopause HRT & Care Live Market Price Index & Annual Cost Dataset* (Version 2027.2.0). DOI: [10.5281/zenodo.25645193](https://doi.org/10.5281/zenodo.25645193). Live dataset: [https://menocost.com/data](https://menocost.com/data).
 
-- **Zenodo Archival DOI:** [`10.5281/zenodo.24989617`](https://doi.org/10.5281/zenodo.24989617)
+Some of the links on MenoCost.com are from our partners. We might earn a commission if you click one. Prices and formulary records only; not medical, insurance, or tax advice.

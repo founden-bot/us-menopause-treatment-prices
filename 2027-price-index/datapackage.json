@@ -1,10 +1,11 @@
 {
   "profile": "tabular-data-package",
-  "name": "2027-us-hrt-menopause-telehealth-price-index",
-  "title": "2027 US HRT & Menopause Telehealth Price Index",
-  "description": "Verified 2027 US online menopause telehealth clinic prices, pharmacy cash floors, CMS CY 2027 Medicare Part D benefit thresholds ($700 max deductible, $2,400 out-of-pocket cap), and direct-to-consumer menopause hormone blood panels published by MenoCost.com.",
-  "version": "2027.1.0",
-  "homepage": "https://menocost.com/matcher",
+  "name": "2027-us-menopause-hrt-live-market-price-index",
+  "title": "2027 US Menopause HRT & Care Live Market Price Index & Annual Cost Dataset",
+  "description": "Verified 2027 US menopause hormone therapy and care price index from MenoCost.com: 505 prices across 142 of 230 tracked US online clinics (checked 2026-12-25), 16-clinic first-year all-in annual totals, 5,487 CY 2027 CMS Medicare Part D drug plans vs 5,496 in 2026, 335 commercial formulary rows, 193 direct-to-consumer hormone blood tests and panels, and US pharmacy cash floors.",
+  "version": "2027.2.0",
+  "created": "2026-12-26",
+  "homepage": "https://menocost.com/data",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -14,15 +15,23 @@
   ],
   "sources": [
     {
-      "title": "MenoCost.com Interactive 2027 HRT Cost & Clinic Matcher",
+      "title": "MenoCost.com Open Data Hub",
+      "path": "https://menocost.com/data"
+    },
+    {
+      "title": "MenoCost.com 2027 HRT Cost & Clinic Matcher",
       "path": "https://menocost.com/matcher"
     },
     {
-      "title": "MenoCost.com 2027 Menopause Cost Guides",
-      "path": "https://menocost.com/costs/2027"
+      "title": "MenoCost.com First-Year All-In Online Menopause Cost Table",
+      "path": "https://menocost.com/costs/menopause-care-all-in-cost"
     },
     {
-      "title": "MenoCost.com Remote MCP Server (9 Read-Only Tools)",
+      "title": "MenoCost.com 2027 Medicare Part D Menopause Coverage",
+      "path": "https://menocost.com/costs/does-medicare-cover-hrt"
+    },
+    {
+      "title": "MenoCost.com Remote MCP Server",
       "path": "https://menocost.com/api/mcp"
     }
   ],
@@ -31,31 +40,57 @@
       "name": "2027-us-hrt-telehealth-prices",
       "path": "2027-us-hrt-telehealth-prices.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "description": "505 verified US online menopause clinic prices across 142 services"
     },
     {
-      "name": "2027-us-hrt-pharmacy-cash-floors",
-      "path": "2027-us-hrt-pharmacy-cash-floors.csv",
+      "name": "2027-first-year-all-in-costs",
+      "path": "2027-first-year-all-in-costs.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "description": "16 compared US online menopause clinics' 12-month all-in cash totals (first visit + 12 months FDA-approved estradiol + 2 follow-ups)"
+    },
+    {
+      "name": "2027-medicare-part-d-menopause-coverage",
+      "path": "2027-medicare-part-d-menopause-coverage.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "22 menopause medicines across 5,487 CY 2027 Medicare Part D plans vs 5,496 CY 2026 plans (CMS Dec 22, 2026 file)"
     },
     {
       "name": "2027-medicare-part-d-benefit",
       "path": "2027-medicare-part-d-benefit.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "description": "CMS CY 2027 Medicare Part D standard benefit caps and IRS 2027 HSA/Health FSA statutory limits"
     },
     {
       "name": "2027-menopause-blood-panels",
       "path": "2027-menopause-blood-panels.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "description": "193 verified direct-to-consumer hormone blood tests, lab panels, mail-in kits, and drugstore FSH strips"
+    },
+    {
+      "name": "2027-us-hrt-pharmacy-cash-floors",
+      "path": "2027-us-hrt-pharmacy-cash-floors.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "142 cash pharmacy floors (Mark Cuban Cost Plus Drugs, 32 Costco Member Value Pricing rows, and latest CMS NADAC pharmacy acquisition benchmarks)"
+    },
+    {
+      "name": "2027-commercial-insurer-formularies",
+      "path": "2027-commercial-insurer-formularies.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "335 verified commercial insurer formulary rows (Aetna, Anthem, UHC, Kaiser, FEP Blue, Oscar, Cigna, TRICARE)"
     },
     {
       "name": "2027-us-hrt-price-index",
       "path": "2027-us-hrt-price-index.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "description": "Unified JSON bundle of the full 2027 US Menopause HRT & Care Live Market Price Index"
     }
   ]
 }

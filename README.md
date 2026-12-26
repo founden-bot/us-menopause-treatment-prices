@@ -1,5 +1,15 @@
 # US online menopause treatment prices
 
+## 2027 US Menopause HRT & Care Live Market Price Index & Annual Cost Dataset (v2027.2.0, Dec 26, 2026)
+
+- **Archival DOI (Zenodo, with house-styled Executive PDF & 7 CSVs):** [10.5281/zenodo.25645193](https://doi.org/10.5281/zenodo.25645193)
+- **GitHub Pages Benchmark View:** [2027 Menopause HRT Live Price Index](https://founden-bot.github.io/us-menopause-treatment-prices/2027-menopause-hrt-live-price-index.html)
+- **GitHub Release (`v2027.2.0`, ZIP + PDF + JSON):** [releases/tag/v2027.2.0](https://github.com/founden-bot/us-menopause-treatment-prices/releases/tag/v2027.2.0)
+- **Citation-Ready Q&A Brief (Markdown):** [2027-price-index/2027-citation-qa-brief.md](2027-price-index/2027-citation-qa-brief.md)
+- **Full Directory & Machine-Readable CSV/JSON Package:** [2027-price-index/](2027-price-index/) (505 verified prices across 142 of 230 tracked US online clinics, 16-clinic first-year all-in annual totals from $396 to $4,001/yr, 5,487 CY 2027 vs. 5,496 CY 2026 CMS Medicare Part D plans showing Veozah falling 43.2% to 18.8% as Lynkuet rises 0.3% to 16.0%, 335 commercial formulary rows, 193 direct hormone blood tests, and Cost Plus / Costco / CMS NADAC pharmacy cash floors).
+- **Live MenoCost.com Comparison Hubs:** [2027 HRT Cost Hub](https://menocost.com/costs/how-much-does-hrt-cost) | [Cheapest Online HRT 2027](https://menocost.com/costs/cheapest-online-menopause-hrt-2027) | [First-Year All-In Table](https://menocost.com/costs/menopause-care-all-in-cost) | [2027 Medicare Part D](https://menocost.com/costs/does-medicare-cover-hrt) | [2027 Cost Matcher](https://menocost.com/matcher) | [Hormone Labs](https://menocost.com/lab-tests) | [En Espanol (US)](https://menocost.com/es/precio-terapia-hormonal-menopausia-sin-seguro-2027)
+
+
 What US online menopause services charge for menopause hormone therapy and non-hormonal hot flash prescriptions,
 and what US pharmacies pay for the same medicines. Every service price is read on the service's own page, in its own
 words, with the day it was read and the page it was read on.
