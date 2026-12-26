@@ -1,0 +1,241 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MenoCost.com 2027 US Menopause HRT & Hormone Lab Price Catalogue API",
+    "version": "2027.1.0",
+    "description": "Public, unauthenticated, CORS-enabled JSON, XML, and NDJSON feeds for US online menopause hormone therapy (HRT) clinics, cash pharmacy floors, live estradiol patch stock status, and direct hormone blood test pricing. Licensed under CC BY 4.0.",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "contact": {
+      "name": "MenoCost.com",
+      "url": "https://menocost.com/data"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://menocost.com",
+      "description": "MenoCost.com live production API"
+    }
+  ],
+  "paths": {
+    "/feeds/provider-catalog.json": {
+      "get": {
+        "operationId": "getProviderCatalogJson",
+        "summary": "Structured Schema.org DataFeed & provider-grouped HRT catalogue (JSON)",
+        "description": "Returns US online menopause clinics grouped with 30-day prices, membership-included totals, Year-1 all-in estimates, HSA/FSA eligibility, insurance billing, state coverage, verified checkout codes, and direct hormone lab panels.",
+        "parameters": [
+          {
+            "name": "treatment",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Treatment key or name, e.g. estradiol-patch, progesterone, vaginal-estrogen"
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Provider slug or partial name"
+          },
+          {
+            "name": "hsa_fsa",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            },
+            "description": "Filter to HSA/FSA eligible clinics"
+          },
+          {
+            "name": "insurance",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            },
+            "description": "Filter to insurance-billing clinics"
+          },
+          {
+            "name": "fda_only",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            },
+            "description": "Filter to FDA-approved medications only"
+          },
+          {
+            "name": "all_50_states",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            },
+            "description": "Filter to nationwide 50-state offers"
+          },
+          {
+            "name": "has_code",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            },
+            "description": "Filter to offers with a verified checkout code"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Schema.org DataFeed JSON payload"
+          }
+        }
+      }
+    },
+    "/feeds/hrt-catalog.xml": {
+      "get": {
+        "operationId": "getShoppingCatalogXml",
+        "summary": "RSS 2.0 + Google Merchant Shopping XML product feed",
+        "description": "Standard shopping aggregator XML feed (`xmlns:g=\"http://base.google.com/ns/1.0\"`) of verified US menopause HRT clinic offers and direct hormone lab panels.",
+        "responses": {
+          "200": {
+            "description": "RSS 2.0 / Google Merchant XML document"
+          }
+        }
+      }
+    },
+    "/feeds/hrt-catalog.ndjson": {
+      "get": {
+        "operationId": "getAgentCatalogNdjson",
+        "summary": "Streaming NDJSON catalogue for AI shopping agents and RAG ingestion",
+        "description": "Newline-delimited JSON with one verified menopause HRT offer or hormone lab panel per line.",
+        "responses": {
+          "200": {
+            "description": "NDJSON offer stream"
+          }
+        }
+      }
+    },
+    "/api/v1/hrt-prices": {
+      "get": {
+        "operationId": "getHrtPricesIndex",
+        "summary": "2027 US Cash HRT Cost Index & flat price dataset (JSON)",
+        "parameters": [
+          {
+            "name": "treatment",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "hsa_fsa",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "insurance",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "compounded",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "full",
+                "summary"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "2027 Cash HRT Cost Index payload"
+          }
+        }
+      }
+    },
+    "/api/v1/cash-hrt-2027": {
+      "get": {
+        "operationId": "getCashHrt2027",
+        "summary": "2027 Cash Menopause HRT comparison feed (EN/ES)",
+        "responses": {
+          "200": {
+            "description": "Cash HRT 2027 comparison JSON"
+          }
+        }
+      }
+    },
+    "/api/v1/switch-savings-2027": {
+      "get": {
+        "operationId": "getSwitchSavings2027",
+        "summary": "2027 Brand-to-generic & clinic switch savings feed",
+        "responses": {
+          "200": {
+            "description": "Switch savings JSON or Markdown"
+          }
+        }
+      }
+    },
+    "/api/v1/hrt-stock-tracker": {
+      "get": {
+        "operationId": "getHrtStockTracker",
+        "summary": "Daily US estrogen patch & HRT mail-order stock tracker feed",
+        "responses": {
+          "200": {
+            "description": "Live stock tracker JSON or Markdown"
+          }
+        }
+      }
+    },
+    "/api/v1/refills": {
+      "get": {
+        "operationId": "getHrtRefills",
+        "summary": "Online HRT prescription refill options & cash pharmacy floors",
+        "responses": {
+          "200": {
+            "description": "Online refill pricing JSON"
+          }
+        }
+      }
+    },
+    "/data/menopause-treatment-prices.json": {
+      "get": {
+        "operationId": "getOpenPriceDatasetJson",
+        "summary": "Complete CC BY 4.0 US online menopause treatment price dataset (JSON)",
+        "responses": {
+          "200": {
+            "description": "Full price dataset JSON with column dictionary"
+          }
+        }
+      }
+    }
+  }
+}
