@@ -202,4 +202,6 @@ Archived versions with a DOI are on [Zenodo](https://doi.org/10.5281/zenodo.2429
 *What US online menopause services charge for hormone therapy* (November 2026), is
 [doi:10.5281/zenodo.24558133](https://doi.org/10.5281/zenodo.24558133).
 
+The daily US estradiol patch, gel, and vaginal estrogen pharmacy stock and shortage dataset (December 26, 2026 snapshot) is archived at [doi:10.5281/zenodo.25661300](https://zenodo.org/record/25661300) and browsable live on the [MenoCost Hugging Face Space](https://huggingface.co/spaces/menocost/us-menopause-treatment-prices) alongside [Noven](https://menocost.com/in-stock/estrogen-patch/noven), [Sandoz](https://menocost.com/in-stock/estrogen-patch/sandoz), [Dotti](https://menocost.com/in-stock/estrogen-patch/dotti), [0.1 mg](https://menocost.com/in-stock/estrogen-patch/0-1-mg), and [estradiol gel](https://menocost.com/in-stock/estradiol-gel) live stock trackers.
+
 Prices change: before acting on one, open the service's page in `source_url`. Nothing here is medical advice.
