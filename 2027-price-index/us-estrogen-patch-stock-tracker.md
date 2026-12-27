@@ -78,7 +78,7 @@
 | Gala Health | Patch, gel or vaginal estradiol plan (gel) | $106/30 days | Refunded if not prescribed | None | https://menocost.com/services/gala-health |
 | Alloy | Divigel estradiol gel | $70/30 days | See clinic page | `CHEERS20` (20% off the medicine on your first purchase through Jan 8) | https://menocost.com/services/alloy |
 | EOS Health | Estradiol Gel (0.1%) | $88/30 days | Refunded if not prescribed | `MenoCost` ($20 off your first purchase) | https://menocost.com/services/eos-health |
-| Telezen MD | Estradiol gel | $99/30 days | Arrives in about 5 business days; Refunded if not prescribed | `WELCOME100` ($100 off your first purchase) | https://menocost.com/services/telezen-md |
+| Telezen MD | Estradiol gel | $99/30 days | Arrives in about 5 business days; Refunded if not prescribed | `TELE50ZEN` ($50 off your first purchase) | https://menocost.com/services/telezen-md |
 | Hone Health | Estradiol gel | $83/30 days | See clinic page | None | https://menocost.com/services/hone-health |
 | Intimate Rose | Estradiol Gel | $85/30 days | Charged only if prescribed | None | https://menocost.com/services/intimate-rose |
 | Tides Health | Estradiol gel (daily) | $85/30 days | Refunded if not prescribed | None | https://menocost.com/services/tides-health |

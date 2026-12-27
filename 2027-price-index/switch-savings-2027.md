@@ -117,7 +117,7 @@
 |---|---|---:|---:|---:|---:|---|---|---|
 | Found | Combined HRT (estrogen + progesterone) | $119 | $0 | $714 | $0 | Yes | None | [Details](https://menocost.com/services/found) |
 | Gala Health | Combined HRT (estrogen + progesterone) | $127.5 | $0 | $765 | $0 | Yes | None | [Details](https://menocost.com/services/gala-health) |
-| Telezen MD | Combined HRT (estrogen + progesterone) | $129 | $0 | $774 | $0 | Yes | WELCOME100 | [Details](https://menocost.com/services/telezen-md) |
+| Telezen MD | Combined HRT (estrogen + progesterone) | $129 | $0 | $774 | $0 | Yes | TELE50ZEN | [Details](https://menocost.com/services/telezen-md) |
 | VevaMD | Combined HRT (estrogen + progesterone) | $139 | Check page | $834 | $0 | Yes | None | [Details](https://menocost.com/services/vevamd) |
 | LifeMD | Combined HRT (estrogen + progesterone) | $149 | $39 | $1,012 | $0 | Yes | None | [Details](https://menocost.com/services/lifemd) |
 

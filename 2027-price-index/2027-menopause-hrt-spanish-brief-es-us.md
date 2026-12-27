@@ -53,7 +53,7 @@ Para mujeres mayores de 45 años con síntomas típicos de menopausia, las socie
 | Estradiol gel or spray | Gel de estradiol | $69.99 | $127 | n/a | Gala Health ($106.07/30d); Alloy ($69.99/30d, code CHEERS20); EOS Health ($88/30d, code MenoCost) |
 | Vaginal estrogen | Estrógeno vaginal (crema o tabletas) | $29.5 | $86 | $13.21 (1 Cream) | Interlude ($29.5/30d, code MENOCOST); EOS Health ($40/30d, code MenoCost); Found ($39.67/30d) |
 | Progesterone | Progesterona micronizada | $23 | $89 | $9.45 (30 count) | Alloy ($23/30d, code CHEERS20); EOS Health ($30/30d, code MenoCost); CoreAge Rx ($45/30d) |
-| Estrogen and progesterone together | Terapia combinada (estrógeno + progesterona) | $59 | $122 | $29.15 (1 Pack of Tablets) | Gala Health ($127.5/30d); Telezen MD ($129/30d, code WELCOME100); Found ($119/30d) |
+| Estrogen and progesterone together | Terapia combinada (estrógeno + progesterona) | $59 | $122 | $29.15 (1 Pack of Tablets) | Gala Health ($127.5/30d); Telezen MD ($129/30d, code TELE50ZEN); Found ($119/30d) |
 | Compounded hormones | Hormonas bioidénticas compuestas | $23 | $119 | n/a | Interlude ($23/30d, code MENOCOST); EOS Health ($75/30d, code MenoCost); Winona ($89/30d) |
 | Testosterone for women | Testosterona para mujeres | $33.33 | $105 | n/a | Forva Health ($116.79/30d); VevaMD ($159/30d); GoodLife Health ($347.5/30d) |
 
