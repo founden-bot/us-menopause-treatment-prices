@@ -32,7 +32,7 @@ Joi + Blokes,Compounded hormones,"Estrogen capsules, daily (compounded)",49,yes,
 Joi + Blokes,Vaginal estrogen,"Vaginal estrogen cream, daily (compounded)",49,yes,no,https://menocost.com/services/joi-blokes
 The Edit,Progesterone,"Micronized progesterone 100 mg, 30 capsules",49,yes,no,https://menocost.com/services/the-edit
 Veradene,Vaginal estrogen,Vaginal estradiol cream 0.01%,49,not stated,no,https://menocost.com/services/veradene
-Surfbound Health,Vaginal estrogen,Velora (compounded vaginal estradiol and progesterone cream),49.67,not stated,no,https://menocost.com/services/surfbound-health
+Surfbound Health,Vaginal estrogen,Velora (compounded vaginal estradiol and progesterone cream),49.67,no,no,https://menocost.com/services/surfbound-health
 VevaMD,Vaginal estrogen,Vaginal estradiol cream,50,yes,no,https://menocost.com/services/vevamd
 Daisy Family Health Care,Progesterone,"Oral bioidentical progesterone 50 to 200 mg, 90-day supply",51.67,not stated,not stated,https://menocost.com/services/daisy-family-health-care
 Joi + Blokes,Progesterone,"Progesterone ER capsules, extended release (compounded)",54,yes,no,https://menocost.com/services/joi-blokes
@@ -61,7 +61,7 @@ Get Skinny Online,Estrogen and progesterone together,Oral Estradiol + Progestero
 Joi + Blokes,Compounded hormones,"Estrogen cream, daily (compounded)",69,yes,no,https://menocost.com/services/joi-blokes
 Joi + Blokes,Compounded hormones,"Progesterone cream, daily (compounded)",69,yes,no,https://menocost.com/services/joi-blokes
 QuickMD,Testosterone for women,Testosterone cream for women,69,not stated,no,https://menocost.com/services/quickmd
-Surna Health,Estradiol pill,Estradiol tablet (FDA-approved generic),69,yes,no,https://menocost.com/services/surna-health
+Surna Health,Estradiol pill,Estradiol tablet (FDA-approved generic),69,not stated,no,https://menocost.com/services/surna-health
 Alloy,Estradiol gel or spray,Divigel estradiol gel,69.99,yes,no,https://menocost.com/services/alloy
 Alloy,Estradiol gel or spray,Evamist estradiol spray,69.99,yes,no,https://menocost.com/services/alloy
 MadeMed,Compounded hormones,Estradiol cream (compounded),71,yes,no,https://menocost.com/services/mademed
@@ -87,7 +87,7 @@ IonicMD,Estrogen and progesterone together,Estradiol Patch + Progesterone,79,not
 IonicMD,Low-dose paroxetine,"Oral Paroxetine (or desvenlafaxine, as the provider chooses)",79,not stated,no,https://menocost.com/services/ionicmd
 MedLeanRx,Compounded hormones,Dual Estrogen Cream (estradiol and estriol),79,not stated,no,https://menocost.com/services/medleanrx
 MedLeanRx,Compounded hormones,Progesterone Cream (compounded),79,not stated,no,https://menocost.com/services/medleanrx
-Surna Health,Progesterone,Compounded progesterone capsule,79,yes,no,https://menocost.com/services/surna-health
+Surna Health,Progesterone,Compounded progesterone capsule,79,not stated,no,https://menocost.com/services/surna-health
 Telezen MD,Vaginal estrogen,Estradiol vaginal cream,79,yes,no,https://menocost.com/services/telezen-md
 Tides Health,Estradiol gel or spray,Estradiol gel (daily),79,yes,no,https://menocost.com/services/tides-health
 Tides Health,Estradiol patch,Estradiol patch (twice weekly),79,yes,no,https://menocost.com/services/tides-health
@@ -141,7 +141,7 @@ Joi + Blokes,Testosterone for women,"Testosterone cream, daily (compounded)",99,
 Joi + Blokes,Testosterone for women,"Testosterone injection, weekly (compounded)",99,yes,no,https://menocost.com/services/joi-blokes
 NRG Clinic,Estradiol pill,Estradiol capsules,99,not stated,not stated,https://menocost.com/services/nrg-clinic
 Sliver,Compounded hormones,Hormone cream: Biest (estriol and estradiol) + Progesterone,99,yes,no,https://menocost.com/services/sliver
-Surna Health,Vaginal estrogen,Compounded estradiol vaginal cream,99,yes,no,https://menocost.com/services/surna-health
+Surna Health,Vaginal estrogen,Compounded estradiol vaginal cream,99,not stated,no,https://menocost.com/services/surna-health
 Telezen MD,Estradiol gel or spray,Estradiol gel,99,yes,no,https://menocost.com/services/telezen-md
 Tyde Wellness,Estradiol pill,Estrogen pill,99,not stated,not stated,https://menocost.com/services/tyde-wellness
 Veradene,Testosterone for women,"Testosterone cream, added to an eligible HRT plan",99,not stated,no,https://menocost.com/services/veradene
@@ -154,7 +154,7 @@ Effecty,Estradiol pill,Estradiol Tablet + Progesterone,109,yes,no,https://menoco
 Forva Health,Compounded hormones,"Estradiol + Progesterone bundle (estradiol tablets with progesterone, compounded)",109,not stated,no,https://menocost.com/services/forva-health
 Forva Health,Testosterone for women,Testosterone gel (low-dose),109,not stated,no,https://menocost.com/services/forva-health
 Hormone Treatment Centers,Progesterone,"Women's hormone program, one hormone (typically progesterone)",109,yes,not stated,https://menocost.com/services/hormone-treatment-centers
-Surna Health,Compounded hormones,Compounded Biest capsule (20% estradiol / 80% estriol),109,yes,no,https://menocost.com/services/surna-health
+Surna Health,Compounded hormones,Compounded Biest capsule (20% estradiol / 80% estriol),109,not stated,no,https://menocost.com/services/surna-health
 Veradene,Estrogen and progesterone together,Estradiol patch with micronized progesterone,109,not stated,no,https://menocost.com/services/veradene
 NRG Clinic,Compounded hormones,Total Care plan: hormone cream with follow-up visits and labs,115,not stated,not stated,https://menocost.com/services/nrg-clinic
 Zevay,Estrogen and progesterone together,Dual-medication plan (estradiol and progesterone),116,not stated,not stated,https://menocost.com/services/zevay
@@ -164,15 +164,15 @@ Found,Estrogen and progesterone together,Topical estrogen with oral progesterone
 LifeMD,Compounded hormones,Estradiol cream and progesterone bundle,119,yes,yes,https://menocost.com/services/lifemd
 Row Telehealth,Estradiol pill,Estradiol capsule (30 capsules),119,yes,no,https://menocost.com/services/row-telehealth
 Row Telehealth,Progesterone,Progesterone capsule (30 capsules),119,yes,no,https://menocost.com/services/row-telehealth
-Surna Health,Compounded hormones,Compounded Biest cream (estradiol and estriol),119,yes,no,https://menocost.com/services/surna-health
-Surna Health,Compounded hormones,Compounded DHEA cream,119,yes,no,https://menocost.com/services/surna-health
+Surna Health,Compounded hormones,Compounded Biest cream (estradiol and estriol),119,not stated,no,https://menocost.com/services/surna-health
+Surna Health,Compounded hormones,Compounded DHEA cream,119,not stated,no,https://menocost.com/services/surna-health
 TelePep,Estradiol pill,Compounded oral estradiol,119,not stated,no,https://menocost.com/services/telepep
 Somira Health,Progesterone,"Progesterone, oral capsules (100 mg or 200 mg)",124.99,not stated,no,https://menocost.com/services/somira-health
 Effecty,Vaginal estrogen,Estradiol Cream + Progesterone (vaginal cream),125,yes,no,https://menocost.com/services/effecty
 NRG Clinic,Testosterone for women,Testosterone tablets for women,125,not stated,not stated,https://menocost.com/services/nrg-clinic
 Joi + Blokes,Estradiol patch,"Estrogen patch, weekly",129,yes,no,https://menocost.com/services/joi-blokes
 MedLeanRx,Compounded hormones,Balance Bundle (estradiol and estriol cream with progesterone cream),129,not stated,no,https://menocost.com/services/medleanrx
-Surna Health,Compounded hormones,Compounded progesterone cream,129,yes,no,https://menocost.com/services/surna-health
+Surna Health,Compounded hormones,Compounded progesterone cream,129,not stated,no,https://menocost.com/services/surna-health
 TelePep,Estradiol patch,Estradiol patch (commercially manufactured),129,not stated,no,https://menocost.com/services/telepep
 Telezen MD,Estrogen and progesterone together,Estradiol tablets and progesterone kit,129,yes,no,https://menocost.com/services/telezen-md
 Tyde Wellness,Progesterone,Progesterone pill,129,not stated,not stated,https://menocost.com/services/tyde-wellness
@@ -185,7 +185,7 @@ Telezen MD,Estradiol patch,Estradiol patch,132,yes,no,https://menocost.com/servi
 CoreAge Rx,Estradiol patch,Estradiol patch,134,yes,no,https://menocost.com/services/coreage-rx
 Good Girl Rx,Estradiol pill,Estradiol tablet,139,yes,no,https://menocost.com/services/good-girl-rx
 Row Telehealth,Compounded hormones,"Progesterone troches, 200 mg",139,yes,no,https://menocost.com/services/row-telehealth
-Surna Health,Estrogen and progesterone together,Women's Hormone Program (estradiol tablet + compounded progesterone capsule),139,yes,no,https://menocost.com/services/surna-health
+Surna Health,Estrogen and progesterone together,Women's Hormone Program (estradiol tablet + compounded progesterone capsule),139,not stated,no,https://menocost.com/services/surna-health
 The Edit,Compounded hormones,Biest 50:50 (estradiol and estriol) topical cream,139,yes,no,https://menocost.com/services/the-edit
 VevaMD,Estrogen and progesterone together,"Estrogen + progesterone (estradiol cream or pill, with progesterone)",139,yes,no,https://menocost.com/services/vevamd
 NRG Clinic,Compounded hormones,Hormone cream (one to four hormones),140,not stated,not stated,https://menocost.com/services/nrg-clinic

@@ -57,7 +57,7 @@
 
 - **Canonical switch guide:** https://menocost.com/switch/hone-health
 - **Estimated 6-month cash baseline:** $563 ($93.83/mo effective)
-- **Insurance billing:** Cash only | **HSA/FSA:** Eligible
+- **Insurance billing:** Cash only | **HSA/FSA:** Not stated
 - **Key takeaway:** On Hone's estradiol patch ($83/mo with membership factored in, plus $65 to start), six months runs roughly $563. Switching to a streamlined cash clinic drops 6-month patch costs to as low as $378 at EOS Health.
 - **Billing mechanics:** Hone bundles longevity biomarker testing into recurring memberships ($25/month Basic or $155/month Premium), then bills prescriptions separately: estradiol patches and gel at $83/month, progesterone capsules at $74/month, and vaginal estrogen from $65/month.
 - **Cancellation terms:** Hone Health's FAQ states memberships run month-to-month and may be canceled anytime without annual lock-in.

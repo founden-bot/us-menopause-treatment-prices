@@ -261,7 +261,7 @@
       "trigger_label": "Membership fee plus labs and meds",
       "default_treatment": "estradiol-patch",
       "bills_insurance": false,
-      "hsa_fsa_eligible": true,
+      "hsa_fsa_eligible": null,
       "current_6_month_cash_estimate_usd": 563,
       "current_effective_monthly_usd": 93.83,
       "short_answer": "On Hone's estradiol patch ($83/mo with membership factored in, plus $65 to start), six months runs roughly $563. Switching to a streamlined cash clinic drops 6-month patch costs to as low as $378 at EOS Health.",

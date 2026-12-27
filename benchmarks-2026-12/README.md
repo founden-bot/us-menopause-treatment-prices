@@ -32,6 +32,8 @@ Published by [MenoCost.com](https://menocost.com) under **CC BY 4.0**. Every cli
 - **2027 Medicare Part D Reset:** Maximum deductible rises to **$700** (up from $615 in 2026) and out-of-pocket cap rises to **$2,400** (up from $2,100 in 2026). Live: [menocost.com/costs/hrt-2027-cost-and-deductible-reset](https://menocost.com/costs/hrt-2027-cost-and-deductible-reset)
 - **US vs UK NHS Benchmark:** England NHS HRT Prepayment Certificate costs **£19.80/year** for unlimited eligible HRT medicines (single item £9.90, NHSBSA) vs US telehealth median **$1,067.16/year**.
 
+**Correction, 27 December 2026.** Six clinics were listed as taking HSA or FSA cards when their own pages only offer a receipt or say a plan may reimburse: Hone Health, Sesame, Fem Excel, Amsara Health, Anew Avenue Telehealth and Surna Health. Their HSA/FSA field is now left open. Surfbound Health says it does not accept the cards at checkout, and now reads "no". The CSV files here are corrected; the PDFs stay as published on 13 December.
+
 ## Citation
 
 Cite as: MenoCost.com (2026). *2026-2027 US & UK Menopause HRT Cash-Price & FSA/HSA Eligibility Benchmark Series*. December 13, 2026. Live open data: https://menocost.com/data (CC BY 4.0). Not medical or tax advice.

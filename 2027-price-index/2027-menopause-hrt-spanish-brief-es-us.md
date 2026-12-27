@@ -30,7 +30,7 @@ Sumando la primera consulta, 12 meses de medicamento y cualquier membresía obli
 
 ### ¿Puedo pagar la terapia hormonal online con tarjeta HSA o FSA en 2027?
 
-Sí. 119 servicios online de menopausia en Estados Unidos indican en sus propias páginas que aceptan tarjetas HSA o FSA (o emiten recibo detallado). Para 2027, el IRS fijó el límite de Health FSA en $3,500 (disponible desde el 1 de enero) y los límites de HSA en $4,500 individual o $9,000 familiar.
+Sí. 112 servicios online de menopausia en Estados Unidos indican en sus propias páginas que aceptan tarjetas HSA o FSA (o emiten recibo detallado). Para 2027, el IRS fijó el límite de Health FSA en $3,500 (disponible desde el 1 de enero) y los límites de HSA en $4,500 individual o $9,000 familiar.
 
 ### ¿Qué clínicas online atienden en los 50 estados y en qué idioma es la consulta?
 

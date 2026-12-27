@@ -44,6 +44,8 @@ Every clinic price, membership fee, visit fee, pharmacy floor, and lab panel pri
 - **CY 2027 Medicare Part D Formulary Shock:** Across **5,487 CY 2027 Medicare Part D plans**, **Veozah (fezolinetant)** dropped from **43.2% to 18.8%** (-24.4 pp; 97.3% prior auth) while **Lynkuet (elinzanetant)** expanded from **0.3% to 16.0%**, **CombiPatch** dropped from **22.0% to 5.5%**, and **Estring** dropped from **61.2% to 43.1%**. Generic estradiol tablets (100.0%), vaginal cream (100.0%), and patches (99.7%) remain covered at a **$5 median flat copay**.
 - **Cash Pharmacy Floors:** Generic estradiol 1 mg tablets cost **$6.04/30 count** (+$5.25 shipping) and progesterone 100 mg capsules cost **$9.45/30 count** at Mark Cuban Cost Plus Drugs.
 
+**Correction, 27 December 2026.** Six clinics were listed as taking HSA or FSA cards when their own pages only offer a receipt or say a plan may reimburse: Hone Health, Sesame, Fem Excel, Amsara Health, Anew Avenue Telehealth and Surna Health. Their HSA/FSA field is now left open. Surfbound Health says it does not accept the cards at checkout, and now reads "no".
+
 ## License, Citation & Disclosure
 
 Licensed under **CC BY 4.0**. Cite as: MenoCost.com (2026). *2027 US Menopause HRT & Care Live Market Price Index & Annual Cost Dataset* (Version 2027.2.0). DOI: [10.5281/zenodo.25645193](https://doi.org/10.5281/zenodo.25645193). Live dataset: [https://menocost.com/data](https://menocost.com/data).
