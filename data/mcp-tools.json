@@ -69,7 +69,7 @@
  },
  {
   "name": "check_hrt_stock_tracker_2027",
-  "description": "Use when asked whether an estrogen patch, estradiol gel, progesterone, or vaginal estrogen strength is IN STOCK TODAY or in shortage in the US: returns daily Cost Plus Drugs availability by strength and maker, ASHP shortage makers, free back-in-stock alert links, and clinics that mail it. Not for price comparisons when stock is not asked (use find_menopause_pharmacy_cash_prices)."
+  "description": "Use when asked whether an estrogen patch, estradiol gel, progesterone, or vaginal estrogen strength is IN STOCK TODAY or in shortage in the US: returns dated Cost Plus Drugs and Spring Meds listings, separate HRT Club first orders with membership and shipping (limited stock is unconfirmed), ASHP shortage makers, Cost Plus stock alerts and clinics that mail it. Numeric gel strength means mg per packet. Omit it for pumps or sprays. Not for price comparisons when stock is not asked (use find_menopause_pharmacy_cash_prices)."
  },
  {
   "name": "get_provider_catalog_feed",
