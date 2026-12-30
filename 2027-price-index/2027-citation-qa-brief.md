@@ -55,7 +55,7 @@ MenoCost.com maintains a daily stock tracker pairing ASHP maker-by-maker shortag
 | Estradiol gel or spray | 22 | $69.99 (Alloy) | $127 | n/a | [Compare](https://menocost.com/treatments/estradiol-gel) |
 | Vaginal estrogen | 51 | $29.50 (Interlude) | $85.67 | $13.21 | [Compare](https://menocost.com/treatments/vaginal-estrogen) |
 | Progesterone | 63 | $23 (Alloy) | $89 | $9.45 | [Compare](https://menocost.com/treatments/progesterone) |
-| Estrogen and progesterone together | 60 | $59 (Veradene) | $121.50 | $29.15 | [Compare](https://menocost.com/treatments/combined-hrt) |
+| Estrogen and progesterone together | 60 | $59 (Veradene) | $124.50 | $29.15 | [Compare](https://menocost.com/treatments/combined-hrt) |
 | Compounded hormones | 140 | $23 (Interlude) | $119 | n/a | [Compare](https://menocost.com/treatments/compounded-hormones) |
 | Testosterone for women | 23 | $33.33 (Midi Health) | $105 | n/a | [Compare](https://menocost.com/treatments/testosterone-women) |
 | Low-dose paroxetine | 13 | $20 (Vyta) | $84.64 | n/a | [Compare](https://menocost.com/treatments/paroxetine) |
