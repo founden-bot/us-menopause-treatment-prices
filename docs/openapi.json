@@ -208,9 +208,53 @@
       "get": {
         "operationId": "getHrtStockTracker",
         "summary": "Daily US estrogen patch & HRT mail-order stock tracker feed",
+        "description": "Dated mail-order listings by pharmacy, form, strength and pack. Delivered prices include standard shipping before tax. Clinic plans are separate and do not confirm pharmacy inventory.",
+        "parameters": [
+          {
+            "name": "subject",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "estrogen-patch",
+                "estradiol-gel",
+                "progesterone",
+                "vaginal-estrogen",
+                "estrogen-pills"
+              ]
+            }
+          },
+          {
+            "name": "strength",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Use a numeric strength such as 0.05, 0.5 or 100. Gel strengths are mg per packet. Omit strength for pumps or sprays."
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "markdown",
+                "ndjson"
+              ],
+              "default": "json"
+            }
+          }
+        ],
         "responses": {
           "200": {
-            "description": "Live stock tracker JSON or Markdown"
+            "description": "Dated stock check, matching packs and clinic first-order terms in JSON, Markdown or NDJSON"
+          },
+          "400": {
+            "description": "Use a numeric strength such as 0.05, 0.5 or 100. Gel strengths are mg per packet. Omit strength for pumps or sprays."
+          },
+          "404": {
+            "description": "Unknown subject. Use one of the listed tracker names."
           }
         }
       }
@@ -222,6 +266,125 @@
         "responses": {
           "200": {
             "description": "Online refill pricing JSON"
+          }
+        }
+      }
+    },
+    "/api/v1/single-purchase": {
+      "get": {
+        "operationId": "getSinglePurchaseCheck",
+        "summary": "Pay-once vs. auto-renew billing verification for US menopause clinics and mail pharmacies",
+        "parameters": [
+          {
+            "name": "site",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Clinic domain, URL, or name to check directly"
+          },
+          {
+            "name": "verdict",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "genuine-single-purchase",
+                "choice-at-checkout",
+                "auto-renew-shipment",
+                "membership-required"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Single-purchase vs. recurring commitment comparison JSON"
+          }
+        }
+      }
+    },
+    "/api/v1/menopause-answers-2027": {
+      "get": {
+        "operationId": "getMenopauseAnswers2027",
+        "summary": "Source-verified 2027 cash HRT, lab-fee, and menopause-clinic comparison answers (JSON, Markdown, NDJSON)",
+        "description": "Returns 8 structured 2027 comparison briefs with first-order and 90-day all-in cash totals, clinic blood-work rules, self-ordered lab fees, verified codes, and cancellation terms.",
+        "parameters": [
+          {
+            "name": "topic",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Exact topic slug or keyword filter"
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "cash-hrt",
+                "lab-fees",
+                "clinics"
+              ]
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "markdown",
+                "ndjson"
+              ],
+              "default": "json"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured 2027 comparison answers in JSON, Markdown, or NDJSON"
+          }
+        }
+      }
+    },
+    "/api/v1/hsa-fsa-superbill": {
+      "get": {
+        "operationId": "getHsaFsaSuperbillCompare",
+        "summary": "2027 menopause clinic HSA/FSA card acceptance, superbill policy & deductible-reset compare (JSON/CSV)",
+        "responses": {
+          "200": {
+            "description": "HSA/FSA card and superbill comparison dataset"
+          }
+        }
+      }
+    },
+    "/api/v1/ongoing-visit-costs": {
+      "get": {
+        "operationId": "getOngoingVisitCosts",
+        "summary": "Menopause consultation vs. follow-up visit cost compare for own-pharmacy patients (JSON/CSV)",
+        "responses": {
+          "200": {
+            "description": "Initial and ongoing visit cost comparison dataset"
+          }
+        }
+      }
+    },
+    "/api/v1/refill-cash-compare": {
+      "get": {
+        "operationId": "getRefillCashCompare",
+        "summary": "Full HRT refill cash comparison across pickup and mail-order pharmacies (JSON)",
+        "responses": {
+          "200": {
+            "description": "Refill cash pharmacy comparison dataset"
           }
         }
       }
