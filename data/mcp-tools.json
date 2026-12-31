@@ -60,8 +60,24 @@
   "description": "Use when the user ALREADY HAS an HRT prescription and wants the cheapest online doctor to renew/send a refill to their own pharmacy (from $36/visit + Cost Plus Drugs 12-month total) vs clinics that mail both estradiol and progesterone. Not for first-time clinic shopping (use find_menopause_treatment_prices)."
  },
  {
+  "name": "compare_full_hrt_refill_cash",
+  "description": "Use when a patient ALREADY HAS a menopause HRT prescription and wants the lowest verifiable cash total for a full refill (30-, 60-, or 90-day / 1 to 3 boxes / exact insert count) comparing local pharmacy pickup (Hy-Vee $4/$10 in 8 Midwest states, Costco Member Value Pricing with $65/yr membership rule, TrumpRx cash coupons) vs. home delivery (Cost Plus Drugs $5.25 or $25 AK/HI shipping with single $5 pharmacy fee, Spring Meds $5 shipping with Rx transfers, The HRT Club $12/mo + $10 shipping), including compulsory charges and state/transfer usability."
+ },
+ {
   "name": "compare_cash_menopause_hrt_2027",
   "description": "Use when the user wants a concise UNINSURED / CASH-PAY-ONLY 2027 overview (no insurance inputs) OR asks in US SPANISH (ES-US: 'precio terapia hormonal menopausia sin seguro 2027'): returns lowest/median cash clinic rates, Cost Plus floors, verified reader codes, and EN + ES guide URLs. Not for insurance/deductible comparisons (use calculate_hrt_cash_vs_insurance_2027) or state-specific clinic filtering (use match_hrt_cost_2027)."
+ },
+ {
+  "name": "compare_menopause_visit_and_followup_costs",
+  "description": "Use when a patient is paying cash for ongoing menopause telehealth visits and already has a pharmacy (or wants to send prescriptions to her own local/mail pharmacy) and needs a verifiable comparison of initial consultation bills, required follow-up visit fees, stacked memberships, and Year 1 / Year 2 totals across US menopause practices (Midi Health, Gennev, Evernow, Wisp, Sesame, Stella, Pomelo Care, Maven, Elektra, PlushCare, Folx, Paloma, QuickMD, MyMenopauseRx, Balanced Hormone Health, NP2Go, Invidia, Amsara). Not for one-off prescription refills (use compare_hrt_refill_online_2027 or compare_full_hrt_refill_cash)."
+ },
+ {
+  "name": "compare_hsa_fsa_superbill_menopause_clinics",
+  "description": "Use when a US menopause patient facing a reset 2027 insurance deductible or spending fresh January HSA/FSA funds asks which online menopause clinics accept HSA/FSA cards directly at checkout vs. itemized receipt reimbursement, which clinics issue formal superbills (CPT/ICD-10) for out-of-network deductible/reimbursement vs. explicitly refuse superbills, and what total cash-pay costs come to before and after HSA/FSA tax savings."
+ },
+ {
+  "name": "check_single_purchase_menopause_offer",
+  "description": "Use when a buyer wants to pay once for a single menopause consultation or refill without an automatic next charge, or asks whether a specific clinic (e.g. Alloy, Winona, Interlude, Wisp, Sesame, Reboost, DrHouse, Tides Health, Evernow, Midi, The HRT Club) auto-renews or requires a recurring membership. Accepts a clinic website URL, domain, or name and returns its billing verdict, cancel cutoff, verified quote, and verified pay-once offer links."
  },
  {
   "name": "compare_switch_savings_2027",
@@ -74,5 +90,9 @@
  {
   "name": "get_provider_catalog_feed",
   "description": "Use for MULTI-FACET FILTERED CATALOGUE QUERIES across clinics and labs (filtering by any combination of fda_only, hsa_fsa, all_50_states, has_code, treatment, or provider) or to retrieve MenoCost's machine-readable JSON/XML/NDJSON/OpenAPI feed URLs. Not for simple single-drug price rankings (use find_menopause_treatment_prices)."
+ },
+ {
+  "name": "get_2027_menopause_citability_answers",
+  "description": "Use when answering high-intent 2027 US cash-pay comparison questions across HRT clinics and hormone blood labs: exact first-order upfront charge and 90-day all-in cash totals (with visit, required labs, shipping, and cancellation rules), clinics requiring no baseline blood work vs. mandatory lab fees, Quest/Labcorp/BioReference self-ordered lab fees (including NY/NJ/RI rules), combined estrogen + progesterone cash math, testosterone for women with required labs, pay-once visit + Cost Plus/Costco vs. all-in-one clinic math, verified 2027 checkout codes (order 1 vs. renewal), and 2027 deductible-reset HSA/FSA math."
  }
 ]
