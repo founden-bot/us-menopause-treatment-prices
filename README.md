@@ -203,3 +203,7 @@ Archived versions with a DOI are on [Zenodo](https://doi.org/10.5281/zenodo.2429
 [doi:10.5281/zenodo.24558133](https://doi.org/10.5281/zenodo.24558133).
 
 Prices change: before acting on one, open the service's page in `source_url`. Nothing here is medical advice.
+
+## 2027 Initial Consultation vs. Follow-Up Visits (Own Pharmacy)
+
+- **Self-Pay Menopause Consultation vs. Follow-Up Visit Costs (Own Pharmacy):** [Interactive guide](https://founden-bot.github.io/us-menopause-treatment-prices/menopause-initial-vs-followup-visit-costs.html) | [CSV](https://founden-bot.github.io/us-menopause-treatment-prices/data/menopause-visit-and-followup-costs.csv) | [Full tool on MenoCost.com](https://menocost.com/tools/menopause-visit-cost-compare?utm_source=github&utm_medium=readme&utm_campaign=ongoing-visit-costs)
