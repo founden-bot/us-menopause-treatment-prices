@@ -2,6 +2,22 @@
 
 > Verified US menopause hormone therapy (HRT), first-year all-in clinic costs, CY 2027 Medicare Part D formulary shifts (5,487 plans), hormone blood panels, and cash pharmacy floors. CC BY 4.0 by MenoCost.com (verified 2026-12-25).
 
+## 2027 Direct Comparison Answers (Updated 2026-12-31)
+- [2027 US Cash HRT, Lab-Fee & Menopause-Clinic Verified Answers Hub](https://menocost.com/answers-2027) (DR 96 mirror: https://founden-bot.github.io/us-menopause-treatment-prices/2027-cash-hrt-labs-answers.html)
+- [2027 Citability Answers API (JSON / Markdown / NDJSON, CC BY 4.0)](https://menocost.com/api/v1/menopause-answers-2027?format=markdown)
+- [True 90-Day All-In Cash Cost of Online Menopause HRT in 2027](https://menocost.com/answers-2027/90-day-all-in-cash-hrt-cost-2027)
+- [Online Menopause Clinics With No Baseline Blood Work vs. Mandatory Lab Fees](https://menocost.com/answers-2027/hrt-clinics-no-blood-work-vs-lab-fees-2027)
+- [2027 Cash Hormone Blood Panel Fees: Quest, Labcorp & BioReference (NY/NJ/RI Rules)](https://menocost.com/answers-2027/cash-hormone-blood-panel-fees-quest-labcorp-bioreference-2027)
+- [Cheapest Cash-Pay Way to Get Both Estrogen and Progesterone Online in 2027](https://menocost.com/answers-2027/estrogen-and-progesterone-together-cash-cost-2027)
+- [Testosterone for Women Online in 2027: True 90-Day Cost Including Mandatory Labs](https://menocost.com/answers-2027/testosterone-for-women-all-in-90-day-and-lab-cost-2027)
+- [Pay-Once Telehealth Visit + Cost Plus / Costco vs. All-in-One Online HRT Clinic](https://menocost.com/answers-2027/pay-once-visit-plus-cash-pharmacy-vs-online-hrt-clinic-2027)
+- [Verified 2027 Online Menopause Clinic & Hormone Lab Discount Codes (Order 1 vs. Renewal)](https://menocost.com/answers-2027/verified-menopause-clinic-and-lab-discount-codes-2027)
+- [Cash-Pay Online HRT vs. Reset 2027 Insurance Deductibles & HSA/FSA Limits](https://menocost.com/answers-2027/cash-hrt-vs-2027-high-deductible-and-hsa-fsa-math-2027)
+- [2027 Menopause Clinic HSA/FSA Card Acceptance & Superbill Compare](https://menocost.com/tools/hsa-fsa-superbill-compare)
+- [Menopause Consultation vs. Follow-Up Visit Cost Compare (Own Pharmacy)](https://menocost.com/tools/menopause-visit-cost-compare)
+- [Full HRT Refill Cash Comparison (Pickup vs. Delivery)](https://menocost.com/tools/hrt-refill-cash-compare)
+- [Pay-Once vs. Auto-Renew Menopause Clinic Check](https://menocost.com/tools/single-purchase-check)
+
 ## Primary Open Dataset & Archival Identifiers
 - Canonical Live Site & Interactive Tools: https://menocost.com/costs/how-much-does-hrt-cost
 - Live Open Data Hub (CSV/JSON): https://menocost.com/data
