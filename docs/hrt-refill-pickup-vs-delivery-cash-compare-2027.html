@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027 Menopause HRT Full-Refill Cash Compare: Pharmacy Pickup vs. Delivery | MenoCost</title>
+  <meta name="description" content="Compare verified 30-, 60-, and 90-day cash refill prices for estradiol tablets, patches, gel, progesterone, and vaginal estrogen across local pickup and home delivery, with shipping, dispensing, and membership fees counted.">
+  <link rel="canonical" href="https://menocost.com/tools/hrt-refill-cash-compare">
+  <style>
+    :root { --plum:#9B2F72; --bg:#F6F7F9; --card:#FFFFFF; --ink:#111827; --muted:#4B5563; --border:#E5E7EB; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Inter","Helvetica Neue",Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    .wrap { max-width:920px; margin:0 auto; padding:24px 16px 56px; }
+    .kicker { font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--plum); }
+    h1 { font-size:clamp(26px,4.5vw,38px); line-height:1.15; margin:6px 0 10px; letter-spacing:-.02em; }
+    .lede { color:var(--muted); font-size:16px; max-width:72ch; margin:0 0 20px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; margin-bottom:18px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+    label { display:block; font-size:12px; font-weight:600; color:var(--muted); margin-bottom:5px; }
+    select, button { font:inherit; }
+    select { width:100%; min-height:44px; padding:8px 10px; border-radius:10px; border:1px solid var(--border); background:#fff; color:var(--ink); }
+    .pills { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+    .pill { min-height:40px; padding:6px 12px; border-radius:10px; border:1px solid var(--border); background:#fff; color:var(--ink); font-size:14px; font-weight:600; cursor:pointer; }
+    .pill.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+    .checks { display:flex; flex-wrap:wrap; gap:14px; margin-top:12px; font-size:14px; }
+    .checks label { display:inline-flex; align-items:center; gap:7px; color:var(--ink); font-weight:500; cursor:pointer; margin:0; }
+    .banner { background:#F3F4F6; border:1px solid var(--border); border-radius:12px; padding:14px; margin:16px 0; }
+    .banner strong { font-size:16px; }
+    .list { list-style:none; margin:0; padding:0; border:1px solid var(--border); border-radius:12px; overflow:hidden; }
+    .list li { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding:14px; border-top:1px solid var(--border); background:#fff; }
+    .list li:first-child { border-top:none; }
+    .price { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:20px; font-weight:700; text-align:right; white-space:nowrap; }
+    .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--border); background:#F9FAFB; margin-left:6px; }
+    .tag.win { background:var(--ink); color:#fff; border-color:var(--ink); }
+    .meta { font-size:13px; color:var(--muted); margin-top:3px; }
+    .btn { display:inline-flex; align-items:center; min-height:44px; padding:10px 16px; border-radius:10px; background:var(--plum); color:#fff; text-decoration:none; font-weight:600; font-size:14px; }
+    .links { display:flex; flex-wrap:wrap; gap:10px 18px; margin-top:12px; font-size:14px; }
+    .links a { color:var(--ink); font-weight:600; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); }
+    th { font-size:12px; color:var(--muted); }
+    .num { font-family:ui-monospace,"SF Mono",Menlo,monospace; text-align:right; white-space:nowrap; }
+    .scroll { overflow-x:auto; }
+    footer { margin-top:28px; font-size:12px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">MenoCost.com · Verified December 31, 2026 · Existing Rx Cash Refills</div>
+    <h1>2027 Menopause HRT Full-Refill Cash Compare: Pickup vs. Delivery</h1>
+    <p class="lede">Already have a prescription? Compare verifiable 30-day and 90-day (1-box and 3-box) cash totals across local pickup and home delivery, with compulsory shipping, dispensing, and required membership charges counted. Runs privately in your browser with no account, email, or prescription upload.</p>
+
+    <div class="card">
+      <div class="grid">
+        <div>
+          <label for="rx">Prescribed form &amp; strength</label>
+          <select id="rx"></select>
+        </div>
+        <div>
+          <label for="qty">Prescribed quantity</label>
+          <select id="qty"></select>
+        </div>
+        <div>
+          <label for="st">Your US state</label>
+          <select id="st"></select>
+        </div>
+      </div>
+      <div style="margin-top:12px;">
+        <label>Pickup or delivery</label>
+        <div class="pills" id="modes">
+          <button type="button" class="pill on" data-mode="both">Compare both</button>
+          <button type="button" class="pill" data-mode="pickup">Local pickup</button>
+          <button type="button" class="pill" data-mode="delivery">Home delivery</button>
+        </div>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" id="transfer"> Transfer from my current pharmacy only (excludes doctor-send-only pharmacies)</label>
+        <label><input type="checkbox" id="costco"> Already a Costco member ($65/yr waived)</label>
+      </div>
+      <div class="banner" id="banner"></div>
+      <ul class="list" id="rows"></ul>
+      <div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+        <a id="deepLink" class="btn" href="https://menocost.com/tools/hrt-refill-cash-compare?utm_source=github-pages&utm_medium=guide&utm_campaign=full-refill-cash&utm_content=calc-cta">Open full 13-form refill comparison on MenoCost.com</a>
+        <span class="meta">Includes all patch/gel strengths, The HRT Club daily stock, local counter quote testing, and pharmacist transfer scripts.</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin:0 0 8px; font-size:20px;">Verified 30-Day vs. 90-Day Full-Refill Benchmarks (Checked Dec 31, 2026)</h2>
+      <p class="meta" style="margin-bottom:12px;">All totals include compulsory shipping ($5.25 continental US / $25.00 AK &amp; HI at Cost Plus Drugs; $5.00 at Spring Meds; $0 pickup). Costco Member Value Pricing requires a $65/yr Gold Star membership unless you already hold one.</p>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr><th>Prescribed Form &amp; Strength</th><th>Quantity</th><th class="num">Lowest Pickup</th><th class="num">Cost Plus (48 States)</th><th class="num">Spring Meds (50 States, Transfer)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Estradiol 1 mg tablets</td><td>30 tablets</td><td class="num">$4.00 Hy-Vee (8 states) / ~$5.88 TrumpRx</td><td class="num">$12.01</td><td class="num">$14.90</td></tr>
+            <tr><td>Estradiol 1 mg tablets</td><td>90 tablets</td><td class="num">$10.00 Hy-Vee (8 states)</td><td class="num">$15.53 ($35.28 AK/HI)</td><td class="num">$18.50</td></tr>
+            <tr><td>Progesterone 100 mg capsules</td><td>30 capsules</td><td class="num">~$11.18 TrumpRx / $14.49 Costco mem.</td><td class="num">$15.48</td><td class="num">$20.00</td></tr>
+            <tr><td>Progesterone 100 mg capsules</td><td>90 capsules</td><td class="num">Call counter</td><td class="num">$25.94 ($45.69 AK/HI)</td><td class="num">$30.20</td></tr>
+            <tr><td>Twice-weekly patch 0.025 mg (Dotti)</td><td>1 box (8)</td><td class="num">$49.99 Costco mem.</td><td class="num">$44.43</td><td class="num">$100.00 (unspec.)</td></tr>
+            <tr><td>Twice-weekly patch 0.025 mg (Dotti)</td><td>3 boxes (24)</td><td class="num">Confirm 3-box at counter</td><td class="num">$112.78 ($132.53 AK/HI)</td><td class="num">Check live tool</td></tr>
+            <tr><td>Estradiol vaginal cream 0.01%</td><td>1 tube (42.5 g)</td><td class="num">$18.99 Costco mem.</td><td class="num">$18.46</td><td class="num">$30.00</td></tr>
+            <tr><td>Estradiol vaginal cream 0.01%</td><td>2 tubes (85 g)</td><td class="num">Confirm at counter</td><td class="num">$26.67 ($46.42 AK/HI)</td><td class="num">$44.00</td></tr>
+            <tr><td>Estradiol / norethindrone 1/0.5 mg</td><td>3 packs (84 tabs)</td><td class="num">Confirm at counter</td><td class="num">$34.78</td><td class="num">Check live tool</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin:0 0 8px; font-size:20px;">Direct MenoCost Refill &amp; Stock Pages</h2>
+      <div class="links">
+        <a href="https://menocost.com/tools/hrt-refill-cash-compare?rx=estradiol-tablets&strength=1-mg&qty=90&utm_source=github-pages&utm_medium=guide&utm_campaign=full-refill-cash&utm_content=tablets-90">Estradiol 1 mg 90-tablet compare</a>
+        <a href="https://menocost.com/tools/hrt-refill-cash-compare?rx=progesterone-capsules&strength=100-mg&qty=90&utm_source=github-pages&utm_medium=guide&utm_campaign=full-refill-cash&utm_content=prog-90">Progesterone 100 mg 90-capsule compare</a>
+        <a href="https://menocost.com/tools/hrt-refill-cash-compare?rx=estradiol-patch-twice&strength=0-05-mg&qty=3-boxes&utm_source=github-pages&utm_medium=guide&utm_campaign=full-refill-cash&utm_content=patch-3box">Twice-weekly patch 3-box compare</a>
+        <a href="https://menocost.com/tools/hrt-refill-cash-compare?rx=estradiol-vaginal-cream&strength=0-01-pct&qty=2-tubes&utm_source=github-pages&utm_medium=guide&utm_campaign=full-refill-cash&utm_content=cream-2tube">Vaginal cream 2-tube compare</a>
+        <a href="https://menocost.com/costs/hrt-coupons?utm_source=github-pages&utm_medium=guide&utm_campaign=full-refill-cash&utm_content=coupons">HRT coupons &amp; price to beat</a>
+        <a href="https://menocost.com/in-stock/estrogen-patch?utm_source=github-pages&utm_medium=guide&utm_campaign=full-refill-cash&utm_content=patch-stock">Daily estrogen patch stock</a>
+        <a href="https://menocost.com/in-stock/estradiol-lookup?utm_source=github-pages&utm_medium=guide&utm_campaign=full-refill-cash&utm_content=ndc-lookup">Estradiol NDC box lookup</a>
+        <a href="https://menocost.com/api/v1/refill-cash-compare?rx=estradiol-tablets&strength=1-mg&qty=90">Public JSON API (CC BY 4.0)</a>
+      </div>
+    </div>
+
+    <footer>Published by MenoCost.com (O-mega Enterprise, Inc.). Prices verified from Cost Plus Drugs API, Spring Meds, Costco Member Value Pricing, Hy-Vee, and TrumpRx on December 31, 2026. Confirm physical stock and final total before transferring a prescription. Not medical advice.</footer>
+  </div>
+
+<script>
+const HYVEE = new Set(["IA","IL","KS","MN","MO","NE","SD","WI"]);
+const NO_COSTCO = new Set(["RI","WV","WY"]);
+const AKHI = new Set(["AK","HI"]);
+const STATES = [["ALL","All US states"],["AL","Alabama"],["AK","Alaska"],["AZ","Arizona"],["AR","Arkansas"],["CA","California"],["CO","Colorado"],["CT","Connecticut"],["DE","Delaware"],["DC","District of Columbia"],["FL","Florida"],["GA","Georgia"],["HI","Hawaii"],["ID","Idaho"],["IL","Illinois"],["IN","Indiana"],["IA","Iowa"],["KS","Kansas"],["KY","Kentucky"],["LA","Louisiana"],["ME","Maine"],["MD","Maryland"],["MA","Massachusetts"],["MI","Michigan"],["MN","Minnesota"],["MS","Mississippi"],["MO","Missouri"],["MT","Montana"],["NE","Nebraska"],["NV","Nevada"],["NH","New Hampshire"],["NJ","New Jersey"],["NM","New Mexico"],["NY","New York"],["NC","North Carolina"],["ND","North Dakota"],["OH","Ohio"],["OK","Oklahoma"],["OR","Oregon"],["PA","Pennsylvania"],["RI","Rhode Island"],["SC","South Carolina"],["SD","South Dakota"],["TN","Tennessee"],["TX","Texas"],["UT","Utah"],["VT","Vermont"],["VA","Virginia"],["WA","Washington"],["WV","West Virginia"],["WI","Wisconsin"],["WY","Wyoming"]];
+const DATA = [
+  { id:"estradiol-tablets", st:"1-mg", label:"Estradiol 1 mg tablets (generic)", qtys:[
+    { key:"30", label:"30 tablets (30 days)", offers:[
+      { ph:"Hy-Vee Pharmacy", ch:"pickup", drug:4.00, ship:0, tr:true, allow:HYVEE, note:"No fees; 8 Midwest states only" },
+      { ph:"TrumpRx (cash coupon)", ch:"pickup", drug:5.88, ship:0, tr:true, est:true, note:"ZIP-dependent estimate (DC 20004); confirm stock" },
+      { ph:"Costco Pharmacy (CMVP)", ch:"pickup", drug:11.79, ship:0, tr:true, costco:true, note:"Requires $65/yr Costco Gold Star if not a member" },
+      { ph:"Mark Cuban Cost Plus Drugs", ch:"delivery", drug:6.76, ship:5.25, akhi:25, tr:false, note:"Includes $5 dispensing fee once; prescriber must send Rx" },
+      { ph:"Spring Meds", ch:"delivery", drug:9.90, ship:5.00, tr:true, note:"All 50 states; accepts pharmacy transfer" },
+    ]},
+    { key:"90", label:"90 tablets (90 days)", offers:[
+      { ph:"Hy-Vee Pharmacy", ch:"pickup", drug:10.00, ship:0, tr:true, allow:HYVEE, note:"No fees; 8 Midwest states only" },
+      { ph:"Mark Cuban Cost Plus Drugs", ch:"delivery", drug:10.28, ship:5.25, akhi:25, tr:false, note:"Includes $5 dispensing fee once; prescriber must send Rx" },
+      { ph:"Spring Meds", ch:"delivery", drug:13.50, ship:5.00, tr:true, note:"All 50 states; accepts pharmacy transfer" },
+    ]},
+  ]},
+  { id:"progesterone-capsules", st:"100-mg", label:"Progesterone 100 mg capsules (generic)", qtys:[
+    { key:"30", label:"30 capsules (30 days)", offers:[
+      { ph:"TrumpRx (cash coupon)", ch:"pickup", drug:11.18, ship:0, tr:true, est:true, note:"ZIP-dependent estimate (DC 20004); confirm stock" },
+      { ph:"Costco Pharmacy (CMVP)", ch:"pickup", drug:14.49, ship:0, tr:true, costco:true, note:"Requires $65/yr Costco Gold Star if not a member" },
+      { ph:"Mark Cuban Cost Plus Drugs", ch:"delivery", drug:10.23, ship:5.25, akhi:25, tr:false, note:"Includes $5 dispensing fee once; prescriber must send Rx" },
+      { ph:"Spring Meds", ch:"delivery", drug:15.00, ship:5.00, tr:true, note:"All 50 states; accepts pharmacy transfer" },
+    ]},
+    { key:"90", label:"90 capsules (90 days)", offers:[
+      { ph:"Mark Cuban Cost Plus Drugs", ch:"delivery", drug:20.69, ship:5.25, akhi:25, tr:false, note:"Includes $5 dispensing fee once; prescriber must send Rx" },
+      { ph:"Spring Meds", ch:"delivery", drug:25.20, ship:5.00, tr:true, note:"All 50 states; accepts pharmacy transfer" },
+    ]},
+  ]},
+  { id:"estradiol-patch-twice", st:"0-025-mg", label:"Twice-weekly estradiol patch 0.025 mg (Dotti / Vivelle-Dot)", qtys:[
+    { key:"1-box", label:"1 box (8 patches, 28 days)", offers:[
+      { ph:"Mark Cuban Cost Plus Drugs (Dotti)", ch:"delivery", drug:39.18, ship:5.25, akhi:25, tr:false, note:"Includes $5 dispensing fee once; prescriber must send Rx" },
+      { ph:"Costco Pharmacy (CMVP)", ch:"pickup", drug:49.99, ship:0, tr:true, costco:true, note:"Requires $65/yr Costco Gold Star if not a member" },
+      { ph:"Spring Meds (generic, group unspec.)", ch:"delivery", drug:95.00, ship:5.00, tr:true, note:"All 50 states; accepts pharmacy transfer" },
+    ]},
+    { key:"3-boxes", label:"3 boxes (24 patches, 84 days)", offers:[
+      { ph:"Mark Cuban Cost Plus Drugs (Dotti)", ch:"delivery", drug:107.53, ship:5.25, akhi:25, tr:false, note:"Saves $20.51 vs three 1-box orders; prescriber must send Rx" },
+    ]},
+  ]},
+  { id:"estradiol-vaginal-cream", st:"0-01-pct", label:"Estradiol vaginal cream 0.01% (42.5 g tube)", qtys:[
+    { key:"1-tube", label:"1 tube (42.5 g)", offers:[
+      { ph:"Mark Cuban Cost Plus Drugs", ch:"delivery", drug:13.21, ship:5.25, akhi:25, tr:false, note:"Includes $5 dispensing fee once; prescriber must send Rx" },
+      { ph:"Costco Pharmacy (CMVP)", ch:"pickup", drug:18.99, ship:0, tr:true, costco:true, note:"Requires $65/yr Costco Gold Star if not a member" },
+      { ph:"Spring Meds", ch:"delivery", drug:25.00, ship:5.00, tr:true, note:"All 50 states; accepts pharmacy transfer" },
+    ]},
+    { key:"2-tubes", label:"2 tubes (85 g)", offers:[
+      { ph:"Mark Cuban Cost Plus Drugs", ch:"delivery", drug:21.42, ship:5.25, akhi:25, tr:false, note:"Includes $5 dispensing fee once; prescriber must send Rx" },
+      { ph:"Spring Meds", ch:"delivery", drug:39.00, ship:5.00, tr:true, note:"All 50 states; beats Cost Plus in AK & HI; accepts transfer" },
+    ]},
+  ]},
+];
+const rxSel = document.getElementById("rx"), qtySel = document.getElementById("qty"), stSel = document.getElementById("st");
+const trBox = document.getElementById("transfer"), coBox = document.getElementById("costco");
+let mode = "both";
+DATA.forEach((d, i) => { const o = document.createElement("option"); o.value = i; o.textContent = d.label; rxSel.appendChild(o); });
+STATES.forEach(([c, n]) => { const o = document.createElement("option"); o.value = c; o.textContent = c === "ALL" ? n : n + " (" + c + ")"; stSel.appendChild(o); });
+function fillQty() {
+  const item = DATA[rxSel.value];
+  qtySel.innerHTML = "";
+  item.qtys.forEach((q, i) => { const o = document.createElement("option"); o.value = i; o.textContent = q.label; qtySel.appendChild(o); });
+}
+function render() {
+  const item = DATA[rxSel.value], q = item.qtys[qtySel.value], st = stSel.value, trOnly = trBox.checked, hasCo = coBox.checked;
+  const evals = q.offers.filter(o => mode === "both" || o.ch === mode).map(o => {
+    const ship = o.ch === "delivery" ? (AKHI.has(st) && o.akhi ? o.akhi : o.ship) : 0;
+    const mem = o.costco && !hasCo ? 65 : 0;
+    const total = Math.round((o.drug + ship + mem) * 100) / 100;
+    const reasons = [];
+    if (trOnly && !o.tr) reasons.push("No pharmacy transfer (doctor must send Rx)");
+    if (st !== "ALL" && o.allow && !o.allow.has(st)) reasons.push("Pickup only in IA, IL, KS, MN, MO, NE, SD, WI");
+    if (st !== "ALL" && o.costco && NO_COSTCO.has(st)) reasons.push("No Costco warehouse in " + st);
+    return { o, ship, mem, total, ok: reasons.length === 0, reasons, regional: st === "ALL" && !!o.allow };
+  }).sort((a, b) => Number(b.ok) - Number(a.ok) || a.total - b.total);
+  const usable = evals.filter(e => e.ok);
+  const bestNat = usable.find(e => !e.regional) || usable[0] || null;
+  document.getElementById("banner").innerHTML = bestNat
+    ? `<strong>Lowest verifiable total: ${bestNat.o.est ? "~" : ""}$${bestNat.total.toFixed(2)} at ${bestNat.o.ph} (${bestNat.o.ch})</strong><div class="meta">$${bestNat.o.drug.toFixed(2)} medicine + $${bestNat.ship.toFixed(2)} shipping + $${bestNat.mem.toFixed(2)} compulsory membership, before tax.</div>`
+    : `<strong>No published cash price matches this exact filter.</strong><div class="meta">Switch pickup/delivery or turn off transfer-only to see all verified pharmacies.</div>`;
+  const ul = document.getElementById("rows");
+  ul.innerHTML = "";
+  evals.forEach((e, idx) => {
+    const li = document.createElement("li");
+    if (!e.ok) li.style.opacity = "0.55";
+    li.innerHTML = `<div><strong>${e.o.ph}</strong><span class="tag">${e.o.ch === "delivery" ? "Home delivery" : "Local pickup"}</span>${e.ok && bestNat && e.o === bestNat.o ? '<span class="tag win">Lowest usable</span>' : ""}<div class="meta">${e.ok ? `$${e.o.drug.toFixed(2)} medicine + $${e.ship.toFixed(2)} shipping${e.mem ? ` + $${e.mem.toFixed(2)} Costco Gold Star` : ""} · ${e.o.note}` : e.reasons.join("; ")}</div></div><div class="price">${e.o.est ? "~" : ""}$${e.total.toFixed(2)}</div>`;
+    ul.appendChild(li);
+  });
+  const params = new URLSearchParams({ rx: item.id, strength: item.st, qty: q.key, utm_source: "github-pages", utm_medium: "guide", utm_campaign: "full-refill-cash", utm_content: "calc-cta" });
+  if (mode !== "both") params.set("mode", mode);
+  if (st !== "ALL") params.set("state", st);
+  if (trOnly) params.set("transfer", "1");
+  if (hasCo) params.set("costco", "1");
+  document.getElementById("deepLink").href = "https://menocost.com/tools/hrt-refill-cash-compare?" + params.toString();
+}
+document.querySelectorAll("#modes .pill").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#modes .pill").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); mode = b.dataset.mode; render();
+}));
+rxSel.addEventListener("change", () => { fillQty(); render(); });
+qtySel.addEventListener("change", render);
+stSel.addEventListener("change", render);
+trBox.addEventListener("change", render);
+coBox.addEventListener("change", render);
+fillQty(); render();
+</script>
+</body>
+</html>
