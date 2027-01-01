@@ -88,6 +88,10 @@ answered on [How much does HRT cost?](https://menocost.com/costs/how-much-does-h
 
 ## What a first year of care costs, all in
 
+[Try the menopause care budget](https://founden-bot.github.io/us-menopause-treatment-prices/menopause-care-budget/) to compare a monthly plan with paying per visit.
+Enter your visit and pharmacy quotes privately in the browser or download a worksheet for Excel or LibreOffice.
+The budget counts every fill you buy over 365 days, including shipping and any supply left at the end of the year.
+
 The monthly price is only part of what a year costs. For the services people compare most, this adds up the first
 visit (or start fee) each service states, twelve 30-day supplies of its lowest-priced FDA-approved estradiol (pill, patch
 or gel, with any membership), and two follow-up visits at the self-pay fee its pages state. Two follow-ups a year is
