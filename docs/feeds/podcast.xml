@@ -23,7 +23,7 @@
       <itunes:category text="Medicine"/>
     </itunes:category>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Wed, 30 Dec 2026 12:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:24:00 GMT</lastBuildDate>
     <item>
       <title>Estradiol Gel Shortage (2027): What Is In Stock Today &amp; Online Clinics That Mail It</title>
       <link>https://menocost.com/?utm_source=podcast-directory&amp;utm_medium=podcast&amp;utm_campaign=jan27-indep-buyers</link>
@@ -59,6 +59,18 @@
       <itunes:duration>01:12</itunes:duration>
       <itunes:image href="https://github.com/founden-bot/us-menopause-treatment-prices/releases/download/v2027.2.1-audio/menocost-2027-cover-1400.jpg"/>
       <enclosure url="https://github.com/founden-bot/us-menopause-treatment-prices/releases/download/v2027.2.1-audio/menopause-test-cost-at-home.mp3" length="1728045" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Switching Online HRT Clinics in January 2027: Own Pharmacy Refills vs All-In Clinics</title>
+      <link>https://menocost.com/tools/hrt-clinic-switcher?utm_source=podcast-directory&amp;utm_medium=podcast&amp;utm_campaign=jan2027-clinic-switcher</link>
+      <guid isPermaLink="false">menocost-2027-ep4-switch-online-hrt-clinics</guid>
+      <pubDate>Fri, 01 Jan 2027 23:24:00 GMT</pubDate>
+      <description><![CDATA[<p>Already on menopause hormone therapy and hit by a January 2027 insurance deductible reset or high clinic membership fees? Verified US online clinics for estradiol patch continuations: own-pharmacy refill visits starting around $50/mo all-in (Sesame plus Cost Plus Drugs) vs all-in clinic mail-order starting from $63/mo (EOS Health), plus the four-step handoff checklist so you do not run out of medication.</p><ul><li><a href="https://menocost.com/tools/hrt-clinic-switcher?utm_source=podcast-directory&utm_medium=podcast&utm_campaign=jan2027-clinic-switcher">2027 HRT Clinic Switcher &amp; Refill Compare (17 estradiol patch tracks)</a></li><li><a href="https://menocost.com/tools/hrt-cash-vs-deductible-calculator?utm_source=podcast-directory&utm_medium=podcast&utm_campaign=jan2027-clinic-switcher">2027 Cash vs. Deductible Reset Calculator</a></li><li><a href="https://menocost.com/tools/hsa-fsa-superbill-compare?utm_source=podcast-directory&utm_medium=podcast&utm_campaign=jan2027-clinic-switcher">2027 HSA/FSA &amp; Superbill Compare (44 clinics)</a></li></ul><p>A prescription is required. Information for price comparison, not medical advice. The narrator is a computer voice. Some links on MenoCost.com are from partners, and we may earn a referral fee from them.</p>]]></description>
+      <itunes:summary>Compare verified January 2027 US cash-pay HRT clinic transfers: own-pharmacy refill visits from ~$50/mo all-in vs all-in clinic mail-order from $63/mo, plus the 4-step handoff checklist.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>01:05</itunes:duration>
+      <itunes:image href="https://github.com/founden-bot/us-menopause-treatment-prices/releases/download/v2027.2.1-audio/menocost-2027-cover-1400.jpg"/>
+      <enclosure url="https://founden-bot.github.io/us-menopause-treatment-prices/audio/switch-online-hrt-clinics-2027.mp3" length="774627" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
