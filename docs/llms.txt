@@ -77,3 +77,4 @@
 - [Raw US Spanish 2027 Citation Brief (Markdown)](https://raw.githubusercontent.com/founden-bot/us-menopause-treatment-prices/main/2027-price-index/2027-menopause-hrt-spanish-brief-es-us.md)
 - [Live US Spanish API (Markdown)](https://menocost.com/api/v1/cash-hrt-2027?lang=es&format=markdown)
 - [2027 Switch & Save Calculator (10 National Brands)](https://founden-bot.github.io/us-menopause-treatment-prices/switch-and-save-menopause-care-2027.html) -> https://menocost.com/switch
+- [2027 Existing-Patient HRT Clinic Switcher & Refill Compare](https://menocost.com/tools/hrt-clinic-switcher) (mirror: https://founden-bot.github.io/us-menopause-treatment-prices/menopause-hrt-clinic-switcher-2027.html, JSON/MD API: https://menocost.com/api/v1/clinic-switcher-2027): compare 24 verified paying US telehealth clinics on transfer/continuation visits, pharmacy choice (own pharmacy vs clinic mail-order), and ongoing monthly cost.
