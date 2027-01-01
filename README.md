@@ -9,7 +9,7 @@ same prices are shown service by service and treatment by treatment, with each o
 
 ## January 2027 deductible-reset & HSA/FSA tools
 
-- **[2027 Existing-Patient HRT Clinic Switcher & Refill Compare](https://menocost.com/tools/hrt-clinic-switcher)** ([GitHub Pages mirror](./menopause-hrt-clinic-switcher-2027.html), [CSV](./data/menopause-hrt-clinic-switcher-2027.csv)): compare verified US telehealth clinics on transfer/continuation visits, pharmacy choice (own pharmacy vs clinic mail-order), and ongoing monthly cost.
+- **[2027 Existing-Patient HRT Clinic Switcher & Refill Compare](https://menocost.com/tools/hrt-clinic-switcher)** ([GitHub Pages mirror](https://founden-bot.github.io/us-menopause-treatment-prices/menopause-hrt-clinic-switcher-2027.html), [CSV](./data/menopause-hrt-clinic-switcher-2027.csv)): compare verified US telehealth clinics on transfer/continuation visits, pharmacy choice (own pharmacy vs clinic mail-order), and ongoing monthly cost.
 - **[2027 HRT Cash vs. Insurance Deductible Calculator](https://menocost.com/tools/hrt-cash-vs-deductible-calculator)**: compare your unmet 2027 commercial or Medicare Part D deductible against verified 90-day and Year 1 flat-rate online menopause clinics by US state.
 - **[2027 HSA/FSA Card Acceptance & Superbill Comparison (44 Clinics)](https://menocost.com/tools/hsa-fsa-superbill-compare)** ([GitHub Pages mirror](./menopause-hsa-fsa-superbill-2027.html), [CSV](./data/menopause-hsa-fsa-superbill-2027.csv)): 24 clinics accepting HSA/FSA cards directly at checkout and 8 issuing formal insurance superbills, with pre-tax net totals.
 - **[2027 Menopause HRT Answers Hub](https://menocost.com/answers-2027)**: verified 90-day all-in cash totals, lab fees, and discount codes.
