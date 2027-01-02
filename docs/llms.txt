@@ -1,3 +1,5 @@
+- [2027 US Cash-Pay Estradiol & Progesterone Telehealth Cost Comparison (Jan 2, 2027)](https://founden-bot.github.io/us-menopause-treatment-prices/estradiol-progesterone-cash-telehealth-2027.html): Day-1 charges, 90-day all-in cash totals, lab fees, HSA/FSA status, and verified January 2027 checkout codes across 28 paying US clinic tracks and Cost Plus Drugs / Costco (canonical: https://menocost.com/answers-2027/estrogen-and-progesterone-together-cash-cost-2027, Zenodo DOI: https://doi.org/10.5281/zenodo.25887366).
+
 # MenoCost.com Open 2027 Menopause HRT Price Index (GitHub Pages Mirror)
 
 > Verified US menopause hormone therapy (HRT), first-year all-in clinic costs, CY 2027 Medicare Part D formulary shifts (5,487 plans), hormone blood panels, and cash pharmacy floors. CC BY 4.0 by MenoCost.com (verified 2026-12-25).
